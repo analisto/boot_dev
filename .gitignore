@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.idea
+.vscode
+*.log
+
+# Raw crawl store (page payloads and the work queue) – regenerate with: python scripts/scrape_bootdev.py
+data/raw/
+data/*.building.db
+data/*.db-wal
+data/*.db-shm

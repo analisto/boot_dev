@@ -1,0 +1,5 @@
+observed_at,product_name,price_kind,interval,currency,amount,amount_per_month,tier,tier_discount
+2026-10-31T15:35:50Z,Boot.dev Individual Membership,offered,month,AZN,24.0,24.0,5,0.76
+2026-10-31T15:35:50Z,Boot.dev Individual Membership,offered,year,AZN,179.0,14.92,5,0.73
+2026-10-31T15:35:50Z,Boot.dev Individual Membership,full,month,AZN,99.0,99.0,0,0.0
+2026-10-31T15:35:50Z,Boot.dev Individual Membership,full,year,AZN,669.0,55.75,0,0.0

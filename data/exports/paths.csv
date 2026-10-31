@@ -1,0 +1,5 @@
+uuid,slug,url,title,estimated_months,num_courses,teaches_json,last_updated
+16dfb1f2-6077-4cbc-b5e0-27ec1a298870,backend-python-golang,/paths/backend?tech=python-golang,Backend Developer Path,12.0,25,"[""Backend Development"",""Python"",""Go"",""SQL"",""API Development"",""Docker""]",0001-01-01T00:00:00Z
+42d59022-5c18-41f0-907e-1daf68c2bd6f,backend-python-typescript,/paths/backend?tech=python-typescript,Backend Developer Path (TypeScript),12.0,26,"[""Backend Development"",""Python"",""TypeScript"",""SQL"",""API Development"",""Docker""]",0001-01-01T00:00:00Z
+bf8bae60-5a76-4f33-b590-ed7bd7b8d6dc,data-analyst-python,/paths/data-analyst?tech=python,Data Analyst Learning Path,8.0,17,"[""Data Analysis"",""Python"",""SQL"",""Pandas"",""Power BI"",""Data Visualization""]",0001-01-01T00:00:00Z
+a83f5040-481b-4fa7-9fdf-a6bce452e18e,devops-python-golang,/paths/devops?tech=python-golang,DevOps Engineer Path,12.0,20,"[""DevOps"",""Linux"",""Cloud Computing"",""Docker"",""CI/CD"",""Observability"",""Kubernetes""]",0001-01-01T00:00:00Z

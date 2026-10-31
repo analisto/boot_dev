@@ -1,0 +1,372 @@
+course_slug,position,topic
+learn-python-beginners,1,Programming Fundamentals
+learn-python-beginners,2,Functions and Scope
+learn-python-beginners,3,Testing and Debugging
+learn-python-beginners,4,Conditionals and Loops
+learn-python-beginners,5,Lists
+learn-python-beginners,6,Dictionaries
+learn-python-beginners,7,Sets
+learn-python-beginners,8,Error Handling
+learn-linux,1,Linux Command Line
+learn-linux,2,Shell Scripting Basics
+learn-linux,3,File System Management
+learn-linux,4,User Permissions & Security
+learn-linux,5,I/O Redirection & Piping
+learn-linux,6,Process Management
+learn-linux,7,Package Management
+learn-linux,8,Terminal Environments
+learn-golang,1,Structs and Methods
+learn-golang,2,Interfaces
+learn-golang,3,Error Handling
+learn-golang,4,Slices and Maps
+learn-golang,5,Pointers
+learn-golang,6,Package Management
+learn-golang,7,Concurrency
+learn-golang,8,Mutexes
+learn-golang,9,Generics
+learn-git,1,Version Control Fundamentals
+learn-git,2,Repository Management
+learn-git,3,Git Internals
+learn-git,4,Branching
+learn-git,5,Merging
+learn-git,6,Rebasing
+learn-git,7,Remote Repositories
+learn-git,8,Remote Collaboration
+learn-object-oriented-programming-python,1,Clean Code Principles
+learn-object-oriented-programming-python,2,Classes
+learn-object-oriented-programming-python,3,Encapsulation
+learn-object-oriented-programming-python,4,Abstraction
+learn-object-oriented-programming-python,5,Inheritance
+learn-object-oriented-programming-python,6,Polymorphism
+learn-sql,1,Relational Database Design
+learn-sql,2,CRUD Operations
+learn-sql,3,SQL Queries
+learn-sql,4,Joins
+learn-sql,5,Subqueries
+learn-sql,6,Aggregations
+learn-sql,7,Data Normalization
+learn-sql,8,Performance and Indexing
+build-bookbot-python,1,File I/O
+build-bookbot-python,2,Text Processing
+build-bookbot-python,3,String Manipulation
+build-bookbot-python,4,Data Analysis
+build-bookbot-python,5,Formatted Output
+build-bookbot-python,6,Command Line Arguments
+learn-javascript,1,Functions
+learn-javascript,2,Objects and Prototypes
+learn-javascript,3,Classes
+learn-javascript,4,Arrays
+learn-javascript,5,Sets and Maps
+learn-javascript,6,Error Handling
+learn-javascript,7,Asynchronous Programming
+learn-javascript,8,Event Loop
+learn-javascript,9,Modules
+learn-data-structures-and-algorithms-python,1,Algorithm Analysis
+learn-data-structures-and-algorithms-python,2,Sorting Algorithms
+learn-data-structures-and-algorithms-python,3,Stacks and Queues
+learn-data-structures-and-algorithms-python,4,Linked Lists
+learn-data-structures-and-algorithms-python,5,Tree Data Structures
+learn-data-structures-and-algorithms-python,6,Hash Maps
+learn-data-structures-and-algorithms-python,7,Graph Algorithms
+learn-data-structures-and-algorithms-python,8,NP-Completeness
+learn-functional-programming-python,1,First-Class Functions
+learn-functional-programming-python,2,Pure Functions and Immutability
+learn-functional-programming-python,3,Recursion
+learn-functional-programming-python,4,Function Transformations
+learn-functional-programming-python,5,Closures
+learn-functional-programming-python,6,Currying
+learn-functional-programming-python,7,Decorators
+learn-functional-programming-python,8,Sum Types
+learn-memory-management-c,1,Pointers and Memory Addressing
+learn-memory-management-c,2,Stack and Heap Architecture
+learn-memory-management-c,3,Manual Memory Management
+learn-memory-management-c,4,Stack Data Structures
+learn-memory-management-c,5,Reference Counting
+learn-memory-management-c,6,Mark and Sweep
+learn-memory-management-c,7,Memory Safety
+build-asteroids-python,1,2D Graphics Programming
+build-asteroids-python,2,Game Loop Architecture
+build-asteroids-python,3,Event Handling
+build-asteroids-python,4,Sprite Management
+build-asteroids-python,5,Game Physics
+build-asteroids-python,6,Collision Detection
+build-asteroids-python,7,Projectile Systems
+learn-docker,1,Containerization
+learn-docker,2,Container Lifecycle
+learn-docker,3,Volume Management
+learn-docker,4,Container Execution
+learn-docker,5,Container Networking
+learn-docker,6,Image Building
+learn-docker,7,Container Debugging
+learn-docker,8,Image Distribution
+build-ai-agent-python,1,LLM API Integration
+build-ai-agent-python,2,Context Management
+build-ai-agent-python,3,Prompt Engineering
+build-ai-agent-python,4,Tool Use & Integration
+build-ai-agent-python,5,File System Operations
+build-ai-agent-python,6,Automated Code Execution
+build-ai-agent-python,7,System Instructions
+build-ai-agent-python,8,Function Calling
+build-ai-agent-python,9,Agentic Loops
+learn-typescript,1,Configuration and Tooling
+learn-typescript,2,Static Typing
+learn-typescript,3,Type Aliases and Interfaces
+learn-typescript,4,Union and Intersection Types
+learn-typescript,5,Type Narrowing
+learn-typescript,6,Generics
+learn-typescript,7,Utility Types
+learn-http-clients-typescript,1,HTTP Protocol Fundamentals
+learn-http-clients-typescript,2,DNS and Networking
+learn-http-clients-typescript,3,URL Structure
+learn-http-clients-typescript,4,HTTP Headers
+learn-http-clients-typescript,5,HTTP Methods
+learn-http-clients-typescript,6,JSON Serialization
+learn-http-clients-typescript,7,HTTPS and Security
+learn-http-clients-typescript,8,Asynchronous Programming
+learn-http-clients-typescript,9,RESTful API Integration
+learn-kubernetes,1,Container Orchestration
+learn-kubernetes,2,Cluster Management
+learn-kubernetes,3,Service Discovery & Networking
+learn-kubernetes,4,Automated Scaling
+learn-kubernetes,5,Configuration Management
+learn-kubernetes,6,Persistent Storage
+learn-kubernetes,7,Deployment Strategies
+build-static-site-generator-python,1,Static Site Generation
+build-static-site-generator-python,2,Object-Oriented Design
+build-static-site-generator-python,3,HTML Generation
+build-static-site-generator-python,4,Regular Expressions
+build-static-site-generator-python,5,Markdown Parsing
+build-static-site-generator-python,6,Recursion
+build-static-site-generator-python,7,File System Operations
+learn-http-clients-golang,1,HTTP Protocol Fundamentals
+learn-http-clients-golang,2,DNS and Networking
+learn-http-clients-golang,3,URL Structure
+learn-http-clients-golang,4,HTTP Headers
+learn-http-clients-golang,5,HTTP Methods
+learn-http-clients-golang,6,JSON Serialization
+learn-http-clients-golang,7,HTTPS and Security
+learn-http-clients-golang,8,RESTful API Integration
+learn-job-search,1,Technical Career Strategy
+learn-job-search,2,Software Portfolio Development
+learn-job-search,3,Technical Resume Writing
+learn-job-search,4,Interview Preparation
+learn-job-search,5,Professional Networking
+learn-job-search,6,Personal Branding
+learn-job-search,7,Job Application Strategy
+learn-http-servers-golang,1,HTTP Server Fundamentals
+learn-http-servers-golang,2,Routing
+learn-http-servers-golang,3,REST API Architecture
+learn-http-servers-golang,4,JSON Handling
+learn-http-servers-golang,5,Database Integration
+learn-http-servers-golang,6,Authentication
+learn-http-servers-golang,7,Authorization
+learn-http-servers-golang,8,Webhooks
+learn-http-servers-golang,9,API Documentation
+build-pokedex-cli-golang,1,CLI Application Development
+build-pokedex-cli-golang,2,REPL Architecture
+build-pokedex-cli-golang,3,HTTP Client Programming
+build-pokedex-cli-golang,4,JSON Parsing
+build-pokedex-cli-golang,5,Caching Strategies
+build-pokedex-cli-golang,6,Unit Testing
+learn-pub-sub-rabbitmq-golang,1,Event-Driven Architecture
+learn-pub-sub-rabbitmq-golang,2,Message Brokers
+learn-pub-sub-rabbitmq-golang,3,Publishers and Queues
+learn-pub-sub-rabbitmq-golang,4,Subscribers and Routing
+learn-pub-sub-rabbitmq-golang,5,Reliable Message Delivery
+learn-pub-sub-rabbitmq-golang,6,Message Serialization
+learn-pub-sub-rabbitmq-golang,7,Scalable Architectures
+learn-ci-cd-github-docker-golang,1,Continuous Integration Automation
+learn-ci-cd-github-docker-golang,2,Automated Testing
+learn-ci-cd-github-docker-golang,3,Code Quality Automation
+learn-ci-cd-github-docker-golang,4,Security Scanning
+learn-ci-cd-github-docker-golang,5,Containerization
+learn-ci-cd-github-docker-golang,6,Cloud Deployment
+learn-ci-cd-github-docker-golang,7,Database Integration
+learn-http-protocol-golang,1,TCP/IP Sockets
+learn-http-protocol-golang,2,HTTP Stream Processing
+learn-http-protocol-golang,3,HTTP Request Parsing
+learn-http-protocol-golang,4,HTTP Response Handling
+learn-http-protocol-golang,5,HTTP Headers
+learn-http-protocol-golang,6,Chunked Transfer Encoding
+learn-http-protocol-golang,7,Binary Data Handling
+build-maze-solver-python,1,GUI Programming
+build-maze-solver-python,2,Canvas Graphics
+build-maze-solver-python,3,Object-Oriented Design
+build-maze-solver-python,4,Unit Testing
+build-maze-solver-python,5,Maze Generation Algorithms
+build-maze-solver-python,6,Recursive Backtracking
+learn-git-2,1,Git Worktrees
+learn-git-2,2,Tagging and Versioning
+learn-git-2,3,Forking Workflow
+learn-git-2,4,Conflict Resolution
+learn-git-2,5,Interactive Rebasing
+learn-git-2,6,Git Stash
+learn-git-2,7,Commit Management
+learn-git-2,8,Git Reflog and Recovery
+learn-git-2,9,Debugging with Bisect
+build-blog-aggregator-golang,1,CLI Application Development
+build-blog-aggregator-golang,2,Database Schema Management
+build-blog-aggregator-golang,3,Type-Safe Database Queries
+build-blog-aggregator-golang,4,RESTful API Design
+build-blog-aggregator-golang,5,RSS Feed Parsing
+build-blog-aggregator-golang,6,Authentication Middleware
+build-blog-aggregator-golang,7,Background Workers
+build-blog-aggregator-golang,8,Concurrent Data Processing
+learn-cryptography-golang,1,Symmetric Encryption
+learn-cryptography-golang,2,Cipher Algorithms
+learn-cryptography-golang,3,Cryptanalysis
+learn-cryptography-golang,4,Asymmetric Encryption
+learn-cryptography-golang,5,Hash Functions
+learn-cryptography-golang,6,Digital Signatures
+learn-cryptography-golang,7,Key Derivation
+learn-retrieval-augmented-generation,1,Keyword Search
+learn-retrieval-augmented-generation,2,Embeddings and Vector Math
+learn-retrieval-augmented-generation,3,Semantic Search
+learn-retrieval-augmented-generation,4,Data Chunking
+learn-retrieval-augmented-generation,5,Hybrid Search
+learn-retrieval-augmented-generation,6,Reranking
+learn-retrieval-augmented-generation,7,Retrieval Augmented Generation
+learn-retrieval-augmented-generation,8,Agentic Workflows
+learn-data-structures-and-algorithms-python-2,1,Shortest Path Algorithms
+learn-data-structures-and-algorithms-python-2,2,Heaps and Priority Queues
+learn-data-structures-and-algorithms-python-2,3,Heuristic Search
+learn-data-structures-and-algorithms-python-2,4,Dynamic Programming
+learn-data-structures-and-algorithms-python-2,5,Optimization Algorithms
+learn-aws,1,Cloud Computing
+learn-aws,2,Amazon Web Services
+learn-aws,3,Networking
+learn-aws,4,EC2
+learn-aws,5,RDS Databases
+learn-aws,6,S3 Storage
+learn-aws,7,ECS Clusters
+learn-aws,8,Serverless Functions
+learn-aws,9,IAM
+learn-aws,10,CloudFront
+learn-file-servers-s3-cloudfront-golang,1,File Storage Fundamentals
+learn-file-servers-s3-cloudfront-golang,2,Caching Strategies
+learn-file-servers-s3-cloudfront-golang,3,Object Storage
+learn-file-servers-s3-cloudfront-golang,4,Video Streaming
+learn-file-servers-s3-cloudfront-golang,5,Cloud Security
+learn-file-servers-s3-cloudfront-golang,6,Content Delivery Networks
+learn-file-servers-s3-cloudfront-golang,7,Distributed Storage Resilience
+learn-http-servers-typescript,1,HTTP Server Fundamentals
+learn-http-servers-typescript,2,Routing
+learn-http-servers-typescript,3,REST API Architecture
+learn-http-servers-typescript,4,JSON Handling
+learn-http-servers-typescript,5,Database Integration
+learn-http-servers-typescript,6,Authentication
+learn-http-servers-typescript,7,Authorization
+learn-http-servers-typescript,8,Webhooks
+learn-http-servers-typescript,9,API Documentation
+learn-pandas,1,Pandas
+learn-pandas,2,DataFrames and Series
+learn-pandas,3,Data Formats
+learn-pandas,4,Filtering and Sorting
+learn-pandas,5,Data Cleaning
+learn-pandas,6,Merging and Joins
+learn-pandas,7,Aggregations
+learn-pandas,8,Polars
+build-web-scraper-typescript,1,Web Scraping
+build-web-scraper-typescript,2,HTML Parsing
+build-web-scraper-typescript,3,URL Normalization
+build-web-scraper-typescript,4,Recursive Crawling
+build-web-scraper-typescript,5,Concurrent Processing
+build-web-scraper-typescript,6,Data Export
+learn-power-bi,1,Data Visualization Principles
+learn-power-bi,2,BIStrategy
+learn-power-bi,3,Power Query ETL
+learn-power-bi,4,Relational Data Modeling
+learn-power-bi,5,DAX Query Language
+learn-power-bi,6,Dashboard UX/UI Design
+learn-power-bi,7,Data Storytelling
+learn-power-bi,8,Report Automation
+learn-http-clients-python,1,HTTP Protocol Fundamentals
+learn-http-clients-python,2,DNS and Networking
+learn-http-clients-python,3,URL Structure
+learn-http-clients-python,4,Asynchronous Programming
+learn-http-clients-python,5,HTTP Headers
+learn-http-clients-python,6,HTTP Methods
+learn-http-clients-python,7,JSON Serialization
+learn-http-clients-python,8,HTTPS and Security
+learn-http-clients-python,9,RESTful API Integration
+learn-ai-coding,1,Coding Agents
+learn-ai-coding,2,Models and Providers
+learn-ai-coding,3,Tool Use & Integration
+learn-ai-coding,4,Prompt Engineering
+learn-ai-coding,5,Context Management
+learn-ai-coding,6,Agent Rules
+learn-ai-coding,7,Feedback Loops
+learn-ai-coding,8,Agent Skills
+learn-ai-coding,9,Model Context Protocol
+learn-ai-coding,10,Computer Use
+learn-ai-coding,11,Plugins
+build-pokedex-cli-typescript,1,CLI Application Development
+build-pokedex-cli-typescript,2,REPL Architecture
+build-pokedex-cli-typescript,3,HTTP Client Programming
+build-pokedex-cli-typescript,4,JSON Parsing
+build-pokedex-cli-typescript,5,Caching Strategies
+build-pokedex-cli-typescript,6,Unit Testing
+learn-logging-observability-golang,1,Observability
+learn-logging-observability-golang,2,Logging
+learn-logging-observability-golang,3,Monitoring
+learn-logging-observability-golang,4,Telemetry
+learn-logging-observability-golang,5,Prometheus
+learn-logging-observability-golang,6,Grafana
+learn-logging-observability-golang,7,OpenTelemetry
+learn-logging-observability-golang,8,Jaeger
+learn-logging-observability-golang,9,Pprof
+learn-pub-sub-rabbitmq-typescript,1,Event-Driven Architecture
+learn-pub-sub-rabbitmq-typescript,2,Message Brokers
+learn-pub-sub-rabbitmq-typescript,3,Publishers and Queues
+learn-pub-sub-rabbitmq-typescript,4,Subscribers and Routing
+learn-pub-sub-rabbitmq-typescript,5,Reliable Message Delivery
+learn-pub-sub-rabbitmq-typescript,6,Message Serialization
+learn-pub-sub-rabbitmq-typescript,7,Scalable Architectures
+learn-ci-cd-github-docker-typescript,1,Continuous Integration Automation
+learn-ci-cd-github-docker-typescript,2,Automated Testing
+learn-ci-cd-github-docker-typescript,3,Code Quality Automation
+learn-ci-cd-github-docker-typescript,4,Security Scanning
+learn-ci-cd-github-docker-typescript,5,Containerization
+learn-ci-cd-github-docker-typescript,6,Cloud Deployment
+learn-ci-cd-github-docker-typescript,7,Database Integration
+build-blog-aggregator-typescript,1,CLI Application Development
+build-blog-aggregator-typescript,2,Database Schema Management
+build-blog-aggregator-typescript,3,Type-Safe Database Queries
+build-blog-aggregator-typescript,4,RESTful API Design
+build-blog-aggregator-typescript,5,RSS Feed Parsing
+build-blog-aggregator-typescript,6,Authentication Middleware
+build-blog-aggregator-typescript,7,Background Workers
+build-blog-aggregator-typescript,8,Concurrent Data Processing
+build-web-scraper-golang,1,Web Scraping
+build-web-scraper-golang,2,HTML Parsing
+build-web-scraper-golang,3,URL Normalization
+build-web-scraper-golang,4,Recursive Crawling
+build-web-scraper-golang,5,Concurrent Processing
+build-web-scraper-golang,6,Data Export
+build-web-scraper-python,1,Web Scraping
+build-web-scraper-python,2,HTML Parsing
+build-web-scraper-python,3,URL Normalization
+build-web-scraper-python,4,Recursive Crawling
+build-web-scraper-python,5,Concurrent Processing
+build-web-scraper-python,6,Data Export
+learn-web-security-golang,1,Web Application Security
+learn-web-security-golang,2,Authentication and Authorization
+learn-web-security-golang,3,Injection and Browser Security
+learn-web-security-golang,4,Infrastructure Security
+learn-web-security-golang,5,Secure Storage
+learn-web-security-golang,6,Denial-of-Service Defense
+learn-web-security-golang,7,Incident Response
+learn-file-servers-s3-cloudfront-typescript,1,File Storage Fundamentals
+learn-file-servers-s3-cloudfront-typescript,2,Caching Strategies
+learn-file-servers-s3-cloudfront-typescript,3,Object Storage
+learn-file-servers-s3-cloudfront-typescript,4,Video Streaming
+learn-file-servers-s3-cloudfront-typescript,5,Cloud Security
+learn-file-servers-s3-cloudfront-typescript,6,Content Delivery Networks
+learn-file-servers-s3-cloudfront-typescript,7,Distributed Storage Resilience
+learn-web-security-typescript,1,Web Application Security
+learn-web-security-typescript,2,Authentication and Authorization
+learn-web-security-typescript,3,Injection and Browser Security
+learn-web-security-typescript,4,Infrastructure Security
+learn-web-security-typescript,5,Secure Storage
+learn-web-security-typescript,6,Denial-of-Service Defense
+learn-web-security-typescript,7,Incident Response

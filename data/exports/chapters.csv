@@ -1,0 +1,438 @@
+uuid,course_uuid,position,slug,title,num_lessons
+e8eed427-0851-45ba-80d2-8f883b696202,038a9949-71e5-4eee-9a0f-baf877389a2f,1,1-preprocessing,Preprocessing,9
+ad04b453-da02-45db-80c5-cf967af4f2bf,038a9949-71e5-4eee-9a0f-baf877389a2f,2,2-tf-idf,TF-IDF,6
+b9995e49-b8c2-4052-8ca9-cc3f859f7746,038a9949-71e5-4eee-9a0f-baf877389a2f,3,3-keyword-search,Keyword Search,4
+eb4d0720-d598-48d6-ab7a-6fd4b55b01ab,038a9949-71e5-4eee-9a0f-baf877389a2f,4,4-semantic-search,Semantic Search,16
+7c53b38c-475c-447f-ade5-ff1548da8a8a,038a9949-71e5-4eee-9a0f-baf877389a2f,5,5-chunking,Chunking,8
+863fc649-5b73-4abb-8cf7-ea1c0f4cf499,038a9949-71e5-4eee-9a0f-baf877389a2f,6,6-hybrid-search,Hybrid Search,5
+87bc563c-2cf2-4d2c-9c61-85bc55875af6,038a9949-71e5-4eee-9a0f-baf877389a2f,7,7-llms,LLMs,5
+15061372-b763-49eb-a79e-020bd4120a60,038a9949-71e5-4eee-9a0f-baf877389a2f,8,8-reranking,Reranking,4
+b859d4d1-ed85-47d3-984a-bd6662363a91,038a9949-71e5-4eee-9a0f-baf877389a2f,9,9-evaluation,Evaluation,7
+0576885b-aa2e-4ca5-adeb-8d66cb569b6c,038a9949-71e5-4eee-9a0f-baf877389a2f,10,10-augmented-generation,Augmented Generation,5
+62dd3f2f-d7a9-49c0-a2f6-21e69a457ad6,038a9949-71e5-4eee-9a0f-baf877389a2f,11,11-agentic,Agentic,2
+361c6b9a-6b97-4267-b32a-c491004eae4b,038a9949-71e5-4eee-9a0f-baf877389a2f,12,12-multimodal,Multimodal,4
+ef11fc45-1ce6-4baf-a0a7-614f6b7ed471,0617f271-09a6-4b1c-ab59-d0ec22f53153,1,1-strategy,Strategy,4
+8f805aa3-f780-44a6-8365-a8db6a69c578,0617f271-09a6-4b1c-ab59-d0ec22f53153,2,2-projects,Projects,8
+8e918303-a333-41be-8db7-d5ac10803e6e,0617f271-09a6-4b1c-ab59-d0ec22f53153,3,3-github-profile,GitHub Profile,5
+53846fb3-a3db-48be-b88d-21ffff8644db,0617f271-09a6-4b1c-ab59-d0ec22f53153,4,4-resume,Resume,10
+33e31303-03f3-4f22-932e-f09304a1c580,0617f271-09a6-4b1c-ab59-d0ec22f53153,5,5-linkedin-profile,LinkedIn Profile,3
+eca97a50-7518-44f1-8f3b-806c7866b6bf,0617f271-09a6-4b1c-ab59-d0ec22f53153,6,6-applying,Applying,4
+3437c40b-4df9-4e04-a8b3-e3415a898f68,0617f271-09a6-4b1c-ab59-d0ec22f53153,7,7-networking,Networking,5
+02ae9898-021c-4859-a009-2278b4f76dd1,0617f271-09a6-4b1c-ab59-d0ec22f53153,8,8-interviewing,Interviewing,9
+e59365d9-86fc-4566-a8a0-e775e4971779,0617f271-09a6-4b1c-ab59-d0ec22f53153,9,9-relocation,Relocation,4
+e84db2b7-3eb3-4fc7-acf8-84ad3e992212,0881b02d-30dd-4172-961b-39439ff921fb,1,1-agent-harness,Agent Harness,11
+baac8f41-8905-45cf-bf36-08ac0968ebdc,0881b02d-30dd-4172-961b-39439ff921fb,2,2-models-providers,Models and Providers,7
+ef10b791-2d66-40da-a660-77f36ad4508a,0881b02d-30dd-4172-961b-39439ff921fb,3,3-tools,Tools,7
+cf177116-0201-4eea-a714-d5333fd6a250,0881b02d-30dd-4172-961b-39439ff921fb,4,4-prompting,Prompting,8
+483bb8e9-5f6d-453f-96a9-2b4d5e7b9df9,0881b02d-30dd-4172-961b-39439ff921fb,5,5-agents,Agents,6
+7b09e0a8-e17e-4a4b-8a0a-a9160f4015a0,0881b02d-30dd-4172-961b-39439ff921fb,6,6-context,Context,12
+af0d6096-89fc-4c93-9863-0fade1c5c350,0881b02d-30dd-4172-961b-39439ff921fb,7,7-rules,Rules,5
+620778f1-1149-465b-bc9e-a96a7be25f37,0881b02d-30dd-4172-961b-39439ff921fb,8,8-feedback-loops,Feedback Loops,5
+5b5b24cf-613f-4c15-933c-b6c988907d34,0881b02d-30dd-4172-961b-39439ff921fb,9,9-skills,Skills,8
+98e53525-f325-4a20-9fba-16127365e29f,0881b02d-30dd-4172-961b-39439ff921fb,10,10-mcp,MCP,5
+9cb0c421-853b-4fdb-8ce0-4b55ab496c71,0881b02d-30dd-4172-961b-39439ff921fb,11,11-computer-use,Computer Use,6
+cbf7a815-9887-4610-9cb1-2e511c750825,0881b02d-30dd-4172-961b-39439ff921fb,12,12-plugins,Plugins,7
+96b3527f-a0b7-4313-badc-dd7b6dc84dc3,0881b02d-30dd-4172-961b-39439ff921fb,13,13-best-practices,Best Practices,8
+435be03a-53a3-42a2-b3ea-b8f2f6857b6b,094fd7d4-ec78-4202-96ca-c5f79fc332d2,1,1-setup,Setup,4
+2e507c93-6e97-4737-9dbc-ce1c1d90ccab,094fd7d4-ec78-4202-96ca-c5f79fc332d2,2,2-data-analysis,Data Analysis,6
+9b617b5c-468e-453a-81f9-4a587177023a,094fd7d4-ec78-4202-96ca-c5f79fc332d2,3,3-report,Report,3
+155bd46d-98ae-4cf3-b67b-339403507534,189c4b36-0a42-4211-ae03-7938550c5b57,1,1-file-storage,File Storage,9
+6906a499-d9f3-4d51-8faf-38c805586903,189c4b36-0a42-4211-ae03-7938550c5b57,2,2-cache,Caching,4
+28537cc9-1097-4818-8f64-c3cbf594c240,189c4b36-0a42-4211-ae03-7938550c5b57,3,3-serverless-storage,AWS S3,6
+9a04aa88-0200-4d8f-b0ad-0396db9f1759,189c4b36-0a42-4211-ae03-7938550c5b57,4,4-object-storage,Object Storage,3
+efd8a247-d9be-472b-b5de-8a2c32c11e6a,189c4b36-0a42-4211-ae03-7938550c5b57,5,5-streaming-video,Video Streaming,4
+34257f54-d77a-4a71-9f95-49d364268a82,189c4b36-0a42-4211-ae03-7938550c5b57,6,6-security,Security,7
+d81a9e10-b3c6-4821-b334-9196b706570a,189c4b36-0a42-4211-ae03-7938550c5b57,7,7-cdns,CDNs,5
+cf3ab694-f01f-4a92-b67d-91d4e4bc3817,189c4b36-0a42-4211-ae03-7938550c5b57,8,8-resilience,Resiliency,5
+c3e75761-9d12-4301-979d-5fef3e42b077,1953ea16-8b46-4722-baa1-598750fb7f3b,1,1-data-manipulation,Data Manipulation,8
+c5cba35b-014d-428f-8dce-8fcc9ed6404b,1953ea16-8b46-4722-baa1-598750fb7f3b,2,2-data-formats,Data Formats,9
+816b4412-8dcb-4be2-a1a7-383abb8025ba,1953ea16-8b46-4722-baa1-598750fb7f3b,3,3-pandas,Pandas,14
+45ee369b-9894-4408-b28c-4ad58ec50706,1953ea16-8b46-4722-baa1-598750fb7f3b,4,4-filtering-sorting,Filtering and Sorting,9
+6d45cba1-fedb-4f31-acc9-242684d7affa,1953ea16-8b46-4722-baa1-598750fb7f3b,5,5-data-cleaning,Data Cleaning,10
+9ed1e964-2ee2-408b-bcb5-0dfb86b3e921,1953ea16-8b46-4722-baa1-598750fb7f3b,6,6-merging,Merging,13
+ed4a0d32-f0fd-4acc-84fc-5e9e9f64f92a,1953ea16-8b46-4722-baa1-598750fb7f3b,7,7-aggregation-modeling,Aggregation and Modeling,14
+814c6284-a44c-484c-81e7-f85e0a512e06,1953ea16-8b46-4722-baa1-598750fb7f3b,8,8-event-data,Events and Cohorts,15
+1f52b4d4-cd60-4543-be41-30fd028feee2,1953ea16-8b46-4722-baa1-598750fb7f3b,9,9-polars,Polars,13
+0abdfa7a-ec8d-4da4-8386-ae9632f235bf,1a69d994-8c86-4b36-9b49-6d7cb1fa280d,1,1-repl,REPL,5
+e8d9b281-4746-49fe-970f-a4aaf938adff,1a69d994-8c86-4b36-9b49-6d7cb1fa280d,2,2-cache,Cache,6
+99219272-32c6-437a-8a8b-b74e9271acdd,1a69d994-8c86-4b36-9b49-6d7cb1fa280d,3,3-pokedex,Pokedex,2
+36fe1b67-5624-467c-89b4-e0023b0152ed,1d057329-0a4a-486f-a8cc-2fccada6b307,1,1-ci,Continuous Integration,7
+0f32e955-79d1-4a9f-80b1-bb08fed0c8a0,1d057329-0a4a-486f-a8cc-2fccada6b307,2,2-tests,Tests,4
+2dfa770a-a193-4903-bfbe-b78cb5ea56d5,1d057329-0a4a-486f-a8cc-2fccada6b307,3,3-formatting,Formatting,3
+d23755fb-517a-440f-a290-3c5db016bcb1,1d057329-0a4a-486f-a8cc-2fccada6b307,4,4-linting,Linting,3
+945f4eac-9082-46eb-81df-11540ea975e1,1d057329-0a4a-486f-a8cc-2fccada6b307,5,5-security,Security,4
+0dbb416e-8370-40a3-b032-0e78e6738d8f,1d057329-0a4a-486f-a8cc-2fccada6b307,6,6-build,Build,7
+0e83f758-6919-4355-942e-313af859e231,1d057329-0a4a-486f-a8cc-2fccada6b307,7,7-deploy,Deploy,5
+47c79d09-c1b5-4f44-8f22-c2f01f732af2,1d057329-0a4a-486f-a8cc-2fccada6b307,8,8-database,Database,5
+9eb63861-5387-4eb4-9a3e-7624b4009df0,215be38a-3107-4f47-afea-fc14fd7a4fbb,1,1-data-sources,Data Sources,9
+86a807ed-1cf7-4977-b5c8-31b5b296cbe9,215be38a-3107-4f47-afea-fc14fd7a4fbb,2,2-basic-charts,Basic Charts,7
+1f401ad8-be26-4db5-9e19-0407614f4874,215be38a-3107-4f47-afea-fc14fd7a4fbb,3,3-color,Color,3
+4f36e4a2-eb69-449b-9ba0-187880e7de71,215be38a-3107-4f47-afea-fc14fd7a4fbb,4,4-data-prep,Data Preparation,11
+ff544e58-08b5-444c-801a-496d1fa1be51,215be38a-3107-4f47-afea-fc14fd7a4fbb,5,5-data-modeling,Data Modeling,8
+8d6dbdb0-5df2-41d0-9d6d-2d2d41ce6a41,215be38a-3107-4f47-afea-fc14fd7a4fbb,6,6-dax,DAX,11
+1d739e4f-cc3f-42f0-aec0-bcaadcbaf094,215be38a-3107-4f47-afea-fc14fd7a4fbb,7,7-more-charts,More Charts,10
+35e65bb4-53d7-44db-bb7e-285497acf25d,215be38a-3107-4f47-afea-fc14fd7a4fbb,8,8-dashboards,Dashboards,8
+0699e2df-17e4-49aa-b75b-a588c856b9f9,215be38a-3107-4f47-afea-fc14fd7a4fbb,9,9-collaboration,Collaboration,3
+09025556-91ca-41c8-b2d1-4a0decd2543f,24a95d8d-7458-4278-9c81-c42ef29f54a7,1,1-setup,Setup,6
+b77f4408-2b53-49f5-ba14-fd51c20ed2c2,24a95d8d-7458-4278-9c81-c42ef29f54a7,2,2-crawling,Crawling,3
+f8e2dd96-cc3b-433c-a331-106b45d361bb,24a95d8d-7458-4278-9c81-c42ef29f54a7,3,3-concurrency,Concurrency,2
+46e98e00-3f58-4c6f-8229-36719c7f2548,24a95d8d-7458-4278-9c81-c42ef29f54a7,4,4-reporting,Reporting,2
+8c59f7db-04f4-46ee-9337-dec8747b4266,25a0e482-fd55-463c-80b6-4fbf789fcef5,1,1-project,Placeholder,3
+9b5d990e-4fe4-416b-9962-e12afe236713,273215af-23f0-4461-a5d8-617c7f19127c,1,1-project,Placeholder,4
+63e4fcf1-f774-45b3-b2eb-50b5aa5f782a,2af5c197-21eb-48b4-bd90-b0d59adb311e,1,1-variables,Variables,19
+05a30f81-4567-4496-9bfa-9db6bf28be3c,2af5c197-21eb-48b4-bd90-b0d59adb311e,2,2-comparisons,Comparisons,8
+d5bd31d8-9156-49c3-a7cc-7da741838854,2af5c197-21eb-48b4-bd90-b0d59adb311e,3,3-functions,Functions,10
+f5614ef0-790d-4e73-9804-65ca19ee4b51,2af5c197-21eb-48b4-bd90-b0d59adb311e,4,4-objects,Objects,18
+338d070d-619a-4c43-8697-ec6eaa906ca7,2af5c197-21eb-48b4-bd90-b0d59adb311e,5,5-classes,Classes,6
+27fe4601-584a-4bf4-b67e-b414a4cf772b,2af5c197-21eb-48b4-bd90-b0d59adb311e,6,6-prototypes,Prototypes,2
+e678055f-b13e-4f81-9944-74649f895164,2af5c197-21eb-48b4-bd90-b0d59adb311e,7,7-loops,Loops,5
+2e608a19-d2b9-4c3a-a0a9-18fd09c1afc3,2af5c197-21eb-48b4-bd90-b0d59adb311e,8,8-arrays,Arrays,8
+bf173be0-0969-4820-83ae-70ef4a937790,2af5c197-21eb-48b4-bd90-b0d59adb311e,9,9-errors,Errors,5
+85d137a5-1550-4c36-8a26-4b8dac32ff05,2af5c197-21eb-48b4-bd90-b0d59adb311e,10,10-sets,Sets,2
+556d41b5-d86e-415f-847e-cb8da44baa12,2af5c197-21eb-48b4-bd90-b0d59adb311e,11,11-maps,Maps,3
+cd1e8056-ff57-486c-860a-8dfc9af506f0,2af5c197-21eb-48b4-bd90-b0d59adb311e,12,12-promises,Promises,7
+5c6e6b5a-3a57-4bbc-a90d-68ded1ad78c5,2af5c197-21eb-48b4-bd90-b0d59adb311e,13,13-event-loop,The Event Loop,6
+d570f14b-14dd-405c-b574-7284c4cc37ce,2af5c197-21eb-48b4-bd90-b0d59adb311e,14,14-runtimes,Runtimes,6
+b692f655-16de-4c43-a7bf-387150c64e31,2af5c197-21eb-48b4-bd90-b0d59adb311e,15,15-modules,Modules,8
+231c295d-3ce0-4149-98be-cfc0ac3af3e6,2b266bb4-2262-49c0-b6d1-75cd8c5e8be8,1,1-tkinter,Tkinter,3
+3b907bec-0da2-4d59-bd11-373ebf6617b2,2b266bb4-2262-49c0-b6d1-75cd8c5e8be8,2,2-cells,Cells,3
+a02641bd-b97e-4900-94ce-f3d77cf52640,2b266bb4-2262-49c0-b6d1-75cd8c5e8be8,3,3-maze,Maze,4
+a5ca40de-9c53-43aa-8385-e920138c7100,2b266bb4-2262-49c0-b6d1-75cd8c5e8be8,4,4-solve,Solve,3
+9ace8bf4-a805-4c36-9c90-b9291057f6f0,2d740eb6-3234-419e-9a23-08ec9e9889b7,1,1-install,Install,4
+ddedc4f4-c143-4c83-a6bc-afe6261e62b5,2d740eb6-3234-419e-9a23-08ec9e9889b7,2,2-containers,Containers,5
+16639aba-8328-4cb2-bada-22265100d4bf,2d740eb6-3234-419e-9a23-08ec9e9889b7,3,3-storage,Storage,7
+068981f9-d185-4a52-8a34-218c9a1d92d5,2d740eb6-3234-419e-9a23-08ec9e9889b7,4,4-execute,Execute,4
+b1a17e72-b4d9-431b-b61b-3236b8c34f61,2d740eb6-3234-419e-9a23-08ec9e9889b7,5,5-networks,Networks,6
+97aa3854-3e6b-4b42-a801-2cbc3903c851,2d740eb6-3234-419e-9a23-08ec9e9889b7,6,6-dockerfiles,Dockerfiles,7
+28f68871-4946-4f9c-ac64-0d83b51a4ecb,2d740eb6-3234-419e-9a23-08ec9e9889b7,7,7-debug,Debug,4
+de253e91-1d0a-484b-ac76-71653d153f34,2d740eb6-3234-419e-9a23-08ec9e9889b7,8,8-publish,Publish,6
+03983eb7-b5b8-4ef2-ac2f-88b3fb82f948,323f2bff-0ba4-4ae9-b617-33bc5b2b7d79,1,1-why-http,Why HTTP?,9
+e1a2c248-ee0b-49b3-a115-6a43b4b17a0d,323f2bff-0ba4-4ae9-b617-33bc5b2b7d79,2,2-json,JSON,8
+8b154c17-38f1-4c65-903f-cdffb032a3b7,323f2bff-0ba4-4ae9-b617-33bc5b2b7d79,3,3-dns,DNS,5
+e6b823d3-38e8-40ae-9699-b46db243b0af,323f2bff-0ba4-4ae9-b617-33bc5b2b7d79,4,4-uris,URIs,7
+be05a5e5-5d32-43be-852a-1f4b6f82f330,323f2bff-0ba4-4ae9-b617-33bc5b2b7d79,5,5-headers,Headers,4
+b295ca2e-4d23-4a16-9668-56cc95c6a20e,323f2bff-0ba4-4ae9-b617-33bc5b2b7d79,6,6-http-methods,Methods,8
+cc86ca9a-0eac-4548-8c2e-ec9190b85931,323f2bff-0ba4-4ae9-b617-33bc5b2b7d79,7,7-paths-and-parameters,Paths,5
+137605b9-1dc8-4865-9ce9-622d594c77d1,323f2bff-0ba4-4ae9-b617-33bc5b2b7d79,8,8-https,HTTPS,2
+f930fd5b-d8c0-4124-8068-bff7910845d3,323f2bff-0ba4-4ae9-b617-33bc5b2b7d79,9,9-errors,Errors,2
+84012819-e0de-4339-b665-124c961e61aa,323f2bff-0ba4-4ae9-b617-33bc5b2b7d79,10,10-curl,cURL,5
+96d7b41f-0725-4562-a183-7dd53d9fbc83,3a8d6b13-c064-424d-bd09-5e09ceaddfea,1,1-config,Config,3
+22c722e9-363b-4fbd-88cd-537165883151,3a8d6b13-c064-424d-bd09-5e09ceaddfea,2,2-database,Database,5
+8676c596-8b74-4a97-8ca6-cdfa467ecb03,3a8d6b13-c064-424d-bd09-5e09ceaddfea,3,3-rss,RSS,3
+c0a8755e-9e07-4d2c-b22a-b85b723062c3,3a8d6b13-c064-424d-bd09-5e09ceaddfea,4,4-following,Following,3
+2f8c1a4d-fb3f-4ed8-81bf-2fd036d0d8a2,3a8d6b13-c064-424d-bd09-5e09ceaddfea,5,5-aggregate,Aggregate,4
+9e6acea2-8081-404d-9c34-3b5f677fa580,3b39d0f6-f944-4f1b-832d-a1daba32eda4,1,1-variables,Variables,14
+e77895e8-9f3b-4670-92b2-89d8091d710f,3b39d0f6-f944-4f1b-832d-a1daba32eda4,2,2-constants-formatting,Constants and Formatting,9
+e784c584-f6a7-4c21-bcef-a6c800aa4491,3b39d0f6-f944-4f1b-832d-a1daba32eda4,3,3-conditionals,Conditionals,4
+10b92b5a-6687-474e-9df0-e215b7d0a46d,3b39d0f6-f944-4f1b-832d-a1daba32eda4,4,4-functions,Functions,17
+59d90390-f479-4472-bb16-9af599285229,3b39d0f6-f944-4f1b-832d-a1daba32eda4,5,5-structs,Structs,10
+7faa7ccf-4fc0-406d-90b7-dac16e72f6c3,3b39d0f6-f944-4f1b-832d-a1daba32eda4,6,6-interfaces,Interfaces,11
+238a836c-56a2-4e0d-8e32-fd796a145272,3b39d0f6-f944-4f1b-832d-a1daba32eda4,7,7-errors,Errors,7
+eeb7c86b-9544-4ce9-81d4-6d4de1414a4f,3b39d0f6-f944-4f1b-832d-a1daba32eda4,8,8-loops,Loops,6
+9646a1d9-c092-49a6-98b5-794836615adb,3b39d0f6-f944-4f1b-832d-a1daba32eda4,9,9-slices,Slices,13
+d08e4dde-e310-4626-ae44-5c414c5b7043,3b39d0f6-f944-4f1b-832d-a1daba32eda4,10,10-maps,Maps,7
+cf9303e7-45a2-4ecb-8b89-847832112f79,3b39d0f6-f944-4f1b-832d-a1daba32eda4,11,11-pointers,Pointers,9
+5366184e-931d-4e30-80b4-f0ccde502d79,3b39d0f6-f944-4f1b-832d-a1daba32eda4,12,12-packages-modules,Packages and Modules,13
+ba188ac9-c0f7-477f-bad1-4a11e4f9086e,3b39d0f6-f944-4f1b-832d-a1daba32eda4,13,13-channels,Channels,10
+33367e35-0269-48e0-aa81-c0371524ad8c,3b39d0f6-f944-4f1b-832d-a1daba32eda4,14,14-mutexes,Mutexes,5
+ba8aefe0-ccb8-4de7-94c1-79c8110c712e,3b39d0f6-f944-4f1b-832d-a1daba32eda4,15,15-generics,Generics,9
+8c934735-383b-4174-af23-b782d10e5913,3b39d0f6-f944-4f1b-832d-a1daba32eda4,16,16-enums,Enums,3
+8d144adc-73ab-4d8a-b66f-51d7c2ad378d,3b39d0f6-f944-4f1b-832d-a1daba32eda4,17,17-go-facts,Quiz,1
+a0bc7ba2-f68d-4651-9d4d-a9fa19b0152c,3e050063-c904-40ee-9ace-192ae26c6df4,1,1-cloud-computing,Cloud Computing,7
+559e6a2c-a759-4622-8dd0-6d253aa8a604,3e050063-c904-40ee-9ace-192ae26c6df4,2,2-networking,Networking - VPCs,6
+97523fbe-9c0c-42ba-900b-86e6a7b806f9,3e050063-c904-40ee-9ace-192ae26c6df4,3,3-ec2,EC2 - Elastic Compute Cloud,17
+d7c76e9a-2256-4440-b4a2-bb2a1ac96464,3e050063-c904-40ee-9ace-192ae26c6df4,4,4-rds,RDS - Relational Database Service,8
+5f413134-67a1-4bf9-9158-47a1d954918f,3e050063-c904-40ee-9ace-192ae26c6df4,5,5-iam,IAM - Identity and Access Management,11
+27765abe-41fa-484b-b1d7-9edac60cbe9b,3e050063-c904-40ee-9ace-192ae26c6df4,6,6-monitoring,Monitoring - CloudWatch,7
+d7346c4d-8df5-4ed9-927e-4af70d84f469,3e050063-c904-40ee-9ace-192ae26c6df4,7,7-dns,DNS – Route 53,6
+965268da-2641-4064-bd5f-e047879f82e9,3e050063-c904-40ee-9ace-192ae26c6df4,8,8-s3,S3 - Simple Storage Service,3
+fb8c583d-0456-41fc-b7f4-47c1b096889f,3e050063-c904-40ee-9ace-192ae26c6df4,9,9-cloudfront,CDN – CloudFront,7
+b2d8d8d2-bcca-4a95-8bf9-ed7381eadc8a,3e050063-c904-40ee-9ace-192ae26c6df4,10,10-ecs,ECS - Elastic Container Service,13
+25de333d-df1d-4ebb-8ef2-6ecf94e89a47,3e050063-c904-40ee-9ace-192ae26c6df4,11,11-lambda,Serverless Functions – Lambda,7
+138ec63d-dd5f-4ead-8fca-eca98dd34b9a,59fbb2aa-7d67-4e88-bac8-42f49798a9f5,1,1-setup,Setup,6
+44616dc4-df2a-4342-ac5b-d71f24892ce5,59fbb2aa-7d67-4e88-bac8-42f49798a9f5,2,2-crawling,Crawling,3
+96b8ac0e-b05d-4303-b2cb-d7cd943fc0af,59fbb2aa-7d67-4e88-bac8-42f49798a9f5,3,3-concurrency,Concurrency,2
+84cebfeb-a293-4c4a-97b1-624efdc04a0c,59fbb2aa-7d67-4e88-bac8-42f49798a9f5,4,4-reporting,Reporting,3
+cc432d80-1fb1-4a2e-8aa8-7a455a8a1ff1,5d804c54-887a-4c1c-b8c7-b6436f3a132e,1,1-why-http,Why HTTP?,9
+32b924f8-c32a-458b-bab4-2eab421749de,5d804c54-887a-4c1c-b8c7-b6436f3a132e,2,2-dns,DNS,5
+ae6b0872-c370-41a7-8ba9-f54e216afaec,5d804c54-887a-4c1c-b8c7-b6436f3a132e,3,3-uris,URIs,7
+25b4fa47-11ff-4d9e-b6da-a21b5f706781,5d804c54-887a-4c1c-b8c7-b6436f3a132e,4,4-errors,Errors,3
+2201352e-f0d7-48eb-bcea-d6d9aa9e0db4,5d804c54-887a-4c1c-b8c7-b6436f3a132e,5,5-headers,Headers,4
+6a6cb434-75e6-4272-8b38-0d950f7c9091,5d804c54-887a-4c1c-b8c7-b6436f3a132e,6,6-json,JSON,6
+bbcdbb43-4edf-4574-b4f2-75e3f8503713,5d804c54-887a-4c1c-b8c7-b6436f3a132e,7,7-http-methods,Methods,8
+663b01c3-effb-45cb-b004-898ef9c4cc06,5d804c54-887a-4c1c-b8c7-b6436f3a132e,8,8-paths-and-parameters,Paths,5
+9c7ae8fb-b687-464e-8254-5aab82aea4d7,5d804c54-887a-4c1c-b8c7-b6436f3a132e,9,9-https,HTTPS,2
+c5885a29-9e05-435c-9d99-55c986b5d647,5d804c54-887a-4c1c-b8c7-b6436f3a132e,10,10-zod,Runtime Validation,4
+0494bed0-967c-4282-a6e1-c3259cbce489,6321ddbf-49eb-4748-9737-6bc12e8bb705,1,1-symmetric-encryption,Symmetric Encryption,8
+99319585-5ff2-4a4b-877e-b8dc9c13d6e2,6321ddbf-49eb-4748-9737-6bc12e8bb705,2,2-encoding,Encoding,4
+c4dd159c-ff35-481b-bf4c-57749572a1b7,6321ddbf-49eb-4748-9737-6bc12e8bb705,3,3-brute-force,Brute Force,4
+728781f0-241e-41e9-aced-4d1010085caf,6321ddbf-49eb-4748-9737-6bc12e8bb705,4,4-caesar-cipher,Caesar Cipher,3
+5ba13a5c-f233-4228-ae93-57dd6d9c59cf,6321ddbf-49eb-4748-9737-6bc12e8bb705,5,5-xor,XOR,4
+7f5f8ed4-629c-4ab3-9b7e-d46540791312,6321ddbf-49eb-4748-9737-6bc12e8bb705,6,6-stream-cipher,Stream Ciphers,4
+7dad2d2b-2104-4ba9-8c4d-fda31de97469,6321ddbf-49eb-4748-9737-6bc12e8bb705,7,7-block-cipher,Block Ciphers,6
+135bb434-b1f6-4a1a-96b3-59864c639cc7,6321ddbf-49eb-4748-9737-6bc12e8bb705,8,8-des,DES,8
+687091a3-815f-42f6-ac2a-2a4f5165e48f,6321ddbf-49eb-4748-9737-6bc12e8bb705,9,9-aes,AES,4
+bdaa6a55-4d79-45b6-9f12-15053f8200b1,6321ddbf-49eb-4748-9737-6bc12e8bb705,10,10-asymetric-encryption,Asymmetric Encryption,2
+323a6cc7-0a55-4a20-a509-df75b34184cd,6321ddbf-49eb-4748-9737-6bc12e8bb705,11,11-rsa,RSA,11
+f03dbe33-320d-4d10-9ca1-a39fbd34c577,6321ddbf-49eb-4748-9737-6bc12e8bb705,12,12-hash-functions,Hash Functions,7
+26ab8b92-5d0a-407c-aaac-c0d4142f59eb,6321ddbf-49eb-4748-9737-6bc12e8bb705,13,13-digital-signatures,Digital Signatures,8
+80b772b7-f7e4-49b5-b705-708b36404fb5,6321ddbf-49eb-4748-9737-6bc12e8bb705,14,14-kdf,KDFs,5
+836a1034-e394-4e66-aa61-9b264be9f0bb,66c3d478-affc-4967-8171-bbc79b8e3cf1,1,1-llms,LLMs,7
+83607176-554a-485e-bc5e-050ec007674b,66c3d478-affc-4967-8171-bbc79b8e3cf1,2,2-functions,Functions,6
+2e26b66a-0c04-46bb-8ad1-64c5b61f1c99,66c3d478-affc-4967-8171-bbc79b8e3cf1,3,3-function-calling,Function Calling,4
+23b3a056-c18b-4f77-8a71-61d704cfdba2,66c3d478-affc-4967-8171-bbc79b8e3cf1,4,4-agents,Agents,3
+96a40c97-42fc-4260-99cd-341298d44e2e,6e3b98ed-44ea-437e-aae2-581a03bb318b,1,1-streams,HTTP Streams,5
+6f924e5c-181c-4210-b7f7-dc5707670b28,6e3b98ed-44ea-437e-aae2-581a03bb318b,2,2-tcp,TCP,4
+2cf67e88-3adf-4977-8dd4-e3d9e2c2976d,6e3b98ed-44ea-437e-aae2-581a03bb318b,3,3-requests,Requests,4
+ecf73030-21ed-413f-890e-c0142832f528,6e3b98ed-44ea-437e-aae2-581a03bb318b,4,4-request-lines,Request Lines,6
+a77fc0bd-d05e-4e06-be6f-3381e7045f71,6e3b98ed-44ea-437e-aae2-581a03bb318b,5,5-headers,HTTP Headers,5
+f4f988b0-1c2e-4d22-a2e7-07985725e183,6e3b98ed-44ea-437e-aae2-581a03bb318b,6,6-body,HTTP Body,3
+65e936f1-97a7-44ac-9fce-fd1d899ee0ca,6e3b98ed-44ea-437e-aae2-581a03bb318b,7,7-responses,HTTP Responses,7
+c9e8058d-d420-4ead-8176-b2513c0b18fb,6e3b98ed-44ea-437e-aae2-581a03bb318b,8,8-chunked,Chunked Encoding,5
+cbb1076f-11a9-402a-b00c-0284196c516d,6e3b98ed-44ea-437e-aae2-581a03bb318b,9,9-binary-data,Binary Data,2
+135968a8-ac6f-4d43-837c-4c8571ec5109,6e6236f7-6f6b-45e3-859a-5fd0084754aa,1,1-install,Install,6
+0f1564a2-3201-4fc8-b91a-032c0cf4be61,6e6236f7-6f6b-45e3-859a-5fd0084754aa,2,2-pods,Pods,3
+d09f6dd6-b82c-4c83-82d8-5e6a793ad681,6e6236f7-6f6b-45e3-859a-5fd0084754aa,3,3-deployments,Deployments,5
+a557630f-2c9b-4eaa-867d-b32c1e74df0b,6e6236f7-6f6b-45e3-859a-5fd0084754aa,4,4-configmaps,ConfigMaps,4
+32cff85b-9d46-4893-9c1a-97639c2b812d,6e6236f7-6f6b-45e3-859a-5fd0084754aa,5,5-services,Services,5
+f0d867d9-5e16-4b05-826a-7f7103643d8f,6e6236f7-6f6b-45e3-859a-5fd0084754aa,6,6-gateway,Gateway,5
+f4902919-2c7d-44f4-80d9-3679d4165d42,6e6236f7-6f6b-45e3-859a-5fd0084754aa,7,7-storage,Storage,6
+8e3a4fb8-335c-4cc5-adb0-e297aad5a518,6e6236f7-6f6b-45e3-859a-5fd0084754aa,8,8-namespaces,Namespaces,4
+bdd9174c-e120-4d98-9954-c509b68586e0,6e6236f7-6f6b-45e3-859a-5fd0084754aa,9,9-scaling,Scaling,9
+932f4558-9ed8-45f0-9e17-9483976e7fd5,6e6236f7-6f6b-45e3-859a-5fd0084754aa,10,10-nodes,Nodes,4
+73f26ffc-9738-46a1-81ca-eea8fb0556b7,70c1c7e6-15af-4396-b2bd-3e1731a50bef,1,1-project,Placeholder,4
+67214b76-2e4b-4fc1-9610-2cf8c7c1c3a2,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,1,1-algorithms,Algorithms Intro,4
+b509006e-8353-41cd-a764-86325d76dac7,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,2,2-math,Math,11
+547d18be-12c3-49f9-bf1e-95be5edf1970,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,3,3-big-o,Big-O Analysis,10
+eb53ba28-6b51-4fde-81c8-bbbcb89721ac,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,4,4-sorting,Sorting Algorithms,15
+695566fd-b98d-4127-aa0e-aef84f753d78,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,5,5-exponential,Exponential Time,9
+a9d59658-4e3c-441e-973b-147cc3c7e9de,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,6,6-data-structures-intro,Data Structures Intro,4
+61362b33-a3cc-4ad7-b27c-a2dfaf6cda48,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,7,7-stacks,Stacks,5
+a96ca39e-3b99-4a7a-ad9b-37c8e1a61ff6,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,8,8-queues,Queues,4
+eaa06262-52b4-4ec0-97ff-24c91e78271a,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,9,9-linked-lists,Linked Lists,9
+36c4edda-52be-4679-a7d4-8fd81c7f7bdb,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,10,10-binary-trees,Binary Trees,12
+5b493687-06f0-4761-9d38-627f07829adf,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,11,11-red-black-trees,Red Black Trees,6
+d698f2b9-8526-4a11-9e8c-ad45890bd220,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,12,12-hashmaps,Hashmaps,7
+61e9d21f-63e5-4e9f-b294-4c1972d043ab,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,13,13-tries,Tries,8
+b4110935-3415-4e52-9370-d7db0a6d7619,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,14,14-graphs,Graphs,6
+35d2354e-1601-42a4-b583-c38a3577e891,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,15,15-bfs-dfs,BFS and DFS,4
+08c65556-ef5f-4967-a360-af5b16ba906e,7bbb53ed-2106-4f6b-b885-e7645c2ff9d8,16,16-np,P vs NP,13
+4efe4316-0779-4ad0-affd-1e2af2cf7741,81b7293c-60aa-40c7-a158-7c87428f6031,1,1-servers,Servers,10
+e0a69143-50b5-4744-9e46-d1d93bd0677a,81b7293c-60aa-40c7-a158-7c87428f6031,2,2-routing,Routing,4
+830761cf-02f9-40aa-ab55-68d34b1de617,81b7293c-60aa-40c7-a158-7c87428f6031,3,3-architecture,Architecture,4
+a292bef1-9201-492a-8dd5-b387758b5b02,81b7293c-60aa-40c7-a158-7c87428f6031,4,4-json,JSON,4
+831967e6-714e-422c-9be4-7e79f616dc52,81b7293c-60aa-40c7-a158-7c87428f6031,5,5-storage,Storage,10
+ee4fcf6c-9624-49af-ad65-b9f22ecd2e86,81b7293c-60aa-40c7-a158-7c87428f6031,6,6-authentication,Authentication,10
+25191a06-8367-470a-9dbb-66eec8d6dffb,81b7293c-60aa-40c7-a158-7c87428f6031,7,7-authorization,Authorization,3
+eb11b96c-c18d-4fba-aa63-53ea5a1faf3c,81b7293c-60aa-40c7-a158-7c87428f6031,8,8-webhooks,Webhooks,3
+95ec98d8-b751-453d-b8ff-6afad42031f1,81b7293c-60aa-40c7-a158-7c87428f6031,9,9-documentation,Documentation,4
+cd860e7b-ce25-45bf-af87-085eaa63d949,8926592f-99b6-4398-a02f-f52e20677f64,1,1-c-basics,C Basics,24
+3dfca800-c9fe-4273-9076-944a33eacc66,8926592f-99b6-4398-a02f-f52e20677f64,2,2-structs,Structs,6
+e2cd1c80-0978-4c53-9c1b-0f3852bc0ea3,8926592f-99b6-4398-a02f-f52e20677f64,3,3-pointers,Pointers,17
+b9c7a7bc-e877-4576-b544-292c808acc01,8926592f-99b6-4398-a02f-f52e20677f64,4,4-enums,Enums,4
+71a9fe36-056c-42d4-a7e7-bf09cb1cfa4c,8926592f-99b6-4398-a02f-f52e20677f64,5,5-unions,Unions,4
+e85acd7f-434f-4de3-b4cb-a9713bd48c35,8926592f-99b6-4398-a02f-f52e20677f64,6,6-stack-and-heap,Stack and Heap,8
+a9508b0d-45e8-416c-b096-4fccd414b411,8926592f-99b6-4398-a02f-f52e20677f64,7,7-advanced-pointers,Advanced Pointers,6
+b92d070a-c1e9-4a60-a68c-2f50ff603917,8926592f-99b6-4398-a02f-f52e20677f64,8,8-low-level-stack,Stack Data Structure,6
+598587b7-4d7a-4fe1-bbd6-82a0e14c12c4,8926592f-99b6-4398-a02f-f52e20677f64,9,9-objects,Objects,10
+54a5f7a7-7a9f-4b85-b81b-4cb8f99527a0,8926592f-99b6-4398-a02f-f52e20677f64,10,10-refcount-gc,Refcounting GC,7
+f2cb905c-b8a5-407b-8261-723c1fd0e387,8926592f-99b6-4398-a02f-f52e20677f64,11,11-mark-and-sweep-gc,Mark and Sweep GC,10
+294f069d-a5c1-4ebb-8c0d-6a36c6f3fb98,90a18541-cdac-4b0c-a60f-7794fdbc9886,1,1-config,Config,4
+d3dd45dd-d5ba-4b71-b330-9525c9665ed8,90a18541-cdac-4b0c-a60f-7794fdbc9886,2,2-database,Database,5
+20193e8c-92ab-46c4-bfe3-7f98ec013e26,90a18541-cdac-4b0c-a60f-7794fdbc9886,3,3-rss,RSS,3
+245e4423-74ee-42d2-9e46-027432c7f70d,90a18541-cdac-4b0c-a60f-7794fdbc9886,4,4-following,Following,3
+791821ac-e4a8-4efc-89f1-1d30c10ada39,90a18541-cdac-4b0c-a60f-7794fdbc9886,5,5-aggregate,Aggregate,4
+1b1a9fd1-2d67-4393-b741-ed8d63e3456d,93174165-cfaf-4201-a5b6-7da1864c9792,1,1-pub-sub-architecture,Pub/Sub Architecture,4
+cc7e8a74-3466-443a-9b6d-cc247fdee0c6,93174165-cfaf-4201-a5b6-7da1864c9792,2,2-message-brokers,Message Brokers,5
+7d097d2d-6b74-471d-9061-d70b05b7a0c1,93174165-cfaf-4201-a5b6-7da1864c9792,3,3-publishers-and-queues,Publishers & Queues,9
+5eb4e032-e82c-446c-9559-6bc485c82965,93174165-cfaf-4201-a5b6-7da1864c9792,4,4-subscribers-routing,Subscribers & Routing,4
+d200e578-aea9-47b5-ad4d-7bf3fe648d49,93174165-cfaf-4201-a5b6-7da1864c9792,5,5-delivery,Delivery,6
+94b6ed5e-2521-4a64-bec0-76b9abc905b3,93174165-cfaf-4201-a5b6-7da1864c9792,6,6-serialization,Serialization,4
+87cc7af9-4b4d-4ba6-9899-db5cb78776a7,93174165-cfaf-4201-a5b6-7da1864c9792,7,7-scalability,Scalability,5
+a260a2c7-5233-45c4-8d1e-ca4af7a714da,933d6dd0-b21a-488e-8ece-469bbef28652,1,1-setup,Setup,6
+0abf5901-0c15-4d12-9f55-905f3808bd62,933d6dd0-b21a-488e-8ece-469bbef28652,2,2-repo,Repositories,6
+e685c600-7553-4a43-8cce-fd1223310b2e,933d6dd0-b21a-488e-8ece-469bbef28652,3,3-internals,Internals,7
+145bc871-45bb-4b66-a141-9c5cec74ab1b,933d6dd0-b21a-488e-8ece-469bbef28652,4,4-config,Config,6
+1087e186-865f-4e29-b6c6-8fae72ffae35,933d6dd0-b21a-488e-8ece-469bbef28652,5,5-branching,Branching,8
+93efa343-b684-4294-b23b-f6e72d35825e,933d6dd0-b21a-488e-8ece-469bbef28652,6,6-merge,Merge,5
+aa45b1eb-c894-4cd0-9bb9-fe39136ae10b,933d6dd0-b21a-488e-8ece-469bbef28652,7,7-rebase,Rebase,4
+591c400f-ad27-4f63-86a7-986134a8e049,933d6dd0-b21a-488e-8ece-469bbef28652,8,8-reset,Reset,4
+f81b9f0d-eb9a-4df9-b8ac-18db5522c18e,933d6dd0-b21a-488e-8ece-469bbef28652,9,9-remote,Remote,7
+7385dc0a-0faa-41e5-9a79-fd773a03dc07,933d6dd0-b21a-488e-8ece-469bbef28652,10,10-github,GitHub,7
+882ddd2c-c5dd-4539-a869-78839679c6a0,933d6dd0-b21a-488e-8ece-469bbef28652,11,11-gitignore,Gitignore,4
+2e692a15-2b55-4a3e-af24-8c2172a67188,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,1,1-types,Types,6
+e379f770-80f3-434f-a492-bcb9ac8cca62,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,2,2-functions,Functions,6
+cf8273b8-4bef-45db-af09-c2c070bb7baa,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,3,3-unions,Unions,7
+e28b2d62-124d-43e8-bd49-fdc0869980a0,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,4,4-arrays,Arrays,5
+bd7f0453-a773-46e1-bba2-8935ea84489e,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,5,5-objects,Objects,14
+2bb54a50-7c17-4fc4-ab17-7d4e685aa1ce,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,6,6-tuples,Tuples,7
+5158d06f-c70b-4d6c-ab42-7a806956aea6,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,7,7-intersections,Intersections,5
+a61add97-276e-4bc9-83ac-97c92db9566c,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,8,8-interfaces,Interfaces,5
+b423340f-a8ee-4aee-a1d2-7b51063f7e90,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,9,9-enums,Enums,5
+d7b48428-2c59-4c38-a6ee-d8d7ce428b20,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,10,10-narrowing,Type Narrowing,10
+1344bc45-2b2f-46be-8e79-c9d718ef6d62,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,11,11-classes,Classes,9
+74eb7859-f7de-437f-b6fa-26352ee73866,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,12,12-utility-types,Utility Types,7
+3df70a2a-47c1-47d5-b259-3a50c6732902,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,13,13-generics,Generics,6
+34314ff0-bff1-4ce8-accf-8de7d7490b00,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,14,14-conditional-types,Conditional Types,5
+540b16e1-53a3-4b90-ba37-9237b98e5854,95d9af8c-aabb-4c13-b68a-d4b05c4ec959,15,15-local-development,Local Development,8
+7a95f530-aebb-41b7-90a7-74519f7da877,99abfd40-9396-4a81-9a97-c0f503408f14,1,1-file-storage,File Storage,9
+c187c9f5-b367-4efd-87b0-799999ca5b42,99abfd40-9396-4a81-9a97-c0f503408f14,2,2-cache,Caching,4
+d6482d45-bf5c-4d16-ba87-a9f4f981bfea,99abfd40-9396-4a81-9a97-c0f503408f14,3,3-serverless-storage,AWS S3,6
+63b1b79b-43b0-4176-84ec-c8cf523234f5,99abfd40-9396-4a81-9a97-c0f503408f14,4,4-object-storage,Object Storage,3
+367e1458-6663-4a1d-a58f-c49233ce3c6f,99abfd40-9396-4a81-9a97-c0f503408f14,5,5-streaming-video,Video Streaming,4
+702f158f-4134-43e9-83a2-3aba1eede74c,99abfd40-9396-4a81-9a97-c0f503408f14,6,6-security,Security,7
+6077ac3e-9177-421f-9666-15d14ce24152,99abfd40-9396-4a81-9a97-c0f503408f14,7,7-cdns,CDNs,5
+6abeb866-47fd-4139-8764-c01071b6715b,99abfd40-9396-4a81-9a97-c0f503408f14,8,8-resilience,Resiliency,5
+e6d979c6-6f99-42a7-bf07-372f4cc82303,a70429b1-0d3f-4b1d-8b5a-f43c2ab5a157,1,1-observability,Observability,3
+d5f52190-ee8a-4596-9e5a-e96e0aa38e3d,a70429b1-0d3f-4b1d-8b5a-f43c2ab5a157,2,2-logging,Logging,8
+b1b50392-0f9a-43cd-a256-127f1877b4ee,a70429b1-0d3f-4b1d-8b5a-f43c2ab5a157,3,3-structured-logging,Structured Logging,6
+803e728b-60e2-4eb9-81ef-e9cd268e01b1,a70429b1-0d3f-4b1d-8b5a-f43c2ab5a157,4,4-log-strategies,Log Strategies,5
+aee9335d-2f4b-4e35-8e89-cbb8a16b9808,a70429b1-0d3f-4b1d-8b5a-f43c2ab5a157,5,5-logging-errors,Logging Errors,6
+cfa9a12e-4579-4824-ad27-e7db70443ddf,a70429b1-0d3f-4b1d-8b5a-f43c2ab5a157,6,6-logging-context,Logging Context,7
+ffb17a3f-8f6e-412e-9669-83f5c8c7f13d,a70429b1-0d3f-4b1d-8b5a-f43c2ab5a157,7,7-log-storage,Log Storage,5
+08de99ed-919c-46f4-bce0-e8b588d8bad2,a70429b1-0d3f-4b1d-8b5a-f43c2ab5a157,8,8-log-security,Log Security,6
+8c6753db-916a-4677-92f0-e46e004e75b2,a70429b1-0d3f-4b1d-8b5a-f43c2ab5a157,9,9-metrics,Metrics,10
+4514de40-06b5-4222-9a11-44cace343684,a70429b1-0d3f-4b1d-8b5a-f43c2ab5a157,10,10-alerting,Alerting,3
+045b08c1-f99e-4231-85f6-9eb230f62253,a70429b1-0d3f-4b1d-8b5a-f43c2ab5a157,11,11-profiling,Profiling,7
+0d1bf691-299a-4676-97d0-ebe7942c4de3,a70429b1-0d3f-4b1d-8b5a-f43c2ab5a157,12,12-tracing,Tracing,7
+46552e33-33aa-44ec-a34e-29bf0c7624f6,aaad49fb-0dc5-43c6-992c-96d3f83ee663,1,1-dijkstras-algorithm,Dijkstra's,10
+0fe8cf32-eaff-49c4-b77e-d67084d7e3ea,aaad49fb-0dc5-43c6-992c-96d3f83ee663,2,2-bellman-ford,Bellman-Ford,6
+72369c00-8fbc-4002-9a02-cc8a30e09958,aaad49fb-0dc5-43c6-992c-96d3f83ee663,3,3-heaps,Heaps,6
+8afd1b09-bc41-4f84-bbca-fd93b2c128fc,aaad49fb-0dc5-43c6-992c-96d3f83ee663,4,4-a-star,A* Search,5
+bbccad13-fcde-4694-b838-65a5c7777315,aaad49fb-0dc5-43c6-992c-96d3f83ee663,5,5-n-queens,N Queens,8
+4d4bfeff-8474-485e-99c7-9390dc6fea0d,aaad49fb-0dc5-43c6-992c-96d3f83ee663,6,6-dynamic-programming,Dynamic Programming,5
+bafae3f8-fc5c-482b-a4f8-226791236ccc,aaad49fb-0dc5-43c6-992c-96d3f83ee663,7,7-edit-distance,Edit Distance,6
+b34c34fe-5737-45cb-90f2-6fcadfd9036f,aaad49fb-0dc5-43c6-992c-96d3f83ee663,8,8-linear-programming,Linear Programming,17
+c54c5fc2-3c60-44db-b55a-c00d497731a9,b1459f0c-21eb-41e5-b7f3-562ef69d344c,1,1-what-is-functional,Functional Programming,11
+04739b44-a109-4e02-afb2-f3557018cb95,b1459f0c-21eb-41e5-b7f3-562ef69d344c,2,2-first-class-higher-order,First-Class Functions,9
+043ff3b9-9030-4c38-b6d8-b309d75f6058,b1459f0c-21eb-41e5-b7f3-562ef69d344c,3,3-pure-functions,Pure Functions,11
+3d83eca3-851f-4389-963a-05a26fdf7342,b1459f0c-21eb-41e5-b7f3-562ef69d344c,4,4-recursion,Recursion,10
+ca46d11b-9a89-486d-a622-23db8569e5eb,b1459f0c-21eb-41e5-b7f3-562ef69d344c,5,5-function-transformations,Function Transformations,5
+79b52191-033f-4bb5-8da3-bf7546ba4c95,b1459f0c-21eb-41e5-b7f3-562ef69d344c,6,6-closures,Closures,4
+bdf1499b-98d1-401d-9d31-7b593c61e1b5,b1459f0c-21eb-41e5-b7f3-562ef69d344c,7,7-currying,Currying,5
+351ec8e5-50d3-4d49-8c14-9b35cd6760b6,b1459f0c-21eb-41e5-b7f3-562ef69d344c,8,8-decorators,Decorators,7
+48caa50e-3880-45ce-afa1-600bd4f3f544,b1459f0c-21eb-41e5-b7f3-562ef69d344c,9,9-sum-types,Sum Types,6
+efe964b6-fc9f-44ad-b4a8-0fcd9f6e7e69,b5ed47ec-17d9-4b14-90aa-81b1d4e638c0,1,1-owasp,OWASP,6
+670c3beb-4f3f-422e-aee3-95ceba78eb97,b5ed47ec-17d9-4b14-90aa-81b1d4e638c0,2,2-authentication,Authentication,13
+dc021f94-a1bd-4158-a149-9bfb0cc7cc05,b5ed47ec-17d9-4b14-90aa-81b1d4e638c0,3,3-multi-factor-authentication,Multi-Factor Authentication,6
+5aae9dc8-2322-4f37-a751-8294a0ab18ba,b5ed47ec-17d9-4b14-90aa-81b1d4e638c0,4,4-authorization,Authorization,9
+85951d41-f317-47d7-aebe-b2f5b448492f,b5ed47ec-17d9-4b14-90aa-81b1d4e638c0,5,5-injection,Injection,11
+4c5a490e-8cc3-4d30-9da9-d7bf1df4e160,b5ed47ec-17d9-4b14-90aa-81b1d4e638c0,6,6-client-side-security,Client-Side Security,12
+23353899-3049-4d0f-b3bc-f3d81483daae,b5ed47ec-17d9-4b14-90aa-81b1d4e638c0,7,7-data-leaks,Data Leaks,4
+aa265bbb-0e21-4a49-8a4c-304dcf9546c8,b5ed47ec-17d9-4b14-90aa-81b1d4e638c0,8,8-infrastructure-security,Infrastructure Security,13
+d521ad22-b125-4d1b-a5f4-38ee95b0be4b,b5ed47ec-17d9-4b14-90aa-81b1d4e638c0,9,9-secure-transport,Secure Transport,3
+fd998436-9e01-47b8-b8a0-feb36f9948cb,b5ed47ec-17d9-4b14-90aa-81b1d4e638c0,10,10-secure-storage,Secure Storage,9
+0a14e176-81de-4892-b6ed-5dc108b98427,b5ed47ec-17d9-4b14-90aa-81b1d4e638c0,11,11-ddos,DDoS,12
+156c79c9-95fd-4a8e-a8ff-303b37f8489a,b5ed47ec-17d9-4b14-90aa-81b1d4e638c0,12,12-incident-response,Incident Response,7
+81d1e8da-aaf8-4f92-a88a-53015e985b34,b6ac3462-d76f-453b-bd5d-5d7fe07cdadb,1,1-repl,REPL,5
+ff3bed7e-695d-42ef-abbc-1bf7970455f6,b6ac3462-d76f-453b-bd5d-5d7fe07cdadb,2,2-cache,Cache,6
+98eabaf2-743f-4797-86d1-07a45bb53ffc,b6ac3462-d76f-453b-bd5d-5d7fe07cdadb,3,3-pokedex,Pokedex,2
+d2149470-9993-4310-97e8-bdf47dd6baf5,b9d8cc18-455b-4531-b9ca-e134c7dba3df,1,1-pygame,Pygame,4
+c906d2f4-6d48-460c-9695-539505835c91,b9d8cc18-455b-4531-b9ca-e134c7dba3df,2,2-gameloop,Gameloop,4
+3b35c9be-e1a7-46f9-a5e7-5ccc91b4469f,b9d8cc18-455b-4531-b9ca-e134c7dba3df,3,3-player,Player,5
+5f80b7d9-2d9a-4452-bc80-76d82b4c48f1,b9d8cc18-455b-4531-b9ca-e134c7dba3df,4,4-asteroids,Asteroids,7
+995c212c-1f2c-44b6-9cf8-a1ed78ce4841,bc0dc34b-025a-4d97-b7a0-382aa21533aa,1,1-what-is-sql,Introduction,7
+9202464f-4cc4-4fe3-ad31-9fc9e2dc4509,bc0dc34b-025a-4d97-b7a0-382aa21533aa,2,2-tables,Tables,10
+09053965-3576-48b4-a9eb-a3d0f0647f53,bc0dc34b-025a-4d97-b7a0-382aa21533aa,3,3-constraints,Constraints,7
+206d09da-92c2-4534-8383-34e523843093,bc0dc34b-025a-4d97-b7a0-382aa21533aa,4,4-crud,CRUD,13
+0e835051-ee59-4302-ac59-edd6e56fcecf,bc0dc34b-025a-4d97-b7a0-382aa21533aa,5,5-basic-queries,Basic Queries,11
+8f54f0b3-bd4c-4abf-870c-4a6f1c230662,bc0dc34b-025a-4d97-b7a0-382aa21533aa,6,6-structuring,Structuring,6
+487b805c-08ce-45ea-8aa7-9b8f6ff1ec3d,bc0dc34b-025a-4d97-b7a0-382aa21533aa,7,7-aggregations,Aggregations,10
+d6dcf9dc-c63a-43c1-a490-44c6822e2948,bc0dc34b-025a-4d97-b7a0-382aa21533aa,8,8-subqueries,Subqueries,5
+4d39d5e5-3cfd-4973-b4df-53dfa587cfbc,bc0dc34b-025a-4d97-b7a0-382aa21533aa,9,9-normalization,Normalization,13
+11ec7e74-772b-4b62-a6af-77690e662c23,bc0dc34b-025a-4d97-b7a0-382aa21533aa,10,10-joining-tables,Joins,10
+524ca4fe-2f9c-4306-adfc-6e50714a6ffd,bc0dc34b-025a-4d97-b7a0-382aa21533aa,11,11-performance,Performance,5
+13c4beb4-a973-4121-8096-edf942ffa60d,bc7a07ef-ab87-42ab-80de-e7261f2c58a0,1,1-the-command-line,The Command Line,7
+010ec095-9148-436f-8979-91c4e9f49d38,bc7a07ef-ab87-42ab-80de-e7261f2c58a0,2,2-the-filesystem,Filesystems,17
+d7b7c367-e3f0-4d46-99bb-c4dfdbcabb6f,bc7a07ef-ab87-42ab-80de-e7261f2c58a0,3,3-programs,Programs,7
+0424b528-18b2-4655-a525-7bfd3fa57dee,bc7a07ef-ab87-42ab-80de-e7261f2c58a0,4,4-input-output,Input/Output,9
+ecdaf257-527a-49b6-8b19-8a99c4658324,bc7a07ef-ab87-42ab-80de-e7261f2c58a0,5,5-local-cli,Local CLI,12
+fe5b3554-f3ba-4b3e-9671-d188a353db01,bc7a07ef-ab87-42ab-80de-e7261f2c58a0,6,6-permissions,Permissions,8
+f8508276-0ce4-4b29-a320-8b938d7a382d,bc7a07ef-ab87-42ab-80de-e7261f2c58a0,7,7-editors-and-packages,Editors and Packages,6
+9d7126cf-ab32-4123-9c5a-c0024790ca76,bfc68e84-1d2d-461e-a8cd-ce94182d8731,1,1-fork,Fork,6
+63bcf332-c0c7-4ea9-bbb0-1c3158db1e7d,bfc68e84-1d2d-461e-a8cd-ce94182d8731,2,2-reflog,Reflog,5
+dd6a82e3-8d24-4375-8d3d-65ac4d4c508a,bfc68e84-1d2d-461e-a8cd-ce94182d8731,3,3-merge-conflicts,Merge Conflicts,12
+13eccb2c-244a-4c85-bfb3-81e35b7c205d,bfc68e84-1d2d-461e-a8cd-ce94182d8731,4,4-rebase-conflicts,Rebase Conflicts,9
+2695cbb3-945a-4c65-ad47-dd70969cd73e,bfc68e84-1d2d-461e-a8cd-ce94182d8731,5,5-squash,Squash,9
+be79724d-2778-4f0e-bd03-45a3caa90709,bfc68e84-1d2d-461e-a8cd-ce94182d8731,6,6-stash,Stash,6
+d0049dc8-4c57-4581-8725-97b75a180e0f,bfc68e84-1d2d-461e-a8cd-ce94182d8731,7,7-revert,Revert,3
+f7233749-74e8-4bbe-bf78-e234b9445b4d,bfc68e84-1d2d-461e-a8cd-ce94182d8731,8,8-cherrypick,Cherry Pick,2
+ca368b82-4f54-490e-aeb9-8a6ce0b2e8c2,bfc68e84-1d2d-461e-a8cd-ce94182d8731,9,9-bisect,Bisect,3
+1c44ffd8-02fb-4ec5-97d3-e532f1cdbcfd,bfc68e84-1d2d-461e-a8cd-ce94182d8731,10,10-worktrees,Worktrees,6
+a7455966-aa2d-4f71-86ac-05c18394b5de,bfc68e84-1d2d-461e-a8cd-ce94182d8731,11,11-tags,Tags,3
+ff437f27-a6c3-43a4-a053-032f3bc2952e,c32fd8e7-1090-42d7-8319-3cf356f321a9,1,1-pub-sub-architecture,Pub/Sub Architecture,4
+d14694c6-dbe4-4ba4-b692-f9002cc28713,c32fd8e7-1090-42d7-8319-3cf356f321a9,2,2-message-brokers,Message Brokers,5
+676b026d-e9c0-44ca-b3c7-24b5bb98dfea,c32fd8e7-1090-42d7-8319-3cf356f321a9,3,3-publishers-and-queues,Publishers & Queues,9
+c223798f-1a24-4b75-a140-17f4c78f3f82,c32fd8e7-1090-42d7-8319-3cf356f321a9,4,4-subscribers-routing,Subscribers & Routing,4
+c0abfd3d-de40-47db-9a1b-4a74605a1359,c32fd8e7-1090-42d7-8319-3cf356f321a9,5,5-delivery,Delivery,6
+8f30fb1b-a51e-4d74-a876-b26cc9b37c56,c32fd8e7-1090-42d7-8319-3cf356f321a9,6,6-serialization,Serialization,4
+ffc2651e-44df-45a9-bfbe-43a6cb26c875,c32fd8e7-1090-42d7-8319-3cf356f321a9,7,7-scalability,Scalability,5
+9f86ecf0-88fc-4913-aa8f-d5d62693eab6,c63e32fa-9f53-4067-9bf4-d677ff1e590c,1,1-why-http,Why HTTP?,9
+04b63afd-3a17-4af5-b914-7f31a1b57423,c63e32fa-9f53-4067-9bf4-d677ff1e590c,2,2-dns,DNS,5
+a62f2acd-d627-49ba-9653-c9835d979612,c63e32fa-9f53-4067-9bf4-d677ff1e590c,3,3-uris,URIs,7
+01fbc05c-af8b-41ac-a320-a76dc75ad520,c63e32fa-9f53-4067-9bf4-d677ff1e590c,4,4-async,Async,6
+24c462c8-b0ad-4e95-852e-b00563025670,c63e32fa-9f53-4067-9bf4-d677ff1e590c,5,5-headers,Headers,4
+5fc14981-8c2f-4d15-88d5-72dcb4addfb6,c63e32fa-9f53-4067-9bf4-d677ff1e590c,6,6-json,JSON,6
+dba3dc6b-df08-4056-a163-c07e8297799e,c63e32fa-9f53-4067-9bf4-d677ff1e590c,7,7-http-methods,Methods,8
+46833ff0-6782-4938-bb84-b19b3686fc3f,c63e32fa-9f53-4067-9bf4-d677ff1e590c,8,8-paths-and-parameters,Paths,5
+d88d54b6-c4a9-4d77-9be3-98d671c94b10,c63e32fa-9f53-4067-9bf4-d677ff1e590c,9,9-https,HTTPS,2
+03f340fc-2785-44bb-a0d4-16b53d91722d,cc0485ac-87ca-4b67-b741-acb3cc01e98f,1,1-owasp,OWASP,6
+4d9c06c1-a2b2-42c2-bc60-41fe6d6d9d47,cc0485ac-87ca-4b67-b741-acb3cc01e98f,2,2-authentication,Authentication,13
+fbb6ed38-99e0-46cd-a419-d40f64826aaa,cc0485ac-87ca-4b67-b741-acb3cc01e98f,3,3-multi-factor-authentication,Multi-Factor Authentication,6
+ba83787a-145b-4cec-9442-3da1d4deb939,cc0485ac-87ca-4b67-b741-acb3cc01e98f,4,4-authorization,Authorization,9
+aec6fe72-f944-4a73-a559-8570057a245c,cc0485ac-87ca-4b67-b741-acb3cc01e98f,5,5-injection,Injection,11
+9fba6b3c-e483-403e-939e-e71fc54f0aa8,cc0485ac-87ca-4b67-b741-acb3cc01e98f,6,6-client-side-security,Client-Side Security,12
+d95bff06-457c-44ff-a2f8-913ff0f5f213,cc0485ac-87ca-4b67-b741-acb3cc01e98f,7,7-data-leaks,Data Leaks,4
+8d217382-3c54-46c4-b628-c8ccb7fb3b70,cc0485ac-87ca-4b67-b741-acb3cc01e98f,8,8-infrastructure-security,Infrastructure Security,13
+b87c86c1-5476-47b9-9a33-960938bc493b,cc0485ac-87ca-4b67-b741-acb3cc01e98f,9,9-secure-transport,Secure Transport,3
+30a5b9c3-af6e-4d9b-b5ba-69a144c7edab,cc0485ac-87ca-4b67-b741-acb3cc01e98f,10,10-secure-storage,Secure Storage,9
+6189ab1f-f83e-433d-89ce-4d158941217e,cc0485ac-87ca-4b67-b741-acb3cc01e98f,11,11-ddos,DDoS,12
+222e1b82-86d2-4f82-8536-1ba657340804,cc0485ac-87ca-4b67-b741-acb3cc01e98f,12,12-incident-response,Incident Response,7
+3bfad2ed-f533-421c-855b-167028603db6,d38e78e9-ae52-458e-8494-ec7ecbdab14f,1,1-static-sites,Static Sites,6
+7fed38e3-4e65-401a-8b3f-f9c003027841,d38e78e9-ae52-458e-8494-ec7ecbdab14f,2,2-nodes,Nodes,6
+27d4e633-d1b5-4355-a457-68f925691241,d38e78e9-ae52-458e-8494-ec7ecbdab14f,3,3-inline,Inline,5
+49fb0f64-f789-4497-9108-04b93de2d20a,d38e78e9-ae52-458e-8494-ec7ecbdab14f,4,4-blocks,Blocks,3
+4a0147b2-6d1d-4b1e-9e64-d69cce59ffb6,d38e78e9-ae52-458e-8494-ec7ecbdab14f,5,5-website,Website,6
+550e8400-e29b-41d4-a716-446655440001,e264564d-522e-4082-a1c7-62f5660d4b11,1,1-setup,Setup,6
+6ba7b810-9dad-11d1-80b4-00c04fd430c8,e264564d-522e-4082-a1c7-62f5660d4b11,2,2-crawling,Crawling,3
+9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d,e264564d-522e-4082-a1c7-62f5660d4b11,3,3-concurrency,Concurrency,3
+6c84fb90-12c4-4f4e-97ff-6c84d77acbfd,e264564d-522e-4082-a1c7-62f5660d4b11,4,4-reporting,Reporting,2
+ff8b476c-e3bf-40da-80c9-353cfccfad50,e4639893-eb78-438e-ab34-0d230a1c23c4,1,1-ci,Continuous Integration,7
+4eb2a47c-3b2c-4091-844e-b92c43b2da49,e4639893-eb78-438e-ab34-0d230a1c23c4,2,2-tests,Tests,4
+2de7646f-023f-4b1a-8223-598d3c93683b,e4639893-eb78-438e-ab34-0d230a1c23c4,3,3-formatting,Formatting,2
+badab7d1-1f28-4a2a-90a2-5665593a73fc,e4639893-eb78-438e-ab34-0d230a1c23c4,4,4-linting,Linting,3
+4441f657-0694-40ed-a213-30268c606b04,e4639893-eb78-438e-ab34-0d230a1c23c4,5,5-security,Security,4
+0b89f32b-69e4-4b65-bc24-cc5047eb04d7,e4639893-eb78-438e-ab34-0d230a1c23c4,6,6-build,Build,7
+ddddaea3-c07c-4781-9777-5a826603e135,e4639893-eb78-438e-ab34-0d230a1c23c4,7,7-deploy,Deploy,5
+858f53c1-1533-4e74-a169-1c25972f0b2f,e4639893-eb78-438e-ab34-0d230a1c23c4,8,8-database,Database,5
+439f5ca6-354a-4bf2-87d1-2218e5af1d69,f9a25dfb-3e00-4727-ac78-36de82315355,1,1-intro,Introduction,11
+00d986b4-eb5d-4959-a537-3fb322a73c9b,f9a25dfb-3e00-4727-ac78-36de82315355,2,2-variables,Variables,16
+ab186137-0130-45e2-afb2-4729f4ba359f,f9a25dfb-3e00-4727-ac78-36de82315355,3,3-functions,Functions,17
+5a7f9d52-5e7d-4f78-a11d-b131101db83c,f9a25dfb-3e00-4727-ac78-36de82315355,4,4-scope,Scope,3
+14e5e497-761a-41c1-952a-a115bf9aa077,f9a25dfb-3e00-4727-ac78-36de82315355,5,5-testing-debugging,Testing and Debugging,6
+38432068-e760-4350-a96d-bf8d6b75a4ca,f9a25dfb-3e00-4727-ac78-36de82315355,6,6-computing-basics,Computing,14
+e77b6007-16bf-4117-aea5-8b7dc741a56f,f9a25dfb-3e00-4727-ac78-36de82315355,7,7-comparisons,Comparisons,13
+73216269-d2c4-47f9-a698-c03efe284e7d,f9a25dfb-3e00-4727-ac78-36de82315355,8,8-loops,Loops,15
+999caa42-4773-45af-ab86-2a55189f30fd,f9a25dfb-3e00-4727-ac78-36de82315355,9,9-lists,Lists,24
+b1065736-73ff-4ee6-b7af-5d98d6ce4cd9,f9a25dfb-3e00-4727-ac78-36de82315355,10,10-dictionaries,Dictionaries,11
+6e490f03-1aca-4f8e-ad2b-d8978b40df5a,f9a25dfb-3e00-4727-ac78-36de82315355,11,11-sets,Sets,4
+041a1a7d-b4f5-467a-ad95-f39e3c8a4d7d,f9a25dfb-3e00-4727-ac78-36de82315355,12,12-errors,Errors,9
+af8cffdf-9fe3-4d98-ab0a-a04bcbcb583d,f9a25dfb-3e00-4727-ac78-36de82315355,13,13-type-hints,Type Hints,12
+4fecb302-d1a5-454f-8d56-f6fce955ec3d,f9a25dfb-3e00-4727-ac78-36de82315355,14,14-practice,Practice,9
+2e2929b0-2b56-4329-8239-e41891afea34,f9a25dfb-3e00-4727-ac78-36de82315355,15,15-python-facts,Quiz,4
+cba0baef-49ea-40fd-be67-1c2a4b8ee792,f9a48bbc-d1ff-4388-bf0c-23c6e3c60ae0,1,1-clean-code,Clean Code,4
+46f1f86f-9b7c-4a8b-8883-4b407c0e675b,f9a48bbc-d1ff-4388-bf0c-23c6e3c60ae0,2,2-classes-and-objects,Classes,11
+4d3d0c55-7fce-48a6-a697-60263fa7acf0,f9a48bbc-d1ff-4388-bf0c-23c6e3c60ae0,3,3-encapsulation,Encapsulation,6
+f0a60e3e-fb27-47c8-aa88-bf71e0ba8fe3,f9a48bbc-d1ff-4388-bf0c-23c6e3c60ae0,4,4-abstraction,Abstraction,5
+088aa212-8470-4a68-ab3f-54ea030155b8,f9a48bbc-d1ff-4388-bf0c-23c6e3c60ae0,5,5-inheritance,Inheritance,11
+44cd5b74-96aa-4f79-b073-00fc89a71e9d,f9a48bbc-d1ff-4388-bf0c-23c6e3c60ae0,6,6-polymorphism,Polymorphism,10
+cca92e2d-025b-44dc-bad4-12bbc5f807ab,ff177b31-d95b-4617-a6d3-db9007569db6,1,1-servers,Servers,11
+b69ad307-ae27-4a2b-89e6-4888a05d0a29,ff177b31-d95b-4617-a6d3-db9007569db6,2,2-middleware,Routing,2
+e360a131-3690-4863-8018-bb3f75576480,ff177b31-d95b-4617-a6d3-db9007569db6,3,3-architecture,Architecture,4
+155edd70-5ba2-4f47-99ff-8d04072f7e9d,ff177b31-d95b-4617-a6d3-db9007569db6,4,4-json,JSON,4
+e60ae205-294e-48e4-9fab-9f01f239d897,ff177b31-d95b-4617-a6d3-db9007569db6,5,5-errors,Error Handling,2
+e302de75-5178-4ac0-b9ee-0393be329d8b,ff177b31-d95b-4617-a6d3-db9007569db6,6,6-storage,Storage,10
+490addd5-3592-4c4f-8787-70828982873c,ff177b31-d95b-4617-a6d3-db9007569db6,7,7-authentication,Authentication,11
+2f832f4d-fe38-4442-9aa3-d89fe2c10c6d,ff177b31-d95b-4617-a6d3-db9007569db6,8,8-authorization,Authorization,3
+b6f95c88-5852-4569-a166-85386746d7ca,ff177b31-d95b-4617-a6d3-db9007569db6,9,9-webhooks,Webhooks,3
+20fa1af4-8219-40c6-867d-81c777db8efe,ff177b31-d95b-4617-a6d3-db9007569db6,10,10-documentation,Documentation,4
