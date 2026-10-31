@@ -201,6 +201,12 @@ class Store:
             (status, error[:500], http_status, attempts, now_iso(), url),
         )
 
+    def close(self):
+        """Fold the write-ahead log back in, so the committed file is self-contained."""
+        self.db.execute("PRAGMA wal_checkpoint(TRUNCATE)")
+        self.db.execute("PRAGMA journal_mode=DELETE")
+        self.db.close()
+
     def counts(self) -> dict:
         out: dict = {}
         for kind, status, n in self.db.execute("SELECT kind, status, COUNT(*) FROM pages GROUP BY kind, status"):
@@ -602,6 +608,7 @@ def main():
     store = Store(RAW_DB)
     if args.status:
         print_status(store)
+        store.close()
         return
     setup_logging()
     store.enqueue(SEEDS)
@@ -625,6 +632,7 @@ def main():
     finally:
         store.finish_run(run_id, crawler.outcome, crawler.fetched, crawler.failed)
         log.info("run %s: %d pages stored, %d failed", crawler.outcome, crawler.fetched, crawler.failed)
+        store.close()
 
     if not args.no_build:
         from build_database import build
