@@ -112,7 +112,7 @@ CREATE TABLE teachers (
 CREATE TABLE teacher_courses (teacher_uuid TEXT, course_uuid TEXT, PRIMARY KEY (teacher_uuid, course_uuid));
 
 CREATE TABLE pricing_plans (
-    observed_at TEXT, product_id TEXT, product_name TEXT, price_kind TEXT, price_id TEXT, interval TEXT,
+    observed_at TEXT, audience TEXT, product_id TEXT, product_name TEXT, price_kind TEXT, price_id TEXT, interval TEXT,
     interval_count INTEGER, currency TEXT, amount REAL, amount_per_month REAL, tier INTEGER,
     tier_discount REAL, raw_json TEXT
 );
@@ -133,7 +133,8 @@ CREATE TABLE review_totals (observed_at TEXT, course_uuid TEXT, reviews_total IN
 CREATE TABLE blog_categories (slug TEXT PRIMARY KEY, title TEXT, description TEXT, is_hidden INTEGER);
 CREATE TABLE blog_posts (
     uuid TEXT PRIMARY KEY, slug TEXT, category TEXT, title TEXT, date TEXT, author_key TEXT, author_name TEXT,
-    description TEXT, has_toc INTEGER, faq_items INTEGER, faq_json TEXT, raw_json TEXT
+    description TEXT, has_toc INTEGER, faq_items INTEGER, faq_json TEXT, body_markdown TEXT, body_words INTEGER,
+    related_posts_json TEXT, raw_json TEXT
 );
 CREATE TABLE sitemap_urls (url TEXT PRIMARY KEY, section TEXT, lastmod TEXT);
 CREATE TABLE teams_featured_courses (position INTEGER, course_slug TEXT);
@@ -307,6 +308,7 @@ class Builder:
         self.teachers: dict[str, dict] = {}
         self.teacher_courses: set[tuple[str, str]] = set()
         self.reviews_total: dict[str, int] = {}
+        self.blog: dict[str, dict] = {}
         self.counts = defaultdict(int)
 
     def insert(self, table: str, row: dict):
@@ -560,8 +562,9 @@ class Builder:
     # -- business data ----------------------------------------------------------
     def pricing(self, observed_at: str, data: dict):
         for key, value in data.items():
-            if not key.startswith("subscriptionPlans"):
+            if not (key.startswith("subscriptionPlans") or key in ("team-plans", "giftCodePlans")):
                 continue
+            audience = {"team-plans": "team", "giftCodePlans": "gift"}.get(key, "individual")
             for group in value if isinstance(value, list) else [value]:
                 for plan in (group or {}).get("plans") or []:
                     for kind, prices in (("offered", plan.get("prices")), ("full", plan.get("fullPrices"))):
@@ -570,7 +573,7 @@ class Builder:
                             per_month = (p.get("unitAmountPerMonth") or 0) / 100 or (
                                 amount / 12 if p.get("interval") == "year" else amount if p.get("interval") == "month" else None)
                             self.insert("pricing_plans", {
-                                "observed_at": observed_at, "product_id": plan.get("id"), "product_name": plan.get("name"),
+                                "observed_at": observed_at, "audience": audience, "product_id": plan.get("id"), "product_name": plan.get("name"),
                                 "price_kind": kind, "price_id": p.get("id"), "interval": p.get("interval"),
                                 "interval_count": as_int(p.get("intervalCount")), "currency": (p.get("currencyCode") or "").upper(),
                                 "amount": amount, "amount_per_month": per_month, "tier": as_int(p.get("tier")),
@@ -591,22 +594,32 @@ class Builder:
         for cat in data.get("blog-categories") or []:
             self.insert("blog_categories", {"slug": cat.get("Slug"), "title": cat.get("Title"),
                                             "description": cat.get("Description"), "is_hidden": as_bool(cat.get("IsHidden"))})
+        # A post appears in a listing (metadata) and on its own page (with the article);
+        # merge both so neither overwrites the other.
         for key, value in data.items():
             if key.startswith("blog-post:") and isinstance(value, dict):
-                posts = [{k: v for k, v in value.items() if k not in ("BodyMarkdown", "RelatedPosts")}]
+                posts = [value]
             elif key.startswith("blog-posts:") and isinstance(value, dict):
                 posts = value.get("Posts") or []
             else:
                 continue
             for p in posts:
-                author = p.get("AuthorMetadata") or {}
-                self.insert("blog_posts", {
-                    "uuid": p.get("UUID"), "slug": p.get("Slug"), "category": p.get("CategorySlug"), "title": p.get("Title"),
-                    "date": p.get("Date"), "author_key": p.get("Author"), "author_name": author.get("Name"),
-                    "description": p.get("Description"), "has_toc": as_bool(p.get("TOC")),
-                    "faq_items": len(p["FAQ"]) if isinstance(p.get("FAQ"), list) else 0,
-                    "faq_json": j(p.get("FAQ")), "raw_json": j(p),
-                })
+                if p.get("UUID"):
+                    self.blog.setdefault(p["UUID"], {}).update({k: v for k, v in p.items() if v is not None})
+
+    def write_blog(self):
+        for uuid, p in self.blog.items():
+            author = p.get("AuthorMetadata") or {}
+            body = p.get("BodyMarkdown")
+            self.insert("blog_posts", {
+                "uuid": uuid, "slug": p.get("Slug"), "category": p.get("CategorySlug"), "title": p.get("Title"),
+                "date": p.get("Date"), "author_key": p.get("Author"), "author_name": author.get("Name"),
+                "description": p.get("Description"), "has_toc": as_bool(p.get("TOC")),
+                "faq_items": len(p["FAQ"]) if isinstance(p.get("FAQ"), list) else 0, "faq_json": j(p.get("FAQ")),
+                "body_markdown": body, "body_words": len(re.findall(r"[\w'-]+", body)) if body else None,
+                "related_posts_json": j(p.get("RelatedPosts")),
+                "raw_json": j({k: v for k, v in p.items() if k != "BodyMarkdown"}),
+            })
 
     def sitemap(self, text: str):
         for block in re.findall(r"<url>(.*?)</url>", text, re.S):
@@ -680,9 +693,9 @@ EXPORT_QUERIES = {
     "course_topics": "SELECT c.slug AS course_slug, t.position, t.topic FROM course_topics t JOIN courses c ON c.uuid = t.course_uuid",
     "course_keywords": "SELECT c.slug AS course_slug, k.position, k.keyword FROM course_keywords k JOIN courses c ON c.uuid = k.course_uuid",
     "lesson_topics": "SELECT lesson_uuid, position, topic FROM lesson_topics",
-    "pricing_plans": "SELECT observed_at, product_name, price_kind, interval, currency, amount, amount_per_month, tier, tier_discount FROM pricing_plans",
+    "pricing_plans": "SELECT observed_at, audience, product_name, price_kind, interval, currency, amount, amount_per_month, tier, tier_discount FROM pricing_plans",
     "platform_stats": "SELECT observed_at, registered_students_alltime, lessons_completed_today, xp_earned_today, ai_tutor_chats_today, solutions_peeked_today, karma_earned_today, discord_members FROM platform_stats",
-    "blog_posts": "SELECT uuid, slug, category, title, date, author_name, has_toc, faq_items FROM blog_posts ORDER BY date DESC",
+    "blog_posts": "SELECT uuid, slug, category, title, date, author_name, has_toc, faq_items, body_words FROM blog_posts ORDER BY date DESC",
     "review_summary": """SELECT c.slug AS course_slug, COUNT(*) AS sampled_reviews, ROUND(AVG(r.rating), 2) AS avg_rating,
                          SUM(r.rating = 5) AS five_star, MIN(r.created_at) AS oldest, MAX(r.created_at) AS newest
                          FROM reviews r JOIN courses c ON c.uuid = r.course_uuid GROUP BY c.slug ORDER BY sampled_reviews DESC""",
@@ -717,6 +730,12 @@ def build(raw_path: Path = RAW_DB, out_path: Path = OUT_DB):
                 continue
             if kind == "robots":
                 b.insert("meta", {"key": "robots_txt", "value": text})
+                continue
+            if kind == "reviews":  # JSON from the API behind the course pages' "load more reviews"
+                course_uuid = b.course_by_slug.get(url.split("?", 1)[0].rsplit("/", 1)[-1])
+                for r in json.loads(text).get("reviews") or []:
+                    if course_uuid:
+                        b.add_review(course_uuid, r)
                 continue
             root, data = nuxt_data(text)
             if kind == "courses":
@@ -754,14 +773,16 @@ def build(raw_path: Path = RAW_DB, out_path: Path = OUT_DB):
             if key.startswith("course-reviews:") and isinstance(value, dict) and slug in b.course_by_slug:
                 b.insert("review_totals", {"observed_at": observed_at, "course_uuid": b.course_by_slug[slug],
                                            "reviews_total": as_int(value.get("total")), "sampled": len(value.get("reviews") or [])})
-    for _, observed_at, text in snapshots(raw, "pricing"):
-        b.pricing(observed_at, nuxt_data(text)[1])
+    for kind in ("pricing", "org_pricing", "gift_pricing"):
+        for _, observed_at, text in snapshots(raw, kind):
+            b.pricing(observed_at, nuxt_data(text)[1])
     for _, observed_at, text in snapshots(raw, "community"):
         b.platform(observed_at, nuxt_data(text)[1])
 
     b.write_courses()
     b.write_lessons()
     b.write_teachers()
+    b.write_blog()
     for row in raw.execute("SELECT url, kind, status, http_status, fetched_at, bytes, attempts, last_error FROM pages"):
         b.insert("crawl_pages", dict(zip(("url", "kind", "status", "http_status", "fetched_at", "bytes", "attempts", "last_error"), row)))
 

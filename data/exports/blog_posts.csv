@@ -1,504 +1,504 @@
-uuid,slug,category,title,date,author_name,has_toc,faq_items
-7df8a844-5c92-4456-93e7-b3fc3da3a588,best-typescript-courses,javascript,"11 Best TypeScript Courses in 2026, Tested and Ranked",2026-10-12T00:00:00Z,Maya Chen,1,5
-e528e6e6-140f-4d57-946f-1e65d4e7372e,best-javascript-courses,javascript,"11 Best JavaScript Courses in 2026, Tested and Ranked",2026-10-12T00:00:00Z,Maya Chen,1,5
-68d170aa-21ee-4dec-a7d1-c5db1dfce721,best-linux-courses,devops,"11 Best Linux Courses in 2026, Tested and Ranked",2026-10-12T00:00:00Z,Maya Chen,1,5
-a55e1d4e-3b97-4dc4-a626-977d78865682,best-free-python-courses,python,"10 Best Free Python Courses in 2026, Ranked",2026-10-11T00:00:00Z,Maya Chen,1,6
-43d2056e-f8c3-469b-a6fb-87ae5c2868ce,best-free-coding-websites,education,"13 Best Free Coding Websites in 2026, Ranked",2026-10-11T00:00:00Z,Maya Chen,1,5
-e1cfef73-442f-4e20-aea9-12dc5cab7a4f,bootdev-beat-2026-10,news,The Boot.dev Beat. October 2026,2026-10-09T00:00:00Z,Lane Wagner,0,0
-e8466294-d94f-453e-866d-837dc75f6918,freecodecamp-vs-the-odin-project,education,freeCodeCamp vs The Odin Project: which free curriculum should you start?,2026-10-04T00:00:00Z,Maya Chen,1,3
-b548a17f-f212-4f27-8da6-55618382448a,udemy-vs-coursera-programming,education,Udemy vs Coursera for programming: compare the actual course,2026-10-04T00:00:00Z,Maya Chen,1,3
-dc28c77a-c238-4910-af1a-90bb97c2b932,scrimba-vs-bootdev,education,Scrimba vs Boot.dev: editable screencasts or code-first lessons?,2026-10-04T00:00:00Z,Maya Chen,1,3
-8cf2b8fc-3d77-4eed-8094-db59f8744174,bootdev-vs-codedex,education,Boot.dev vs Codédex: which coding path should you pick?,2026-10-04T00:00:00Z,Maya Chen,1,3
-ab85eae8-028b-4b93-850c-54508ebcac4e,bootdev-vs-datacamp,education,Boot.dev vs DataCamp: which data curriculum fits your goal?,2026-10-04T00:00:00Z,Maya Chen,1,3
-aeb1a4eb-5048-4543-be60-9802f54cd266,scrimba-vs-codecademy,education,Scrimba vs Codecademy: editable screencasts or a broader catalog?,2026-10-04T00:00:00Z,Maya Chen,1,3
-7c08d386-3167-4d85-97c5-936aa6e4b768,codecademy-vs-freecodecamp,education,Codecademy vs freeCodeCamp: when is the paid plan worth a look?,2026-10-04T00:00:00Z,Maya Chen,1,3
-40cda616-a081-4fd4-b825-ab714c317a2e,best-bootdev-alternatives,education,"7 best Boot.dev alternatives, depending on why you're leaving",2026-10-04T00:00:00Z,Maya Chen,1,3
-ae76bbb4-07d1-41c3-a5f4-67356ee87a8a,bootdev-vs-freecodecamp,education,Boot.dev vs freeCodeCamp: when does paying make sense?,2026-10-04T00:00:00Z,Maya Chen,1,3
-540f5793-447d-4273-8847-039b861a2449,best-python-practice-sites,python,9 Best Sites to Practice Python Online in 2026,2026-09-15T00:00:00Z,Maya Chen,1,5
-f08e97c9-a327-4a9c-aa86-2a73fa43fc12,best-coding-games,education,13 Best Coding Games for Adults to Learn Programming [2026],2026-09-11T00:00:00Z,Maya Chen,1,5
-2e13ed12-6c23-4eb8-a2c4-6f4980231bad,bootdev-beat-2026-09,news,The Boot.dev Beat. September 2026,2026-09-11T00:00:00Z,Lane Wagner,0,0
-a8ea2468-d02c-4d9c-8e8d-c3555b4c9b4d,best-sql-practice-sites,backend,11 Best Sites to Practice SQL Online in 2026 (Free and Paid),2026-09-08T00:00:00Z,Maya Chen,1,5
-2b48f662-2d5d-4986-befd-3df14cb88242,best-sql-courses,backend,"9 Best SQL Courses in 2026 (Free and Paid, Verified Prices)",2026-09-08T00:00:00Z,Maya Chen,1,5
-c59a3b01-ac03-464e-8e69-ef79f89c1cda,python-type-hints,python,Python Type Hints: Syntax and Examples for Beginners,2026-08-25T00:00:00Z,Maya Chen,1,5
-0d76518b-22ea-4374-8adb-dfbc6b8e9a9a,python-list-slicing,python,"Python List Slicing: Syntax, Examples, and a Visualizer",2026-08-25T00:00:00Z,Lane Wagner,1,5
-7d3fb4ca-af43-4549-9249-4e1dd428cae6,python-f-strings,python,"Python F-Strings: Syntax, Examples, and Formatting",2026-08-24T00:00:00Z,Lane Wagner,1,4
-2e837f78-5b1e-4d9c-a0c7-fd891dedd9fb,python-practice-problems,python,12 Python Practice Problems for Beginners (With Solutions),2026-08-24T00:00:00Z,Boot.dev Team,1,4
-0ee6da3a-fc56-4f7f-9610-7481e19a0ed1,why-hard-drives-didnt-change,news,Why Didn't Hard Drives Change in 80 Years?,2026-08-18T00:00:00Z,Boot.dev Team,0,0
-60f62598-db43-4fb7-832f-b5f7b073123b,python-projects-for-beginners,python,17 Fascinating Python Projects for Beginners,2026-08-14T00:00:00Z,Zulie Rane,1,4
-675f2989-eb62-494b-aab3-160711f36049,bootdev-vs-codecademy,education,Boot.dev vs Codecademy: Which Should You Pick? [2026],2026-08-05T00:00:00Z,Maya Chen,1,4
-4975ef8d-2794-4888-95fe-8c54bce92ca2,coddy-vs-bootdev,education,Coddy vs Boot.dev: Which Should You Use? [2026],2026-08-05T00:00:00Z,Maya Chen,1,4
-6821552f-2e30-4a47-8409-813ea37fcd30,best-sql-certifications,backend,The Best SQL Certifications of 2026 (and Which to Skip),2026-08-04T00:00:00Z,Maya Chen,1,4
-c8d9e12b-b591-4047-a316-3d26dcbf9d5a,best-data-structures-algorithms-courses,education,8 Best Data Structures and Algorithms Courses [2026],2026-08-04T00:00:00Z,Maya Chen,1,4
-a683a9a1-3344-46c3-abc9-ad06785b475a,how-to-become-a-backend-developer,backend,How to Become a Backend Developer in 2026,2026-08-04T00:00:00Z,Maya Chen,1,4
-1f5fe9ca-ec85-4ff7-b3cd-fe8f34433638,bootdev-beat-2026-08,news,The Boot.dev Beat. August 2026,2026-08-04T00:00:00Z,Lane Wagner,0,0
-f37162f9-fa6a-4144-bd31-5606377c3baf,variables-in-go,golang,Variables in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5
-d9b73f26-2c84-47a1-9e65-5f0bc1384da2,runes-in-go,golang,Runes in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5
-6d4f2379-2f33-4aa8-b5eb-52d5e7f73d8c,go-package-vs-module,golang,Go Packages vs Modules,2026-07-31T00:00:00Z,Lane Wagner,1,5
-4ce333b6-ef4b-4d4e-8af7-4754a3e86099,go-switch-statement,golang,Switch Statements in Go,2026-07-31T00:00:00Z,Lane Wagner,1,4
-2fda6f82-39b8-4fa8-b56e-8d92ceda2047,golang-slice,golang,Slices in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5
-a4d2c7e8-6f31-4b9a-8c52-1e7d9304fb61,string-formatting-in-go,golang,String Formatting in Go,2026-07-31T00:00:00Z,Lane Wagner,1,4
-b2603df7-90f3-45f2-aab3-93b542fb1017,functions-in-go,golang,Functions in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5
-7b86dd40-dc94-47fc-8a1e-2c46d884559e,go-if-statement,golang,If Statements in Go,2026-07-31T00:00:00Z,Lane Wagner,1,4
-0ec3cba1-f0a2-46ad-9cc3-8506f645d2bf,go-run-vs-go-build,golang,Go Run vs Go Build vs Go Install,2026-07-31T00:00:00Z,Lane Wagner,1,5
-59f5fddc-9471-45a9-afc0-d0abf9e74b3c,structs-in-go,golang,Structs in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5
-423df29f-62b5-4ef0-bda5-b221ad5c9a78,golang-error-handling,golang,Error Handling in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5
-1e4a8ca7-da17-48b4-8af5-f3d606b13358,go-channels,golang,Channels in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5
-459ca143-5944-45d9-b51f-b6aa4af535c0,python-bitwise-operators,python,Python Bitwise AND and OR Operators,2026-07-26T00:00:00Z,Lane Wagner,1,5
-2b5523af-605e-4775-87aa-ff70f5f7778e,python-return-multiple-values,python,How to Return Multiple Values in Python,2026-07-26T00:00:00Z,Lane Wagner,1,4
-30edcf46-605a-48e2-851d-ee8f5644629e,git-remote-v,devops,What Does git remote -v Do?,2026-07-26T00:00:00Z,ThePrimeagen,1,4
-8aa11a67-b466-4c45-8477-6048b4b2dd44,python-floor-division,python,Python / vs //: Floor Division Explained,2026-07-26T00:00:00Z,Lane Wagner,1,4
-76b5829f-84d6-4d57-b4f9-fa78e578ce1e,git-push-vs-pull,devops,Git Push vs Pull: What's the Difference?,2026-07-26T00:00:00Z,ThePrimeagen,1,4
-b5a839c8-682f-463c-8859-fd299df9d479,git-fast-forward-merge,devops,Git Fast-Forward Merge: How It Works,2026-07-26T00:00:00Z,ThePrimeagen,1,4
-ab9ed5e1-15fc-4764-9818-6ba9da097d18,python-default-parameters,python,Python Default Parameters: How They Work,2026-07-26T00:00:00Z,Lane Wagner,1,4
-251ba348-4fb7-47aa-abbc-eb672808d162,git-push-u-origin-main,devops,What Does git push -u origin main Do?,2026-07-26T00:00:00Z,ThePrimeagen,1,4
-de51f442-3d11-4dce-9e72-62d5c61525d9,python-break-vs-continue,python,Python Break vs Continue: What's the Difference?,2026-07-26T00:00:00Z,Lane Wagner,1,4
-3184b4b9-e41b-4c1f-9105-0461980f5f96,how-hard-is-it-to-learn-to-code,education,How Hard Is It to Learn to Code? A Realistic Guide and What to Expect in 2026,2026-07-20T00:00:00Z,Maya Chen,1,3
-f11df499-a1cb-4ef9-8fca-adeb88df5729,how-to-learn-to-code,education,How to Learn to Code in 2026: A Step-by-Step Guide,2026-07-14T00:00:00Z,Lane Wagner,1,4
-d5f2aeb0-0737-4746-8b12-304c6fb73f06,sql-create-table,backend,SQL CREATE TABLE: How to Create and Alter Tables,2026-07-12T00:00:00Z,Boot.dev Team,1,5
-efd5a461-026a-423e-84d4-e4f02a532945,sql-subqueries,backend,SQL Subqueries With Examples,2026-07-12T00:00:00Z,Boot.dev Team,1,5
-7a973378-311c-48f0-bc67-7bdeb84d1406,sql-indexes,backend,SQL Indexes: How to Speed Up Database Queries,2026-07-12T00:00:00Z,Boot.dev Team,1,5
-54d575ff-b64d-4c98-b508-7e19b0cdcac4,what-is-sql,backend,What Is SQL?,2026-07-12T00:00:00Z,Boot.dev Team,1,5
-f0349ef7-85e5-421f-bcb0-d683dcd71a77,sql-crud,backend,"SQL CRUD: Create, Read, Update, and Delete Data",2026-07-12T00:00:00Z,Boot.dev Team,1,5
-b65a7d92-ef8c-47bd-8326-605f5c81eb42,sql-where-clause,backend,SQL WHERE Clause,2026-07-12T00:00:00Z,Boot.dev Team,1,5
-6ec15db3-57c6-4398-ba5f-d99758ecfdb8,sql-like-operator,backend,SQL LIKE Operator,2026-07-12T00:00:00Z,Boot.dev Team,1,5
-15b958cd-79eb-43f2-80be-03a953534253,database-normalization,backend,"Database Normalization: 1NF, 2NF, and 3NF",2026-07-12T00:00:00Z,Boot.dev Team,1,5
-36e8983b-1051-44cb-a896-6c1a95f9647a,sql-joins,backend,"SQL Joins: INNER, LEFT, RIGHT, and FULL JOIN",2026-07-12T00:00:00Z,Boot.dev Team,1,5
-4f71ba04-4748-4760-9b87-00d64362e071,sql-order-by-limit,backend,SQL ORDER BY and LIMIT,2026-07-12T00:00:00Z,Boot.dev Team,1,5
-90e94862-f8c1-4810-9c9f-4cd8e16f5d55,sql-aggregate-functions,backend,"SQL Aggregate Functions: COUNT, SUM, AVG, MIN, and MAX",2026-07-12T00:00:00Z,Boot.dev Team,1,5
-e1d3400c-70da-49fd-9150-b6221ee6db80,sql-select-statement,backend,SQL SELECT Statement,2026-07-12T00:00:00Z,Boot.dev Team,1,5
-1b81b2ac-abc6-4d2c-9b7b-561640a3d9d6,sql-constraints,backend,"SQL Constraints: PRIMARY KEY, FOREIGN KEY, UNIQUE, and NOT NULL",2026-07-12T00:00:00Z,Boot.dev Team,1,5
-bc743d2d-f201-478d-93d2-2441a20d0f9d,bootdev-beat-2026-07,news,The Boot.dev Beat. July 2026,2026-07-10T00:00:00Z,Lane Wagner,0,0
-f225e72c-e373-4482-9d45-54a52079560c,linux-symlinks,devops,Symlinks in Linux: How to Create and Use Them,2026-07-06T00:00:00Z,Boot.dev Team,1,5
-5b07f064-411f-447f-9141-1f394fa38695,stdin-stdout-stderr,devops,"Stdin, Stdout, and Stderr: Linux I/O Streams Explained",2026-07-06T00:00:00Z,Boot.dev Team,1,5
-c37ee70c-c917-4e52-831f-e51e063ccb7a,linux-file-permissions,devops,"Linux File Permissions Explained: chmod, chown, and sudo",2026-07-06T00:00:00Z,Boot.dev Team,1,5
-8a2b2028-fbec-43dc-b02f-76173b977e52,shell-vs-terminal,devops,Shell vs Terminal: What's Actually the Difference?,2026-07-06T00:00:00Z,Boot.dev Team,1,5
-69317339-6d5d-46f1-91d0-85b6f4768f98,linux-path-variable,devops,"The PATH Environment Variable in Linux, Explained",2026-07-06T00:00:00Z,Boot.dev Team,1,5
-fb98de8c-ab55-451c-a797-1ed86ba32724,linux-shell-configuration,devops,.bashrc vs .zshrc: Shell Configuration Files,2026-07-06T00:00:00Z,Boot.dev Team,1,5
-d30cdc0d-ec0e-4d0a-acf8-a85dd2461ea6,linux-filesystem-commands,devops,Linux Filesystem Commands Every Beginner Should Know,2026-07-06T00:00:00Z,Boot.dev Team,1,5
-58b41d81-5efd-43da-98df-8a12871e06d8,linux-man-pages,devops,Man Pages in Linux: How to Actually Read Them,2026-07-06T00:00:00Z,Boot.dev Team,1,4
-7f6be707-a3d1-4752-9a30-e208bdac21f2,kill-process-linux,devops,"How to Kill a Process in Linux: top, kill, and Signals",2026-07-06T00:00:00Z,Boot.dev Team,1,5
-fdede1af-a026-432e-9e99-ad0aa1409a0f,linux-package-managers,devops,"Linux Package Managers: apt, brew, and How They Work",2026-07-06T00:00:00Z,Boot.dev Team,1,4
-aea357df-15a0-4cdb-b84b-73ed32e7c497,git-squash-commits,devops,Git Squash Commits: How to Combine Commits Into One,2026-07-02T00:00:00Z,ThePrimeagen,1,5
-4a337e60-9ab3-4b7d-91f1-fd59f57c3cfc,git-revert,devops,Git Revert: Undo Commits Without Rewriting History,2026-07-02T00:00:00Z,ThePrimeagen,1,5
-a4acbfe7-6686-4d18-81f8-f0eb0f14b485,git-stash,devops,Git Stash: Save Uncommitted Changes and Get Them Back,2026-07-02T00:00:00Z,ThePrimeagen,1,5
-ab4225fa-bd91-40aa-add1-3cacc61a6bb4,git-tags,devops,Git Tags: How to Version and Release Your Code Properly,2026-07-02T00:00:00Z,ThePrimeagen,1,5
-1e523aef-d148-4a33-aeaf-0ac3cea67b6b,git-merge-conflicts,devops,Git Merge Conflicts: What They Are and How to Fix Them,2026-07-02T00:00:00Z,ThePrimeagen,1,5
-545ab13c-7298-4a6b-a003-16c782f06aca,git-worktree,devops,Git Worktrees: Work on Multiple Branches at Once,2026-07-02T00:00:00Z,ThePrimeagen,1,5
-dd25e491-d538-4d74-abd1-195feee0e509,git-reflog,devops,Git Reflog: Recover Deleted Branches and Lost Commits,2026-07-02T00:00:00Z,ThePrimeagen,1,5
-b262adce-d67e-4428-83e0-31ebfdbcc1f6,git-fork,devops,Git Fork: How to Fork a Repo and Open Your First PR,2026-07-02T00:00:00Z,ThePrimeagen,1,5
-e9f21d69-1dad-462b-90f0-15180277d612,git-cherry-pick,devops,Git Cherry-Pick: Copy One Commit to Another Branch,2026-07-02T00:00:00Z,ThePrimeagen,1,5
-18809137-a94e-4fbc-bb53-a82c0e82745a,git-rebase-conflicts,devops,Git Rebase Conflicts: How to Resolve Them Without Fear,2026-07-02T00:00:00Z,ThePrimeagen,1,5
-6aac68be-4512-42f1-91b2-e615e340194e,currying-in-python,python,Currying in Python: Transform Multi-Arg Functions,2026-06-25T00:00:00Z,Boot.dev Team,1,4
-ce074696-8905-45e3-908c-6f56dcc3fac4,closures-in-python,python,Closures in Python: How They Capture State,2026-06-25T00:00:00Z,Boot.dev Team,1,5
-4b4d3bcd-40e8-4c0a-8d66-9247c55fb0e6,functional-programming-in-python,python,What Is Functional Programming in Python? A Complete Guide,2026-06-25T00:00:00Z,Boot.dev Team,1,4
-a1303669-2198-42bc-acca-1d7d0e31fcf3,python-decorators,python,Python Decorators: A Complete Guide With Code Examples,2026-06-25T00:00:00Z,Boot.dev Team,1,4
-42c4f8a5-7967-49fb-94da-a88ce05a9e24,recursion-in-python,python,Recursion in Python: A Beginner's Guide,2026-06-25T00:00:00Z,Boot.dev Team,1,4
-88623c81-184e-40c0-8537-21daafc48dd3,pure-functions-in-python,python,Pure Functions in Python: A Complete Beginner Guide,2026-06-25T00:00:00Z,Boot.dev Team,1,5
-afa6b3bc-24b9-4d2d-9b2d-3f781e006a1b,higher-order-functions-in-python,python,Higher-Order Functions in Python,2026-06-25T00:00:00Z,Boot.dev Team,1,5
-0862ab57-6e45-4b65-82e0-d13bbcc18d05,sum-types-in-python,python,"Sum Types in Python: Using Enums, Unions, and Match",2026-06-25T00:00:00Z,Boot.dev Team,1,5
-85e5ec04-d77a-4ad6-80c3-8a5ffc7e1847,deep-blue-was-not-chatgpt,news,Deep Blue Was Not ChatGPT,2026-06-24T00:00:00Z,Boot.dev Team,0,0
-29524721-47fb-4a94-9e5b-6d8f591e7d01,sha-1-was-shattered,news,SHA-1 Was Shattered,2026-06-16T00:00:00Z,Boot.dev Team,0,0
-fae810b9-f0f1-4bb7-83a9-7e26aed12094,bootdev-beat-2026-06,news,The Boot.dev Beat. June 2026,2026-06-09T00:00:00Z,Lane Wagner,0,0
-9fcd2434-9c6d-4cf0-aa05-72b06d35a1bf,wannacry-ransomware-attack,news,WannaCry: The Ransomware Attack That Shut Down Hospitals,2026-06-02T00:00:00Z,Boot.dev Team,0,0
-c795fa64-008d-477a-b67c-94260d38a810,best-ways-to-learn-javascript,javascript,12 Best Ways to Learn JavaScript,2026-05-28T00:00:00Z,Maya Chen,0,3
-c658cacb-3f05-437a-aa84-e1606eff04c2,best-web-dev-courses,education,13 Best Web Development Courses,2026-05-28T00:00:00Z,Maya Chen,0,3
-d1bb9a94-65fb-4f79-8978-991e44f5c9e5,open-source-maintainer-crashouts,news,Open Source Maintainers Are Crashing Out,2026-05-26T00:00:00Z,Boot.dev Team,0,0
-81dfa6bf-0d58-4f63-9db3-cafde3c3df43,github-keeps-going-down,news,GitHub Keeps Going Down,2026-05-16T00:00:00Z,Boot.dev Team,0,0
-08aca4a0-4be0-4962-b56f-c4690a4df84f,ai-land-grab-looks-familiar,news,The AI Land Grab Looks Familiar,2026-05-11T00:00:00Z,Boot.dev Team,0,0
-66cd753e-8f61-4f20-ae02-079e736dd878,bootdev-beat-2026-05,news,The Boot.dev Beat. May 2026,2026-05-11T00:00:00Z,Lane Wagner,0,0
-c1369829-4f80-46ad-9f20-d050d65fc063,nvidia-ceo,news,Nvidia CEO: AI Doomers Could Cause a Software Engineer Shortage,2026-04-23T00:00:00Z,Lane Wagner,0,0
-2e4aaede-549d-4034-ad64-3691f8a92fb9,bootdev-beat-2026-04,news,The Boot.dev Beat. April 2026,2026-04-08T00:00:00Z,Lane Wagner,0,0
-ba489d59-e6f9-4ce9-8290-05bf3be45c1e,git-reset,devops,Git Reset: Undo Commits With --soft and --hard,2026-04-01T00:00:00Z,ThePrimeagen,1,5
-76dfe17d-025d-4218-93a2-1ce297a01994,git-rebase,devops,Git Rebase: Keep History Linear Without Merge Commits,2026-04-01T00:00:00Z,ThePrimeagen,1,5
-102047dc-200f-4e99-971d-adc63f432624,gitignore-patterns,devops,Gitignore Patterns: What to Ignore and Why,2026-04-01T00:00:00Z,ThePrimeagen,1,5
-8541a0ce-a7b1-43c6-bb17-47dfbb25383e,git-remote,devops,Git Remote: Add Origin and Fetch Remote Branches,2026-04-01T00:00:00Z,ThePrimeagen,1,5
-34c27ea5-d857-461e-bfcf-f5556c5b003d,git-github,devops,Git and GitHub: A Practical Pull Request Workflow,2026-04-01T00:00:00Z,ThePrimeagen,1,4
-09eb5785-1402-4301-81d3-5990ce204f30,git-config,devops,"Git Config: Set Your Name, Email, and Branch Defaults",2026-03-31T00:00:00Z,ThePrimeagen,1,5
-25fa5133-8eb7-4e83-9966-9df7e10cd5a8,git-internals,devops,Git Internals: How Git Stores Data and History on Disk,2026-03-31T00:00:00Z,ThePrimeagen,1,5
-c63147d5-2f39-4449-9de7-27e65f2d4d6e,git-branching,devops,"Git Branching: Create, Switch, and Manage Branches",2026-03-31T00:00:00Z,ThePrimeagen,1,5
-bb84b0bd-35a2-4aad-975b-8d327c959f80,git-merge,devops,Git Merge: Combine Branches and Read Merge History,2026-03-31T00:00:00Z,ThePrimeagen,1,4
-0b275f76-a0d9-4478-8aec-804e042888bd,python-clean-code,python,"Clean Code in Python: Write Readable, Maintainable Code",2026-03-20T00:00:00Z,Lane Wagner,1,5
-0ebd2d75-43ec-4ae6-b170-45144e40ad4e,python-encapsulation-vs-abstraction,python,Python Encapsulation vs Abstraction: What Matters,2026-03-20T00:00:00Z,Lane Wagner,1,5
-478b4c91-6afe-4fed-ade6-1539a7ad7e0e,python-classes-and-objects,python,Python Classes and Objects: A Practical Beginner Guide,2026-03-20T00:00:00Z,Lane Wagner,1,5
-004afb62-326f-47fa-bb67-26e3f4675529,python-inheritance,python,Python Inheritance: When to Use It and Skip It,2026-03-20T00:00:00Z,Lane Wagner,1,5
-a46047da-a72b-41d2-b020-3b25ca4afd2f,python-polymorphism,python,"Python Polymorphism: One Interface, Many Behaviors",2026-03-20T00:00:00Z,Lane Wagner,1,5
-06dcce69-9a17-409e-a3b4-a799a94989e2,new-bootdev-logos,news,Boot.dev's New Logo Unveiled,2026-03-19T00:00:00Z,Lane Wagner,0,0
-e82c91d5-7897-41cd-9a0d-306d9b264431,best-online-coding-courses-2026,education,16+ Best online coding courses [2026],2026-03-14T00:00:00Z,Maya Chen,0,3
-7133a51a-1a4a-4aa1-913d-669273a5931b,best-online-coding-bootcamps-2026,education,12+ Best online coding bootcamps [2026],2026-03-14T00:00:00Z,Maya Chen,0,3
-d32b85a5-0bd4-45f2-977d-c323bf8e6561,backend-developer-roadmap,backend,Backend Developer Roadmap,2026-03-14T00:00:00Z,Maya Chen,1,9
-e1287624-8ffb-4ffa-a5b0-3b3c36076a42,bootdev-beat-2026-03,news,The Boot.dev Beat. March 2026,2026-03-12T00:00:00Z,Lane Wagner,0,0
-53bf0dbf-beb0-446e-b14f-a5fe489f131f,python-exceptions,python,"Python Exceptions: Try, Except, and Raise",2026-03-08T00:00:00Z,Lane Wagner,1,5
-4e9d2bed-f1ac-4a2f-8ad9-28baee88df00,python-sets,python,Python Sets: What They Are and How to Use Them,2026-03-07T00:00:00Z,Lane Wagner,1,4
-96f2a20a-dd49-4752-9078-2f2dbeba3cf1,python-dictionaries,python,Python Dictionaries: How to Create and Use Them,2026-03-06T00:00:00Z,Lane Wagner,1,4
-4aceca96-88cf-4cdd-ba87-affda6875a73,python-lists,python,Python Lists: A Complete Beginner Guide,2026-03-05T00:00:00Z,Lane Wagner,1,4
-a89ea37e-54a6-4d7b-b250-07b208932311,python-loops,python,"Python Loops: For, While, and Range Explained",2026-03-04T00:00:00Z,Lane Wagner,1,4
-d80dd7ba-6dbe-413c-b0bf-7c3d2020a76c,python-if-else,python,"Python If, Elif, and Else Statements: What's the Difference?",2026-03-03T00:00:00Z,Lane Wagner,1,5
-5ab7a8cf-9402-44c5-b323-4119baabee3f,python-functions,python,Python Functions: How to Define and Call Them,2026-03-01T00:00:00Z,Lane Wagner,1,4
-20ebed5f-e2a5-410e-8e20-6019e830dbb6,variables-in-python,python,Python Variables: A Complete Beginner Guide,2026-02-28T00:00:00Z,Lane Wagner,1,4
-75792056-5e29-47f8-b92e-a208a4fb543d,bootdev-beat-2026-02,news,The Boot.dev Beat. February 2026,2026-02-11T00:00:00Z,Lane Wagner,0,0
-618674cc-7e4b-41ae-b903-225ceba4f849,bootdev-beat-2026-01,news,The Boot.dev Beat. January 2026,2026-01-13T00:00:00Z,Lane Wagner,0,0
-c9e8d936-6ca3-43b3-94e8-c37849581d89,bootdev-beat-2025-12,news,The Boot.dev Beat. December 2025,2025-12-07T00:00:00Z,Lane Wagner,0,0
-0f22b902-f517-43de-b153-3e39d7e0614e,supply-demand-broken-programming-education,jobs,Supply and Demand Are Broken in Programming Education,2025-11-24T00:00:00Z,Lane Wagner,0,0
-c750afca-ac43-48bf-b282-32ffa2ba4a43,bootdev-beat-2025-11,news,The Boot.dev Beat. November 2025,2025-10-30T00:00:00Z,Lane Wagner,0,0
-ea43e781-ed23-4b93-8704-c5a89842ac6a,vibe-coding-hell,education,I'm in Vibe Coding Hell,2025-10-10T00:00:00Z,Lane Wagner,0,0
-021d6557-274a-4463-a918-a0189ca74fba,bootdev-beat-2025-10,news,The Boot.dev Beat. October 2025,2025-10-01T00:00:00Z,Lane Wagner,0,0
-741ae390-7916-4ceb-ae97-534231dfcdca,bootdev-beat-2025-09,news,The Boot.dev Beat. September 2025,2025-09-08T00:00:00Z,Lane Wagner,0,0
-3c2bece5-c031-4290-b6b5-7a8daabc3006,training-grounds-launch,news,Boot.dev Launches the Training Grounds,2025-08-27T00:00:00Z,Lane Wagner,0,0
-4c7841fd-c7a2-429e-b855-482e2bfde06d,bootdev-beat-2025-08,news,The Boot.dev Beat. August 2025,2025-08-04T00:00:00Z,Lane Wagner,0,0
-a0dde97e-c53c-42d9-b35e-557b3bb238ed,hackathon-2025,news,2025 Hackathon,2025-07-25T00:00:00Z,Lane Wagner,0,0
-26452cc0-8c16-4a7c-83fd-23ad42fe20cd,bootdev-beat-2025-07,news,The Boot.dev Beat. July 2025,2025-07-09T00:00:00Z,Lane Wagner,0,0
-a065ee67-81c5-451d-8ffb-4c35903eadb3,bootdev-beat-2025-06,news,The Boot.dev Beat. June 2025,2025-06-10T00:00:00Z,Lane Wagner,0,0
-efbc52f6-5727-4b66-a418-d4c582fc570c,is-boot-dev-free,education,Are Boot.dev Courses Free?,2025-05-23T00:00:00Z,Lane Wagner,0,0
-332483bf-96fe-461a-8b48-5a0b0645bf75,bootdev-beat-2025-05,news,The Boot.dev Beat. May 2025,2025-05-11T00:00:00Z,Lane Wagner,0,0
-f166f535-f0a0-4c00-93a9-f816b0161c9d,bootdev-beat-2025-04,news,The Boot.dev Beat. April 2025,2025-04-27T00:00:00Z,Lane Wagner,0,0
-97b60ac9-ab40-47ec-8474-5f21a824f2a9,bootdev-beat-2025-03,news,The Boot.dev Beat. March 2025,2025-03-07T00:00:00Z,Lane Wagner,0,0
-51e29983-3469-4a16-bc6b-010f73c3c2fd,bootdev-beat-2025-02,news,The Boot.dev Beat. February 2025,2025-02-04T00:00:00Z,Lane Wagner,0,0
-c8d1a0ec-dc70-4603-b2db-d6aa7eed75f7,18-months-with-gpt-4,computer-science,18 Months with GPT-4: Now Can I Fire my Developers?,2025-01-17T00:00:00Z,Lane Wagner,0,0
-0ecdf55a-d532-436a-b08d-b4e9ada26be2,bootdev-beat-2025-01,news,The Boot.dev Beat. January 2025,2025-01-02T00:00:00Z,Lane Wagner,0,0
-10256a21-3859-4ff3-9309-398d8709c37f,bootdev-beat-2024-12,news,The Boot.dev Beat. December 2024,2024-12-06T00:00:00Z,Lane Wagner,0,0
-37e3db2f-5520-4794-8ea2-adda37f9cf96,bootdev-beat-2024-11,news,The Boot.dev Beat. November 2024,2024-11-05T00:00:00Z,Lane Wagner,0,0
-e91e8f32-1aa4-4057-ad48-c8a17f13ace2,state-of-learning-to-code-2024,education,The State of Learning to Code - 2024 Report,2024-10-21T00:00:00Z,Lane Wagner,0,0
-8fe24969-6d86-48fd-9252-49860f1c349e,bootdev-beat-2024-10,news,The Boot.dev Beat. October 2024,2024-10-07T00:00:00Z,Lane Wagner,0,0
-0b66fcb0-e964-4716-bf65-b084dae10a47,learn-http-servers-golang-deprecated,golang,Build a Web Server in Go,2024-09-23T00:00:00Z,Lane Wagner,1,0
-368078ab-3cee-4d35-9f58-9d7b1bc75ee1,build-blog-aggregator-golang-deprecated,golang,Build a Blog Aggregator in Go,2024-09-17T00:00:00Z,Lane Wagner,1,0
-2a10fbb8-5dda-4c9a-a763-7bf4d7fedf94,bootdev-beat-2024-09,news,The Boot.dev Beat. September 2024,2024-09-04T00:00:00Z,Lane Wagner,0,0
-de0884d3-fb60-48e3-bfaf-3f30483713e9,bootdev-beat-2024-08,news,The Boot.dev Beat. August 2024,2024-07-26T00:00:00Z,Lane Wagner,0,0
-d0636cc4-5255-4638-82f0-373e6d567b2f,is-there-a-course-on,education,Is there a course on <insert technology>?,2024-07-26T00:00:00Z,Casper Andersson,0,0
-5d2b36e0-76a9-4c30-acc4-a2de46de59ed,pointers-faster-than-values,golang,When to Use Pointers in Go,2024-07-19T00:00:00Z,Lane Wagner,1,5
-74afc111-9945-4533-a2ce-bca3b6f2f34a,bootdev-beat-2024-07,news,The Boot.dev Beat. July 2024,2024-07-10T00:00:00Z,Lane Wagner,0,0
-fd021025-d412-4df3-9ecc-41602c424c7d,bootdev-beat-2024-06,news,The Boot.dev Beat. June 2024,2024-06-05T00:00:00Z,Lane Wagner,0,0
-1c42cfce-048d-4b9c-95eb-1810bc7fb270,bootdev-beat-2024-05,news,The Boot.dev Beat. May 2024,2024-05-01T00:00:00Z,Lane Wagner,0,0
-57aa580a-01a4-437a-bf2c-cdfacb121634,bootdev-beat-2024-04,news,The Boot.dev Beat. April 2024,2024-04-03T00:00:00Z,Lane Wagner,0,0
-e53030e8-5443-40fd-9dfd-b9197da52c2b,maybe-you-do-need-kubernetes,education,Maybe You Do Need Kubernetes,2024-03-08T00:00:00Z,Lane Wagner,0,0
-05ffb95d-ed94-4053-96f2-8ebd7668fb34,bootdev-beat-2024-03,news,The Boot.dev Beat. March 2024,2024-02-28T00:00:00Z,Lane Wagner,0,0
-50480627-1afe-486d-9c2f-12505369453c,bootdev-beat-2024-02,news,The Boot.dev Beat. February 2024,2024-01-31T00:00:00Z,Lane Wagner,0,0
-75e30209-b704-4f20-92f7-84f718bb752e,give-up-sooner,misc,Give Up Sooner,2024-01-28T00:00:00Z,Lane Wagner,0,0
-23fe1df6-497d-441b-98a5-064b10e3c05c,bootdev-beat-2024-01,news,The Boot.dev Beat. January 2024,2024-01-03T00:00:00Z,Lane Wagner,0,0
-8b06ed43-36d7-47cd-aab4-2e11ebe1b563,troubleshoot-code-editor-issues,wiki,Troubleshooting the Boot.dev Code Editor: Common Snags,2023-12-07T00:00:00Z,Hunter Beckmann,0,0
-09d5ada7-d156-47a9-886e-5047e762c2bb,ai-taking-programming-jobs,computer-science,9 Months with GPT-4: Can I Fire my Developers Yet?,2023-12-03T00:00:00Z,Lane Wagner,0,0
-db48f5e6-ecb9-42bd-9cb9-68a33b244d6b,bootdev-beat-2023-12,news,The Boot.dev Beat. December 2023,2023-12-01T00:00:00Z,Lane Wagner,0,0
-a5d6aa8e-a46b-461a-8a01-d749b2486a38,youre-not-qualified-for-tech-opinions,misc,You're Not Qualified to Have an Opinion on TDD,2023-11-07T00:00:00Z,Lane Wagner,0,0
-75017704-b484-4d17-8e3e-1cdb405d704f,put-that-framework-down,backend,Put that Framework Down Before Someone Gets Hurt,2023-11-06T00:00:00Z,Lane Wagner,0,0
-a501a81f-89b6-4c00-8877-3516c3157e74,bootdev-beat-2023-11,news,The Boot.dev Beat. November 2023,2023-10-30T00:00:00Z,Lane Wagner,0,0
-dece7c23-b0be-4ba1-a6aa-4b8fead081c5,queue-data-structure-python,python,Queue Data Structure in Python: Ordering at Its Best,2023-10-22T00:00:00Z,Lane Wagner,0,0
-d640785e-b762-4ca6-9404-d2ef2a3860b5,can-go-used-web-development,golang,Can Go Be Used in Web Development?,2023-10-06T00:00:00Z,Natalie Schooner,0,0
-2da7363f-a9dc-41da-b0b5-f8698ae760b3,stack-data-structure-python,python,Understanding Stacks: Python Implementation of a Core Data Structure,2023-10-06T00:00:00Z,Lane Wagner,0,0
-2f1a3fb4-06e4-4d4a-981f-c61c4a551bbc,bootdev-beat-2023-10,news,The Boot.dev Beat. October 2023,2023-10-01T00:00:00Z,Lane Wagner,0,0
-46aab265-3f8d-42f2-a8ea-3f9f399d1127,what-does-webdev-earn,jobs,What Does a Web Developer Earn?,2023-09-13T00:00:00Z,Natalie Schooner,0,0
-1db8b813-c2b5-4ef9-81d6-c69d8c309e7a,learn-to-code-the-slow-way,education,Learn to Code the Slow Way,2023-09-10T00:00:00Z,Lane Wagner,0,0
-77e3c548-2335-409d-98bc-4e16855a6593,best-web-dev-books,education,Top 10 Books on Web Development in 2026,2023-09-05T00:00:00Z,Natalie Schooner,0,0
-6ad65dc4-bb79-41ec-bf62-33f220809ccf,bootdev-beat-2023-09,news,The Boot.dev Beat. September 2023,2023-08-31T00:00:00Z,Lane Wagner,0,0
-9632d7fc-5a0e-49ad-948c-4600bab8e413,python-for-web-development,python,Python Web Development: How It Works and What to Learn,2023-08-14T00:00:00Z,Natalie Schooner,1,5
-4b4c27c6-de3b-47fc-87dc-274b1075214c,one-thing-id-change-about-go,golang,The One Thing I'd Change About Go,2023-08-12T00:00:00Z,Lane Wagner,0,0
-bf19b93b-e1b2-41c2-a30d-817ea1e590eb,what-is-backend-web-development,backend,What is Backend Web Development?,2023-08-07T00:00:00Z,Natalie Schooner,0,0
-a8832bac-9322-4505-ad3e-162008f0ee3c,bootdev-beat-2023-08,news,The Boot.dev Beat. August 2023,2023-07-28T00:00:00Z,Lane Wagner,0,0
-f2d14e95-6f60-4b35-96ee-0868961c460a,django-for-backend,backend,The Pros and Cons of Django for Backend Development,2023-07-17T00:00:00Z,Natalie Schooner,0,0
-96d8bccc-6ef9-4326-9b19-688f544fd52c,writing-good-unit-tests-dont-mock-database-connections,backend,I Mock Your Mocks,2023-07-13T00:00:00Z,Lane Wagner,0,0
-bbb8511a-f12a-40c6-ab3c-af36cb437aea,best-backends-for-vue,backend,The Best Backend for Vue: 6 Options,2023-07-11T00:00:00Z,Natalie Schooner,0,0
-cb043820-ad90-4f67-a296-00a6c31a404a,why-i-prefer-backend,backend,Frontend? Gross. This is Why I've Always Preferred the Backend,2023-07-09T00:00:00Z,Lane Wagner,0,0
-dc8e2080-c126-4277-9889-0bbc407de3d3,building-your-first-coding-project,education,Build Your First Coding Project and Avoid Tutorial Hell,2023-07-04T00:00:00Z,Lane Wagner,0,0
-f3e4bbde-6062-4aa2-b882-a70212c72022,bootdev-beat-2023-07,news,The Boot.dev Beat. July 2023,2023-06-26T00:00:00Z,Lane Wagner,0,0
-8be798bc-5198-4512-a67b-33fc34ec73ab,backend-for-react,backend,What’s the Best Backend For React? 5 Options to Choose From,2023-06-26T00:00:00Z,Natalie Schooner,0,0
-62c40c17-2f28-40d5-afa5-ad1f40d8d099,do-i-really-need-to-learn-x,education,"Awww, do I Really Need to Learn X to Get a Job as a Developer?",2023-06-24T00:00:00Z,Lane Wagner,0,0
-be99677f-a277-474a-9bfb-b0900b909aea,team-handbook,wiki,Boot.dev Team Handbook,2023-06-12T00:00:00Z,Lane Wagner,0,0
-ba907196-e34b-4519-9f3e-81f5f00d6cd9,boots,wiki,"Boots, a Wizard Bear that Codes",2023-06-08T00:00:00Z,Lane Wagner,0,0
-4097d78a-b3f1-4a97-b0f2-a4fa1744cb82,bootdev-beat-2023-06,news,The Boot.dev Beat. June 2023,2023-05-31T00:00:00Z,Lane Wagner,0,0
-d25cd3ff-8266-4685-a244-ea994846d1f9,format-on-save-vs-code-golang,golang,Format on Save in Go with VS Code [2026],2023-05-26T00:00:00Z,Lane Wagner,0,0
-24eaed30-447d-4c6f-ae9c-a5ef92881fce,reacting-to-programming-types-and-mindsets,misc,Programming types and (incorrect) mindsets,2023-05-08T00:00:00Z,Lane Wagner,0,0
-c1061d62-04d7-4f20-a3b4-b43a1aac31c0,code-academy-alternatives,education,13 Best Codecademy Alternatives in 2026 (Tried and Compared),2023-05-04T00:00:00Z,Maya Chen,1,4
-ed95a9e8-725f-41a7-8a2d-f19cf4fba6a8,bootdev-beat-2023-05,news,The Boot.dev Beat. May 2023,2023-05-03T00:00:00Z,Lane Wagner,0,0
-68f81f68-7623-4f9c-ad84-ffc2d0428c11,best-places-to-learn-python-online,python,Best Python Courses and Places to Learn Python Online in 2026,2023-04-28T00:00:00Z,Natalie Schooner,1,4
-455ef0c5-6c9f-4a67-8e36-10b94b7971be,c-sharp-vs-python,python,C Sharp vs Python: Which Is the Best Programming Language?,2023-04-27T00:00:00Z,Natalie Schooner,0,0
-caa4195f-677a-49e2-a1bc-b47f095f8e25,which-tech-stack-to-learn,education,JavaScript? Python? Go? Which Tech Stack Should You Learn?,2023-04-24T00:00:00Z,Lane Wagner,0,0
-e0e59c52-e516-4bbd-a637-165f6306f1ed,hard-vs-soft-skills-for-programmers,jobs,Which is More Important: Hard or Soft Skills for Programmers?,2023-04-22T00:00:00Z,Lane Wagner,0,0
-0612a1da-866d-45f7-9ea1-8297b48e6547,hardware-for-coding,misc,"As a Developer, What Hardware Do You Truly Need?",2023-04-21T00:00:00Z,Lane Wagner,0,0
-d679c076-13b3-4bb9-b74e-e3689768fa76,do-you-need-to-blog,jobs,Do You Need to Blog to Get a Coding Job?,2023-04-17T00:00:00Z,Lane Wagner,0,0
-8c0e46f5-a701-405e-8bda-926feb57d7b4,matlab-vs-python,python,Matlab vs Python: 6 Key Differences [Updated 2026],2023-04-16T00:00:00Z,Natalie Schooner,0,0
-b3aa2fef-4078-4702-bed4-a807c7fd4457,bootdev-beat-2023-04,news,The Boot.dev Beat. April 2023,2023-04-06T00:00:00Z,Lane Wagner,0,0
-062d8780-035a-4e78-a694-e412a2f03273,is-computer-science-hard,computer-science,Is Computer Science Really that Hard?,2023-04-05T00:00:00Z,Natalie Schooner,0,0
-82d486cb-70aa-4b0a-8da3-e7653d2c2d9a,not-about-job-openings,jobs,It's Not About the Job Openings,2023-03-30T00:00:00Z,Lane Wagner,0,0
-500deab8-9e2c-4999-9376-c8d782338b42,how-to-get-python-job,jobs,How can I Get a Job as a Python Programmer?,2023-03-27T00:00:00Z,Natalie Schooner,0,0
-8449e290-7137-4aca-b41d-ea1dae74caaa,how-to-get-golang-job,jobs,How to Get a Job as a Golang Developer,2023-03-20T00:00:00Z,Natalie Schooner,0,0
-dd600af3-33db-441f-b90f-36926b4f930b,asynchronous-flows-and-webhooks,backend,Introduction to Asynchronous Flows and Webhooks,2023-03-09T00:00:00Z,Nick Abbene,0,0
-5b268149-3901-4385-9d90-d5f6b44000e6,introducing-boots-ai-code-explainer,news,"Introducing Boots, the Artificially Intelligent Bear that Explains Code",2023-03-06T00:00:00Z,Lane Wagner,0,0
-c1988d38-1daf-4399-b4ae-a08b85153f8b,do-backend-devs-need-sql,backend,Do Backend Developers Need to Know SQL?,2023-03-02T00:00:00Z,Natalie Schooner,0,0
-c9cc0bbb-3da7-4a76-8e45-5e67ec356e96,bootdev-beat-2023-02,news,Boot.dev Beat. February 2023,2023-03-01T00:00:00Z,Lane Wagner,0,0
-03b230c8-1600-4725-a2b3-721853c7b5a5,become-golang-backend-dev,golang,How to Become a Golang Engineer (on the Back-End),2023-02-23T00:00:00Z,Natalie Schooner,0,0
-a7c3522a-5612-40c6-8317-ba8750082b8d,learn-python-backend,python,Want to Become a Python Back-end Developer? Start Here.,2023-02-17T00:00:00Z,Natalie Schooner,0,0
-0bf109ef-db39-4b90-b97f-36f605f3e804,make-architecture-easy-to-change,backend,"Your Architecture is Bad, So Make It Easy to Change",2023-02-10T00:00:00Z,Lane Wagner,0,0
-e344161d-7183-489c-b650-b69379a4a3a0,backend-job-description,backend,What is in a Back-End Developer's Job Description?,2023-02-10T00:00:00Z,Natalie Schooner,0,0
-93051648-4edd-4a5f-802a-29346c30bff5,bootdev-beat-jan-2023,news,Boot.dev Beat. January 2023,2023-02-01T00:00:00Z,Lane Wagner,0,0
-3bf172a3-c16e-424d-82f6-6b924a50107e,devops-vs-sre,devops,5 Critical Differences Between DevOps and SRE Jobs,2023-01-30T00:00:00Z,Natalie Schooner,0,0
-407d12cf-31e3-47bf-b4d8-5a36f8a7e797,how-does-https-work,backend,How does HTTPS encryption work?,2023-01-26T00:00:00Z,Lane Wagner,0,0
-f674f4e5-2a8a-4ece-b336-ba4cc355a42a,learn-cryptography-course-released,news,Cryptography Course Released on Boot.dev,2023-01-24T00:00:00Z,Lane Wagner,0,0
-110c5ec6-9f40-4f37-a2c6-2e03c9eae164,devops-vs-devsecops,devops,4 Key Differences Between DevOps and DevSecOps,2023-01-23T00:00:00Z,Natalie Schooner,0,0
-a7ce8f63-5bd7-48eb-b915-34d14168cf64,devops-vs-cloud-engineers,devops,6 Differences Between DevOps and Cloud Engineers,2023-01-18T00:00:00Z,Natalie Schooner,0,0
-fd2db30e-d047-4096-a645-114286400b46,wrong-about-abstractions,backend,"I Didn't Explain Clearly, but Still Don't Learn Frameworks First",2023-01-17T00:00:00Z,Lane Wagner,0,0
-a7ed84f5-3377-4ac0-9a32-7f8585ad5f96,dont-start-with-frameworks,backend,"If You're Learning Back-end, Don't Start with Frameworks",2023-01-16T00:00:00Z,Lane Wagner,0,0
-bbe36d40-9ffe-4cb0-b6d9-fdc9bd9f42ac,bootdev-beat-dec-2022,news,Boot.dev Beat. December 2022,2023-01-06T00:00:00Z,Lane Wagner,0,0
-6d81f75c-3e86-447e-ab91-44ba2a8582c2,golang-frontend-or-backend,golang,Is Golang Best For Backend or Frontend Development?,2022-12-19T00:00:00Z,Natalie Schooner,0,0
-901cf545-10a1-482f-9d35-efd8a378ca28,frontend-vs-backend-meaning,backend,What do Frontend and Backend Development Mean?,2022-12-13T00:00:00Z,Natalie Schooner,0,0
-0f0c642e-2a75-4459-8531-4cea48ad07d3,casings-in-coding,computer-science,Snake Case or Camel Case? A Guide to Programming Naming Conventions,2022-12-09T00:00:00Z,Lane Wagner,0,0
-5c9186a8-b857-42a7-ae02-84e00a8c8d11,backend-as-a-service,backend,What is Backend-as-a-Service?,2022-12-05T00:00:00Z,Natalie Schooner,0,0
-160f1952-40bb-4ea0-8341-e53d2e00e2c2,bootdev-beat-november-2022,news,Boot.dev Beat. November 2022,2022-11-30T00:00:00Z,Lane Wagner,0,0
-2f49331d-3463-40e1-b4e2-b50247772af5,top-backend-technologies,backend,The Top 22 Backend Technologies to Learn in 2026,2022-11-16T00:00:00Z,Natalie Schooner,1,0
-221de3b8-7de6-41b6-ad70-ab124c55ca02,libraries-and-packages-in-coding-portfolio,jobs,Add Libraries and Packages to Your Coding Portfolio,2022-11-13T00:00:00Z,Lane Wagner,0,0
-435bef1f-71e1-45a2-a99d-972ed5c4765b,round-float-golang,golang,How to Round a Float in Go,2022-11-13T00:00:00Z,Lane Wagner,0,0
-ab17274a-3b68-484e-b953-9977238cf148,tech-layoffs-for-new-devs,news,What do Tech Layoffs Mean for Budding Developers?,2022-11-11T00:00:00Z,Lane Wagner,0,0
-8e0a604b-7194-4fc9-86f0-a5a0d6a4ecdf,best-backend-programming-languages,backend,The 8 Top Back-end Programming Languages for 2026,2022-11-10T00:00:00Z,Natalie Schooner,0,0
-3f710db4-4181-499f-a7c2-4d839e1bdae0,devops-salary,devops,What is a DevOps Engineer's Salary?,2022-11-01T00:00:00Z,Natalie Schooner,0,0
-4e7abc76-8a53-4b5d-868c-0df640c75166,bootdev-beat-october-2022,news,Boot.dev Beat: October 2022 Edition,2022-10-31T00:00:00Z,Lane Wagner,0,0
-5906a353-bb80-4a47-a328-e05a65291a4f,how-much-do-backend-devs-make,backend,How Much Do Backend Developers Make?,2022-10-25T00:00:00Z,Natalie Schooner,0,0
-9d42d95b-a2c7-49a0-a685-0d6d1e70cdaf,trends-in-developer-jobs-stackoverflow,jobs,Trends in Developer Jobs: A Meta Analysis of Stack Overflow Surveys,2022-10-24T00:00:00Z,Lane Wagner,0,0
-b26d51a4-9968-458f-b990-f638c530db0a,makefiles-to-improve-your-life,misc,Makefiles to improve your life,2022-10-19T00:00:00Z,Casper Andersson,0,0
-b8a49d2f-5863-41e6-8a53-34791e3540d8,best-backend-projects,backend,The 6 Best Backend Project Ideas for Beginners,2022-10-19T00:00:00Z,Natalie Schooner,0,0
-48247ced-05fb-4550-a13a-75074e28405e,a-guide-to-all-the-types-of-functions-in-python,python,Types of Functions in Python: A Concise Guide,2022-10-13T00:00:00Z,Eteims,1,5
-b926c1ab-1aa0-41f0-bd91-48b8d66a5999,learn-frontend-or-backend-first,backend,Should You Learn Front-end or Back-end Development First?,2022-10-13T00:00:00Z,Lane Wagner,0,0
-ef17f179-7836-4f19-8807-3f9aa16a5cf3,best-backend-bootcamps,backend,The 7 Best Backend Bootcamps of 2026,2022-10-11T00:00:00Z,Natalie Schooner,0,0
-4cd82c0a-e899-48cf-a1d4-7f5f7e57785d,backend-devops-roles-merging,devops,Full-Stack Ops: Back-end and DevOps Roles are Merging,2022-10-10T00:00:00Z,Lane Wagner,0,0
-edc454f5-fc85-4250-b348-b29399321821,cicd-is-devx,devops,CI/CD Isn't Just About Efficiency,2022-09-26T00:00:00Z,Lane Wagner,0,0
-e4b2afca-470b-4bb5-a172-a10b680efb97,backend-engineer-vs-data-engineer,backend,Backend Engineer vs Data Engineer: What's the Difference?,2022-09-21T00:00:00Z,Natalie Schooner,0,0
-25f11265-fe6f-4c86-abb4-cfa54691b7bf,confidence-in-job-interviews,jobs,Do Better in Coding Interviews by Being Confident and Humble,2022-09-20T00:00:00Z,Lane Wagner,0,0
-f2f4656d-74b5-4e47-bbc2-e0a80baf0e18,learn-sql-course-released,news,New 'Learn SQL' Course Launched on Boot.dev,2022-09-19T00:00:00Z,Lane Wagner,0,0
-6923edfa-959b-4500-8e5b-6bd5594346f4,learn-from-multiple-people,news,"The More Mentors, The Better (When Learning to Code)",2022-09-13T00:00:00Z,Lane Wagner,0,0
-8bf3d691-22d9-43d7-adc3-04d1d88956cf,devops-engineers-should-code,devops,Are You a DevOps Engineer If You Aren't Writing Code?,2022-09-12T00:00:00Z,Lane Wagner,0,0
-751255c9-c110-4bf2-ba1c-0df3e33385a6,what-do-computer-scientists-do,jobs,"What is a Computer Scientist, and What Do They Do?",2022-09-12T00:00:00Z,Lane Wagner,0,0
-773d2da8-1a36-4980-8559-bbabb4836707,how-long-to-become-backend-dev,backend,How Long Does It Take to Become a Back End Developer?,2022-09-05T00:00:00Z,Lane Wagner,0,0
-4d52f2c0-3693-48dd-b37c-98d45fb03dfc,vue-key-events,vue,Keyup and Keydown Event Handlers in Vue 3,2022-09-04T00:00:00Z,Lane Wagner,0,0
-6fca458b-ce5b-41cc-9514-65542825bd9b,hackathon-sept-2022,news,"Boot.dev Hackathon September 1st, 2022",2022-09-03T00:00:00Z,Lane Wagner,0,0
-88ad9df9-1c33-477c-b08f-78e1468bab60,writing-on-bootdev,misc,Write on the Boot.dev Blog,2022-09-02T00:00:00Z,Lane Wagner,0,0
-fcac80af-fb64-4ba6-b09b-51558b15019b,computer-science-books,computer-science,The Top 11 Computer Science Books for Self Study [2026],2022-08-24T00:00:00Z,Natalie Schooner,0,0
-08ff36ef-d132-46a5-a612-e16176bb5bf4,computer-science-for-beginners,computer-science,A Complete Overview of Computer Science for Beginners,2022-08-21T00:00:00Z,Winston Wagner,0,0
-c8d7a2b9-ad69-4661-80f2-cdadacb6f5a3,future-of-computer-science,computer-science,What is the Future of Computer Science?,2022-08-16T00:00:00Z,Natalie Schooner,0,0
-1171b079-9fb4-4405-9515-bec03073e5f0,best-job-boards-software-engineers,jobs,How to Use the Best Software Engineering Job Boards,2022-08-05T00:00:00Z,Lane Wagner,0,0
-d0defaa3-a79d-48b1-a5a1-fca293e31135,whats-the-job-outlook-for-computer-science-students,jobs,What Are the Career Options in Computer Science?,2022-08-01T00:00:00Z,Winston Wagner,0,0
-1a235a6b-f24d-4ac4-b794-3e8a3966ef41,github-issues-for-customers,misc,Using GitHub Issues to Hack Together A Feedback System,2022-07-31T00:00:00Z,Lane Wagner,0,0
-51276cdc-f62b-44bc-a05c-2bf1f7519fb7,pros-and-cons-of-online-coding-bootcamp,jobs,6 Pros and Cons of Online Coding Bootcamps,2022-07-18T00:00:00Z,Natalie Schooner,0,0
-282d4576-de17-4db9-90bc-b1373b5141de,part-time-coding-bootcamp,education,How to Do a Coding Bootcamp Part-Time,2022-07-12T00:00:00Z,Natalie Schooner,0,0
-eebcdc3d-42a0-4335-85c3-f58483d82fd7,learn-multiple-programming-languages,education,Why We Force You to Learn Multiple Programming Languages,2022-06-13T00:00:00Z,Lane Wagner,0,0
-6b42f1cc-94f4-4da0-ae44-854cc6e619d0,what-would-a-recession-do-to-developers,news,What Would a Recession Mean For Developers?,2022-05-26T00:00:00Z,Lane Wagner,0,0
-cc6bcb90-4a64-4a99-98b8-08c1dfcee23c,cost-of-coding-bootcamp,education,How much do coding bootcamps cost?,2022-05-24T00:00:00Z,Zulie Rane,0,0
-237d3fb1-87fc-4f52-9f9a-759fae232b44,top-online-bootcamps,education,The Top 8 Online Coding Bootcamps for 2026,2022-05-21T00:00:00Z,Zulie Rane,0,0
-6d7e2a7a-02ff-4791-982d-352f7d9e34e4,getting-help-online,misc,How Not to Ask for Help Online,2022-05-20T00:00:00Z,Lane Wagner,0,0
-ccbe551a-18c4-4c96-87e2-b83a56fc14cb,problem-of-incentives-in-education,education,The Problem with Education is a Problem of Incentives,2022-05-10T00:00:00Z,Lane Wagner,0,0
-5cb83d28-15d6-4c90-97a4-7fff3208a06c,why-learn-computer-science,computer-science,6 Undeniable Reasons to Learn Computer Science,2022-05-10T00:00:00Z,Zulie Rane,0,0
-ae179693-1077-4551-92ab-55960ceabfa3,insights-launch,news,We Just Launched Community Insights,2022-04-27T00:00:00Z,Lane Wagner,0,0
-6134a941-c59c-404b-8891-8a3bd2322ffd,best-coding-communities,misc,Top 10 Communities For Learning to Code,2022-04-20T00:00:00Z,Zulie Rane,0,0
-f86c69a3-15bb-44b3-856c-90ac76c1075c,qvault-moves-to-bootdev,news,Qvault is moving to Boot.dev,2022-04-07T00:00:00Z,Lane Wagner,0,0
-0ea88483-8ff8-45f3-afe7-01fbd41bcdff,build-github-profile,jobs,How to Build the Best GitHub Profile for Your Job Search,2022-03-04T00:00:00Z,Lane Wagner,0,0
-487ff76e-b4fa-423d-8904-67b950b41274,how-to-learn-javascript-fast,javascript,How Long Does It Take To Learn JavaScript? (& How To Learn Fast),2022-02-05T00:00:00Z,Zulie Rane,0,0
-bfb8c683-2546-41ff-a608-9dd8a6ebef35,best-ways-to-learn-golang,golang,The 7 Best Ways to Learn Golang and Find Your Inner Gopher,2022-02-05T00:00:00Z,Natalie Schooner,0,0
-bf829dfa-e496-4392-8bd5-3530bfc0ca09,python-vs-julia,python,Julia vs Python: Which is Best to Learn First?,2022-02-05T00:00:00Z,Zulie Rane,0,0
-0aa3ca79-14b1-4d5c-a1b8-8ba63b5684fb,what-is-javascript-used-for,javascript,Top 4 Practical Uses of JavaScript,2022-01-30T00:00:00Z,Zulie Rane,0,0
-3f36c61e-a089-49a9-b5b7-19e298820c45,how-hard-is-python-to-learn,python,How Hard Is Python to Learn?,2022-01-24T00:00:00Z,Zulie Rane,1,0
-56327ae8-9198-4b66-b0c7-9beeab7e551c,javascript-vs-c-plus-plus,javascript,JavaScript vs C++: 3 Factors To Choose Which Is Best For You,2022-01-22T00:00:00Z,Zulie Rane,0,0
-1ecb657b-b90f-4b91-bd00-1879718895d2,qvault-hackathon-kickoff-jan-17th-2022,news,"Qvault Hackathon Kickoff Jan 17th, 2022",2022-01-16T00:00:00Z,Lane Wagner,0,0
-cfea6bae-5238-4f18-bce7-428682954749,qvault-full-stack-architecture-example,misc,An Overview of Boot.dev's Full-Stack Architecture,2022-01-10T00:00:00Z,Lane Wagner,0,0
-2f5046a0-c6c9-4b14-a2f9-070924890224,python-assert,python,"Python Assert Statement, How to Test a Condition",2021-12-13T00:00:00Z,Lane Wagner,0,0
-700e15c8-12e0-47e7-9676-41b39c1f3973,ternary-operator-python,python,How to Use the Ternary Operator in Python,2021-12-09T00:00:00Z,Lane Wagner,0,0
-bd05f76a-692d-4f1b-acac-0599bf8d4ee8,remove-element-from-python-list,python,Complete Guide to Removing Elements From Lists in Python,2021-12-09T00:00:00Z,Lane Wagner,0,0
-115716f8-a1d2-45da-b17d-2a9ea79090ac,remove-duplicates-from-list-python,python,Removing Duplicates From a List in Python,2021-12-09T00:00:00Z,Lane Wagner,0,0
-de3236ac-42ca-4bea-9584-07fd985f904f,file-exists-python,python,Check If a File Exists in Python: pathlib and os.path,2021-12-08T00:00:00Z,Lane Wagner,1,5
-0d813d00-c8bb-40d6-84db-60b4e54fbef7,how-to-use-golangs-generics,golang,Generics in Go,2021-12-06T00:00:00Z,Lane Wagner,1,5
-2acd0069-f722-4306-a631-120411fba32f,your-code-isnt-correct,computer-science,Your Code isn't Correct,2021-11-29T00:00:00Z,Lane Wagner,0,0
-9790ce11-2c00-4459-9307-3bece9d09f91,coding-interviews-why-you-shouldnt-give-homework,jobs,Coding Interviews - Why you shouldn't give homework,2021-11-18T00:00:00Z,Lane Wagner,0,0
-7230dc7d-ee0b-47b5-8aaf-9edfb9cc2107,python-vs-c-plus-plus,python,Python vs C++: Which Should You Learn First?,2021-11-17T00:00:00Z,Meghan Reichenbach,1,5
-17e5045e-b588-47d7-a046-9420c0314eca,php-vs-javascript,javascript,PHP vs JavaScript: Which is Best for Web Development?,2021-11-10T00:00:00Z,Meghan Reichenbach,0,0
-6a2c46fe-444c-47b6-b1eb-b443584a4638,nodejs-vs-javascript,javascript,Node.js vs JavaScript: The Low-Down,2021-11-09T00:00:00Z,Zulie Rane,0,0
-baf78196-91ba-4067-ba7d-cf45dec44433,python-versus-php,python,Python vs PHP: 9 Critical Differences Examined,2021-11-05T00:00:00Z,Zulie Rane,0,0
-10e11873-bbd4-4f6c-830a-6910c6d68436,ruby-vs-javascript-which-language-should-you-learn-first,javascript,Ruby vs JavaScript: Which Language Should You Learn First?,2021-11-05T00:00:00Z,Meghan Reichenbach,0,0
-fb95d0f8-1db7-4983-89b1-a778dd06ee0e,the-best-product-managers-have-terrible-ideas,misc,The Best Product Managers Have The Worst Ideas,2021-11-02T00:00:00Z,Lane Wagner,0,0
-4e6e15bf-60d5-4b92-b563-f92d8efc5c60,ruby-vs-python,python,Ruby vs Python: 10 Questions to Ask Before You Choose,2021-10-25T00:00:00Z,Zulie Rane,0,0
-71f9ac30-7c07-4aa1-bdaf-0a12592bcb87,best-ways-to-learn-python,python,How to Learn Python: A 5-Step Roadmap With Timelines,2021-10-12T00:00:00Z,Zulie Rane,1,5
-4780e7a7-a69d-41e2-8db1-268189cecd2d,javascript-projects-for-beginners,javascript,19 Simple JavaScript Projects for Beginners [Updated for 2026],2021-10-08T00:00:00Z,Zulie Rane,0,0
-bc6667a8-1408-4cf2-b222-386abc1ca857,c-sharp-vs-javascript,javascript,C# vs JavaScript: Choosing the Best Language for You,2021-10-07T00:00:00Z,Meghan Reichenbach,0,0
-524d8d01-7c4f-4d41-ad1f-88f9cc089047,python-track-announcement,news,Four-Course Python Data Structures and Algorithms Track Released,2021-10-04T00:00:00Z,Lane Wagner,0,0
-8744641b-0cfa-4819-8c0d-b71073a9b4c9,well-we-might-have-a-video-call-for-that,misc,"Well, We Might Have a Video Call for That!",2021-09-27T00:00:00Z,Lane Wagner,0,0
-133b1bfa-1fbb-449f-b573-c4be5fda89ae,html-css-javascript,javascript,HTML vs CSS vs JavaScript Explained,2021-09-27T00:00:00Z,Jamie Dunmore,0,0
-96ad4be4-dcdf-4c70-b367-51fc0233a964,node-js-vs-go,golang,Node.js vs Golang: Compared Over 6 Key Areas,2021-09-23T00:00:00Z,Meghan Reichenbach,0,0
-5d3f2774-f7c2-435a-affc-89c6f4f5588d,go-vs-c-sharp,golang,Go vs C#: Compared Over 5 Key Areas,2021-09-22T00:00:00Z,Meghan Reichenbach,0,0
-9947f1ce-ba29-4c56-8347-15b8b0fe7ca2,rust-vs-python,python,"Rust vs Python in Data Science, Systems Development & More",2021-09-15T00:00:00Z,Meghan Reichenbach,0,0
-3b8f7ad1-2e3f-4db4-a9de-648839238c12,learn-python-for-finance,python,9 Outstanding Reasons to Learn Python for Finance,2021-09-14T00:00:00Z,Zulie Rane,0,0
-0c6bd4cd-b678-4bc5-89a8-3a52014a723f,python-vs-java,python,"Python vs Java: Performance, Salary & More Compared",2021-09-10T00:00:00Z,Meghan Reichenbach,0,0
-bb382f05-56b6-4ef1-b97f-a13db3fecb07,why-learn-python,python,Why Learn Python? 9 Key Reasons,2021-09-09T00:00:00Z,Zulie Rane,0,0
-c67a13bb-ae43-4913-9f74-fec82931e6b3,what-is-cryptography,security,What is Cryptography? A Complete Overview,2021-09-08T00:00:00Z,Lane Wagner,0,0
-095d2aca-95eb-416b-a9fd-43ce9d2330cb,javascript-vs-typescript,javascript,JavaScript vs TypeScript: What's the Difference?,2021-09-06T00:00:00Z,Meghan Reichenbach,0,0
-8dc2f47d-b13e-4812-b88e-b6f10f1678c6,r-vs-python,python,R vs Python: Which Is Best for Data?,2021-08-25T00:00:00Z,Meghan Reichenbach,0,0
-d63a9a5a-d871-45c6-9373-9adb9cf45285,python-vs-javascript,python,Python vs JavaScript: Which Should You Learn First?,2021-08-24T00:00:00Z,Meghan Reichenbach,1,5
-c80afe7b-3bfc-4bb0-9d3a-74ecdb45f579,python-for-data-science,python,10 Compelling Reasons to Learn Python for Data Science,2021-08-19T00:00:00Z,Zulie Rane,0,0
-f8b16462-0a4f-498d-85ee-f1913b064adc,scala-vs-go,golang,Scala vs Go: Comparing Everything You Need to Know,2021-08-18T00:00:00Z,Meghan Reichenbach,0,0
-e7e8276a-e523-443c-a14a-405d6121758d,death-taxes-and-database-migrations,backend,"Death, Taxes, and Database Migrations",2021-08-17T00:00:00Z,Lane Wagner,0,0
-ba1f5294-7c16-4d4e-953c-f32a4bd50dbe,golang-vs-java-go,golang,Golang vs Java: 6 Key Comparisons,2021-08-04T00:00:00Z,Meghan Reichenbach,0,0
-d09c8957-4364-44b6-b3e4-12b7452cf8bc,javascript-interview-questions-entry-level,javascript,Top 20 Entry-Level JavaScript Interview Questions,2021-07-29T00:00:00Z,Jamie Dunmore,0,0
-d24a1b49-88f3-4054-945d-3f65ba6baa15,python-fundamentals-course-announcement,news,Our Learn Python Course Has Released,2021-07-27T00:00:00Z,Lane Wagner,0,0
-09185104-657e-4ff8-a891-72e675ec8899,what-are-uuids-and-should-you-use-them,backend,"What are UUIDs, and are they better than regular IDs?",2021-07-23T00:00:00Z,Lane Wagner,0,0
-10992e09-2b98-4b58-9944-a88169cec39d,what-is-go-good-for-golang,golang,What is Go Good For? (And What Is Golang Used For?),2021-07-16T00:00:00Z,Jamie Dunmore,0,0
-4e7355bf-fdd8-4638-b8bc-f1ad3e33f5f6,go-vs-c-plus-plus-golang,golang,Golang vs C++: Which is Best For Your Next Project,2021-07-12T00:00:00Z,Meghan Reichenbach,0,0
-bd304444-dfd7-4b9c-a966-8a3ca26d9fb8,beautiful-language-and-beautiful-code,computer-science,Beautiful Language and Beautiful Code,2021-06-30T00:00:00Z,,0,0
-c124b70f-c294-45a8-b8ad-14a64aadf218,one-time-pad-cipher,computer-science,Intro to the One-Time Pad Cipher,2021-06-28T00:00:00Z,Lane Wagner,0,0
-4e6b1f2b-d09c-44a1-8db3-e011dce9d5b9,best-coding-challenges,misc,16 Great Coding Challenges You Can Try Out,2021-06-24T00:00:00Z,Zulie Rane,0,0
-f14d604e-bc68-48b6-b52c-683ee701d9cf,red-black-tree-python,python,Building a Red-Black Binary Tree in Python,2021-06-21T00:00:00Z,Lane Wagner,0,0
-9505eb11-5498-4e99-8757-f668fc7112d1,quick-sort-golang,golang,Quick Sort in Golang,2021-06-17T00:00:00Z,Lane Wagner,0,0
-1445c76f-2c17-4137-82cc-eafbb09df610,insertion-sort-golang,golang,How to Write Insertion Sort in Go,2021-06-14T00:00:00Z,Lane Wagner,0,0
-4aec1124-90da-4193-aa50-b1e8e2b8f6b0,merge-sort-golang,golang,Merge Sort in Golang with Examples,2021-06-10T00:00:00Z,Lane Wagner,0,0
-f342ef75-6e9e-423b-9bfe-ae86c2a36f30,bubble-sort-golang,golang,Writing Bubble Sort in Go from Scratch,2021-06-08T00:00:00Z,Lane Wagner,0,0
-9f4d0594-21ae-438d-aad5-f9d8dc57568a,use-existing-standards,computer-science,Check for Standards Before Creating a New One,2021-06-07T00:00:00Z,Lane Wagner,0,0
-98a02ba8-e43f-4a55-92f6-f45c80eb309c,defer-golang,golang,Defer in Go,2021-06-01T00:00:00Z,Lane Wagner,1,5
-4829b5bf-da6b-4eac-81a5-9e05e82d80c5,why-learn-javascript,javascript,7 Critical Reasons Beginner Programmers Should Learn JavaScript in 2026,2021-05-25T00:00:00Z,Zulie Rane,0,0
-7ef05653-b1f1-4c5f-b106-bd10a5705426,golang-date-time,golang,Comprehensive Guide to Dates and Times in Go,2021-05-17T00:00:00Z,Lane Wagner,0,0
-07a1176e-2d4b-4e03-a204-ddab72fa7438,too-many-meetings,misc,The 10x Meeting - Solving for Too Many Meetings,2021-05-10T00:00:00Z,Lane Wagner,0,0
-6d42b54b-19b6-4a72-a9ca-7e86699e65cb,strings-builder-concatenation-golang,golang,Concatenating with strings.Builder Quickly in Golang,2021-05-04T00:00:00Z,Lane Wagner,0,0
-c9acc060-8812-4073-80f9-e393118db0e4,golang-vs-python,golang,Golang vs Python: Which Language is Best For You?,2021-04-29T00:00:00Z,Zulie Rane,0,0
-56bc97a5-a033-4be0-afbd-5e376a8012d2,json-golang,golang,The Ultimate Guide to JSON in Go,2021-04-28T00:00:00Z,Lane Wagner,0,0
-842ea23c-a9db-4ced-a717-bc7b6dbaffc4,migrating-vue-webpack-to-vitejs,vue,Migrating From Vue-CLI & Webpack to Vitejs,2021-04-26T00:00:00Z,Lane Wagner,0,0
-36d5e373-5432-4f26-9d69-7207e80cc8db,replace-strings-golang,golang,How Replace a String in Go - Top 5 Examples,2021-04-20T00:00:00Z,Lane Wagner,0,0
-6a178829-51ec-467a-8ff5-6a587041ad21,golang-enum,golang,String Enums in Go,2021-04-19T00:00:00Z,Lane Wagner,1,4
-467d2fab-3dea-4025-bfb1-6f6a345b77d5,split-strings-golang,golang,Splitting a String into a Slice in Golang,2021-04-15T00:00:00Z,Lane Wagner,0,0
-823d2c27-ed6b-4177-82e1-43361ab94274,backend-ux-design,backend,Backend Developers are UX Designers Too,2021-04-12T00:00:00Z,Lane Wagner,0,0
-9ecf51bd-5a80-426f-ab25-6c83e925b610,golang-for-loop,golang,For Loops in Go,2021-04-10T00:00:00Z,Lane Wagner,1,5
-02c4354a-b5c0-4ce0-a250-e309991e293d,advanced-algorithms-course-released,computer-science,Advanced Algorithms Course Released on Boot.dev,2021-04-05T00:00:00Z,Lane Wagner,0,0
-b69e0e6d-3356-4aed-b2bd-2d2b42f0e579,is-coding-bootcamp-worth-it,jobs,Are Coding Bootcamps Worth It in 2026? What the Data Says,2021-03-29T00:00:00Z,Maya Chen,1,4
-bfee970a-c1be-404c-81b1-66b9e418659d,programming-job-with-associates-degree,jobs,Can You Get a Programming Job with Just an Associate's Degree?,2021-03-22T00:00:00Z,Lane Wagner,0,0
-0251ead8-7aba-44bb-b321-48e4e5e3b58e,how-i-organize-my-local-development-environment,misc,How I Organize My Local Development Environment,2021-03-17T00:00:00Z,Lane Wagner,0,0
-3dc7a17d-2c9c-4423-891c-962d164f1a8a,free-coding-courses-audit,news,All Coding Courses on boot.dev Are Now Free to Audit,2021-03-15T00:00:00Z,Lane Wagner,0,0
-15b7edae-4e63-41a9-af52-cdbea28d6efd,where-to-get-a-programming-certificate,jobs,Where Can You Get a Programming Certificate Online?,2021-03-14T00:00:00Z,Zulie Rane,0,0
-68d9089a-c9a9-47bb-8c7c-2a2f9474ac6f,connecting-to-rabbitmq-in-golang-easy,golang,Using a High-Level RabbitMQ Client in Golang,2021-03-10T00:00:00Z,Lane Wagner,0,0
-af3537c6-8092-4ea7-bee1-f25ab8f3951b,the-two-classes-of-software-engineer,jobs,The Two Classes of Software Engineer,2021-03-05T00:00:00Z,Lane Wagner,0,0
-e6b9d275-8050-4699-aad5-13348345ba38,benefits-of-functional-programming,computer-science,Top 8 Benefits of Functional Programming,2021-02-25T00:00:00Z,Lane Wagner,0,0
-c9dc5a79-4ff9-4689-876c-6d5c84483652,learn-coding-fast,jobs,Top 8 Tricks to Learn Coding Fast,2021-02-22T00:00:00Z,Lane Wagner,0,0
-a79d7a64-bb1c-4947-bdff-a1d9b9eb9d7a,is-there-a-case-for-programmers-to-unionize,jobs,Is There a Case for Programmers to Unionize?,2021-02-15T00:00:00Z,Lane Wagner,0,0
-1fdd5f17-e7f8-4525-8bc9-0012551593d1,view-git-tags-with-semver-ordering,misc,View Git Tags with Semver Ordering,2021-02-09T00:00:00Z,Lane Wagner,0,0
-b8479b62-ce53-4134-b344-4f5ad8172f0d,why-learn-golang,golang,Why should you learn Golang? [2026],2021-02-08T00:00:00Z,Meghan Reichenbach,0,0
-ec733ced-dfe2-445c-bc0d-efef349f1f47,dry-code,computer-science,"What Is Dry Code, and Is It Always A Good Thing?",2021-01-25T00:00:00Z,Lane Wagner,0,0
-dff88caa-6188-49d3-ab31-1e26f51f30a0,the-benefits-of-gamified-learning,misc,The Benefits of Gamified Learning,2021-01-20T00:00:00Z,Lane Wagner,0,0
-f7710e9b-320c-4f37-a0bb-6a92e4336ec9,building-an-nlp-engine-is-hard-but-not-as-hard-as-defining-terms,misc,NLP is Hard Because Even Humans Don't Agree,2021-01-19T00:00:00Z,Lane Wagner,0,0
-9d363a6d-2b58-4403-bda4-e3abae7f4def,reasons-you-cant-get-a-programming-job,jobs,The 8 Crucial Mistakes Holding You Back From a Programming Job,2021-01-18T00:00:00Z,Zulie Rane,0,0
-2062f2f0-be07-497a-889e-71d631f627fc,binary-search-tree-in-python,computer-science,Writing a Binary Search Tree in Python with Examples,2021-01-12T00:00:00Z,Lane Wagner,0,0
-b18e0980-0d3b-4e23-819e-045d83b9f1ac,building-a-linked-list-in-python-with-examples,computer-science,Building a Linked List in Python with Examples,2021-01-11T00:00:00Z,Lane Wagner,0,0
-257d8f65-51d5-4f73-9ee9-4cd88f179ec6,get-a-programming-job-with-no-experience,jobs,The Best Ways To Get a Programming Job with No Experience,2021-01-06T00:00:00Z,Winston Wagner,0,0
-e61fb070-c65e-4620-b0c0-ba7e17eb3f62,popular-coding-languages-2021,misc,The 8 Most Popular Coding Languages of 2026,2021-01-04T00:00:00Z,Zulie Rane,0,0
-c7bf1fc6-7afd-4585-8d82-4a07a379ee5a,refer-a-friend,news,Boot.dev's Refer a Friend Program,2020-12-29T00:00:00Z,Lane Wagner,0,0
-ac68ef78-8093-4f1d-895f-8ee78f40da86,converting-an-array-to-json-object-in-javascript,javascript,Converting an Array to a JSON Object in JavaScript,2020-12-21T00:00:00Z,Lane Wagner,0,0
-76a587e4-a9ca-4645-a157-00c8eb23b9c2,computer-science-vs-software-engineering,computer-science,Should you Learn Computer Science or Software Engineering?,2020-12-17T00:00:00Z,Winston Wagner,0,0
-0ce19ab4-4911-4aaf-a46d-494e877e9ef7,guide-to-certificate-in-computer-science,computer-science,Guide to Getting a Certificate in Computer Science,2020-12-15T00:00:00Z,Zulie Rane,0,0
-9d6d3092-84e9-41ba-95ff-bf8bf5722836,computer-science-resumes,computer-science,6 Computer Science Resume Examples,2020-12-14T00:00:00Z,Lane Wagner,0,0
-3d203f82-4b96-4f0b-8232-a639e5e4297e,highest-paying-computer-science-jobs,computer-science,The Highest-Paying Computer Science Jobs,2020-12-09T00:00:00Z,Lane Wagner,0,0
-5351ed95-32d9-43a7-9d9f-d284cb04cb40,should-you-learn-computer-information-systems-or-computer-science,computer-science,Computer Information Systems vs Computer Science,2020-12-03T00:00:00Z,Winston Wagner,0,0
-4a5f23ef-5448-45ea-93c8-23a6d8dfcf33,the-history-of-computer-science,computer-science,The History of Computer Science - A Timeline,2020-12-03T00:00:00Z,Winston Wagner,0,0
-e1ec1112-a42f-4492-9cb2-b1ba0cfdd668,compsci-certificate-vs-degree,computer-science,Certificates vs Diplomas in Computer Science,2020-12-02T00:00:00Z,Zulie Rane,0,0
-0324a845-e940-41c1-98bf-9dffb47a7079,examples-of-heuristics-in-computer-science,computer-science,Examples of Heuristics in Computer Science,2020-11-30T00:00:00Z,Winston Wagner,0,0
-0214683a-3ef2-44ac-883e-c2c5810ed528,how-to-create-a-custom-checkbox-form-in-vue,vue,How to Create a Custom Checkbox Form in Vue,2020-11-25T00:00:00Z,Lane Wagner,0,0
-bf00d623-3b9e-4990-a9c6-b175a1071f42,custom-slider-component-vue,vue,How to Make a Custom Slider Component in Vue,2020-11-24T00:00:00Z,Lane Wagner,0,0
-79d401ca-fae1-42fc-b222-efee1d936ff8,getting-a-job-after-coding-bootcamp-is-hard,jobs,Why Students Struggle Getting a Job After Coding Bootcamp,2020-11-19T00:00:00Z,Zulie Rane,0,0
-97e82fe6-4a14-4cbc-a3b4-f0ced006c106,comprehensive-guide-to-learn-computer-science-online,computer-science,Comprehensive Guide to Learn Computer Science Online,2020-11-18T00:00:00Z,Lane Wagner,0,0
-b300ef15-7bb8-444d-b554-c9d11a2f784f,should-you-commit-the-vendor-folder-in-go,golang,Should You Commit the Vendor Folder in Go?,2020-11-16T00:00:00Z,Lane Wagner,0,0
-80d1e547-abeb-4408-977c-5bc25ef104d0,how-long-does-it-take-to-learn-to-code,jobs,How Long Does It Take To Learn To Code?,2020-11-10T00:00:00Z,Zulie Rane,0,0
-e4995f04-fe46-4aac-8b9b-6530dfdcd968,how-much-do-software-engineers-make,jobs,How Much Do Software Engineers Make?,2020-11-09T00:00:00Z,Lane Wagner,0,0
-7a2e9399-2d57-40be-a0ac-b259389bb907,javascript-vs-java,javascript,"JavaScript vs Java - Differences, Similarities, and History",2020-11-06T00:00:00Z,Lane Wagner,0,0
-b3efc79c-a36b-4243-a746-d25c23b4050c,top-web-development-languages,misc,Top Web Development Programming Languages; A Comparison,2020-11-04T00:00:00Z,Lane Wagner,0,0
-b4a7aa12-6a8a-4139-8670-b5e1f3efe551,base64-vs-base58-encoding,computer-science,Base64 vs Base58 Encoding,2020-11-03T00:00:00Z,Lane Wagner,0,0
-a935d67f-5581-4748-81e6-ce3770322b9d,learn-go-fast,golang,Learn Go Fast - Top Courses and Resources,2020-11-02T00:00:00Z,Lane Wagner,0,0
-4fd2df9a-e463-4200-987c-3fad5c02cb5a,code-comments,computer-science,Best Practices for Commenting Code,2020-10-29T00:00:00Z,Lane Wagner,0,0
-3871f2b0-6aa4-4552-ae23-23cc421c2157,how-to-restart-all-pods-in-a-kubernetes-namespace,devops,How to Restart All Pods in a Kubernetes Namespace,2020-10-26T00:00:00Z,Lane Wagner,0,0
-5bbf1cac-8993-453e-aed6-a7265a9bfe4d,constants-in-go-vs-javascript-and-when-to-use-them,golang,Constants in Go,2020-10-22T00:00:00Z,Lane Wagner,1,5
-76f9a510-53d2-4628-b9f6-2d975c058db7,contributing-to-open-source,misc,6 Things to Avoid When Contributing to Open-Source Projects,2020-10-21T00:00:00Z,Lane Wagner,0,0
-9fda7980-5fab-4351-919a-d3f177b4e7a9,free-functional-programming-course-released-javascript-and-purescript,news,Functional Programming Course Released,2020-10-19T00:00:00Z,Lane Wagner,0,0
-801e7661-84d9-4f60-8b71-85bead35d2ca,how-to-validate-passwords,security,How To Correctly Validate Passwords - Most Websites Do It Wrong,2020-10-15T00:00:00Z,Lane Wagner,0,0
-47f556ce-c5fb-4a29-848d-c0e8d1e7b9c6,how-to-hire-developers,jobs,6 Tips for Hiring Developers,2020-10-13T00:00:00Z,Lane Wagner,0,0
-24dfd148-7e29-4ace-adfb-3e667eba7733,rust-in-the-browser,rust,Running Rust in the Browser with Web Assembly,2020-10-12T00:00:00Z,Lane Wagner,0,0
-fd53de27-3902-4fd4-9164-5623905ca98e,top-coding-languages-for-beginners,misc,Top 4 Coding Languages To Learn For Beginners in 2026,2020-10-07T00:00:00Z,Lane Wagner,0,0
-68643b4b-cab9-4279-8b5a-0def3243633d,educations-shameful-state-of-the-art,misc,Education's Shameful State of the Art,2020-10-05T00:00:00Z,Lane Wagner,0,0
-d3a6fa0b-9fff-49bf-a118-34266dff20a0,golang-project-structure,golang,How to Structure a Golang Project,2020-10-01T00:00:00Z,Lane Wagner,0,0
-8a26d87f-829d-4fba-ab2e-fbdbed6fe02e,what-is-entropy-in-cryptography,computer-science,What Is Entropy In Cryptography?,2020-09-28T00:00:00Z,Lane Wagner,0,0
-35d32ddc-e3a6-4758-adb6-07cd9a251ebc,custom-select-component-in-vue,vue,How to Make a Simple Vue Custom Select Component,2020-09-25T00:00:00Z,Lane Wagner,0,0
-854e8e7c-ef77-4316-8728-573543eabafd,python-in-the-browser,python,Running Python in the Browser with Web Assembly,2020-09-24T00:00:00Z,Lane Wagner,0,0
-eb9e8b3d-f54d-49c5-bded-aa874e5c1105,running-go-in-the-browser-wasm-web-workers,golang,Running Go in the Browser with WASM and Web Workers,2020-09-23T00:00:00Z,Lane Wagner,0,0
-b55ecf5f-5ca7-4d47-bc30-e592148b9761,practical-patterns-for-technical-writing,misc,Practical Patterns for Technical Writing,2020-09-22T00:00:00Z,Ben Barten,0,0
-a761a2ee-4084-4489-8990-7a216b4dad93,elliptic-curve-cryptography,security,Elliptic Curve Cryptography: A Basic Introduction,2020-09-17T00:00:00Z,Lane Wagner,0,0
-f2974acf-8ea6-4a10-be56-5c8763f4152c,big-o-algorithms-course-released,news,"""Learn Algorithms"" Course Released",2020-09-14T00:00:00Z,Lane Wagner,0,0
-8fe0d7ce-e9ef-4fad-938c-bef80a9618cc,is-aes-256-quantum-resistant,security,Is AES-256 Quantum Resistant?,2020-09-10T00:00:00Z,Lane Wagner,0,0
-7b519c51-8c6b-495f-8750-1c04b309b1ac,pure-functions-in-golang,golang,How to Make Pure Functions in Golang,2020-09-07T00:00:00Z,Lane Wagner,0,0
-4a54c5f9-28a7-48c6-8163-31481fa2dcbb,guard-clauses,computer-science,Guard Clauses - How to Clean up Conditionals,2020-09-06T00:00:00Z,Lane Wagner,0,0
-c8b74163-a41f-4183-9131-be6ec96d9b00,golang-video-stream-server,golang,Create a Golang Video Streaming Server Using HLS,2020-09-04T00:00:00Z,Lane Wagner,0,0
-b532ff42-55d5-40c7-a658-cfe6838699cd,empty-vs-nil-slices-golang,golang,Should You Return Empty or Nil Slices in Go?,2020-09-03T00:00:00Z,Lane Wagner,0,0
-b1c4819a-9d40-453e-8ed2-38868ca7a128,spend-time-refactoring,computer-science,"Slow Is Smooth, Smooth Is Fast - 25% of Our Time Refactoring",2020-09-01T00:00:00Z,Lane Wagner,0,0
-66491353-092b-4423-a79f-8f1cb664db94,top-golang-interview-questions,golang,Top 15 Golang Interview Questions [Updated 2026],2020-08-31T00:00:00Z,Lane Wagner,0,0
-9504b107-08ea-473c-8206-c95a4c934fdb,custom-tooltip-component-in-vue,vue,Creating a Custom Tooltip Component in Vue,2020-08-28T00:00:00Z,Lane Wagner,0,0
-4298cd1f-e6c2-4af1-8efd-c37bf7a6bdfb,bcrypt-step-by-step,security,Bcrypt Step by Step,2020-08-24T00:00:00Z,Lane Wagner,0,0
-b1bbd58c-6dfe-4b5c-8395-9d13575ee4fe,very-basic-intro-to-lattices-in-cryptography,computer-science,(Very) Basic Intro to Lattices in Cryptography,2020-08-21T00:00:00Z,Lane Wagner,0,0
-77a9ac66-f9df-4508-a9ac-2805a99de2a0,shamirs-secret-sharing,security,Shamir's Secret Sharing Step-By-Step,2020-08-18T00:00:00Z,Lane Wagner,0,0
-478991a5-b19d-4c9e-ae64-d521e2cc5af9,they-who-control-encryption,security,They Who Control Encryption,2020-08-12T00:00:00Z,Lane Wagner,0,0
-59b26404-3b10-424e-bb77-2a3c7d46a265,unexpected-printf-behavior-in-go-wasm,golang,Unexpected Printf Behavior in Go WASM - Nothing Prints,2020-08-10T00:00:00Z,Lane Wagner,0,0
-710a9590-41c6-47f0-9a0a-9c25316c9248,hmac-and-macs-in-jwts,backend,HMAC and MACs - The Inner Workings of JWTs,2020-08-05T00:00:00Z,Lane Wagner,0,0
-8dde3310-d468-47e9-aa94-9aed3e0798bc,online-misinformation-and-censorship,misc,Your Parent's Internet - How to Mitigate Misinformation,2020-07-31T00:00:00Z,Lane Wagner,0,0
-1a2f5d0d-461d-4a2d-a47c-0e3787354ce0,hls-video-streaming-node,javascript,HLS Video Streaming with Node.JS - A Tutorial,2020-07-28T00:00:00Z,Lane Wagner,0,0
-cec3beae-04e0-4e5c-830c-1f15f7bc12b8,very-basic-intro-to-pgp-gpg,security,(Very) Basic Intro to PGP (GPG),2020-07-27T00:00:00Z,Lane Wagner,0,0
-8eb56c68-7a09-4cc6-8301-8e0a0f00b51b,very-basic-intro-to-the-scrypt-hash,security,(Very) Basic Intro to the Scrypt Hash,2020-07-25T00:00:00Z,Lane Wagner,0,0
-8778278d-d495-47cd-be38-fef7a30232e1,how-to-implement-sign-in-with-google-in-golang,golang,"Authenticate Users with ""Sign In With Google"" in Golang",2020-07-22T00:00:00Z,Lane Wagner,0,0
-73aa4849-7b34-4a10-a8fd-7b70cf4637f7,how-to-create-a-custom-toggle-switch-component-in-vue-js,vue,How to Create a Custom Toggle Switch Component in Vue.js,2020-07-21T00:00:00Z,Lane Wagner,0,0
-891915c9-2b79-469d-97ea-5184718e882c,rust-vs-go-in-backend-web-development,golang,Rust Backend vs Go Backend in Web Development,2020-07-17T00:00:00Z,Lane Wagner,0,0
-58b9ceb0-7c72-4d7f-acd7-87cc9b418f7f,vue-history-mode-support-legacy-hash-urls,vue,Vue History Mode - Support Legacy Hash URLs,2020-07-15T00:00:00Z,Lane Wagner,0,0
-8a862a2e-aa3b-4277-8e2d-8a906a46c44a,how-sha-2-works-step-by-step-sha-256,computer-science,What is SHA-256?,2020-07-08T00:00:00Z,Lane Wagner,0,0
-0a2b7ecd-a1dc-4c20-8b37-4e40412fe93f,how-to-rerender-a-vue-route-when-path-parameters-change,vue,How to Rerender a Vue Route When Path Parameters Change,2020-07-07T00:00:00Z,Lane Wagner,0,0
-9e402a43-8b28-4f17-b5c7-9c5e84b2f1ba,announcing-a-very-basic-intro-to-coding,news,"Announcing a ""Basic Intro to Coding"" Course in JavaScript",2020-07-06T00:00:00Z,Lane Wagner,0,0
-3e9d5286-dac7-49e2-ac2b-3ec87fb8d0fa,qvault-classroom-launches-golang-crash-course,news,Boot.dev Launches Golang Crash Course - Learn Go,2020-07-02T00:00:00Z,Lane Wagner,0,0
-5ed48790-7e8f-4e2f-93a5-a729a9327ceb,running-go-in-the-browser-with-web-assembly-wasm,golang,Running Go in the Browser With Web Assembly (WASM),2020-07-01T00:00:00Z,Lane Wagner,0,0
-6ad8ae1b-c489-4719-9c30-fab29d6015b3,maps-in-go,golang,How to Make Maps in Go,2020-06-29T00:00:00Z,Lane Wagner,1,5
-b7a6a339-bc07-4e81-8139-f6dbc23f7e82,line-breaks-vs-code-lf-vs-crlf,misc,How to Get Consistent Line Breaks in VS Code (LF vs CRLF),2020-06-18T00:00:00Z,Lane Wagner,0,0
-6e9685ae-7ff6-4291-be86-26b2b214aac1,simple-setup-vue-linting-in-vs-code,vue,Simple Setup - Vue Linting in VS Code,2020-06-17T00:00:00Z,Lane Wagner,0,0
-7864b02f-65d7-4058-a201-9b45551b6b08,go-conllu-some-much-needed-machine-learning-support-in-go,golang,Go-CoNLLU - Some Much Needed Machine Learning Support in Go,2020-06-08T00:00:00Z,Lane Wagner,0,0
-25ae6964-4981-484b-af1c-9b38a30b4af7,gos-waitgroup-javascripts-promiseall,golang,Go's WaitGroup vs JavaScript's PromiseAll,2020-06-04T00:00:00Z,Lane Wagner,0,0
-36389bb9-7e7a-4900-991f-72ab2d23b646,sorting-in-go,golang,How to Sort a Slice in Go,2020-05-27T00:00:00Z,Lane Wagner,0,0
-f6e4ee2a-0ce2-4486-9b48-31050f06214e,using-concurrent-subscribers-rabbitmq-in-python-pika,python,Using Concurrent Subscribers With RabbitMQ in Python (pika),2020-05-26T00:00:00Z,Lane Wagner,0,0
-c7071a2c-d942-4162-9eec-963642252654,default-native-types-golang,golang,Don't Go To Casting Hell - Use Default Native Types in Go,2020-05-21T00:00:00Z,Lane Wagner,0,0
-684e356e-785f-4da9-9cbb-be891ed31a0d,loops-in-rust-breaking-from-nested-loops,rust,How to Break From Nested Loops in Rust,2020-05-14T00:00:00Z,Lane Wagner,0,0
-ea07fb75-82c5-43f4-948d-2203ec9a639f,variable-shadowing-in-rust,rust,"Variable Shadowing In Rust - ""Let"" Is Immutable But Not Constant",2020-05-13T00:00:00Z,Lane Wagner,0,0
-e122f97e-9ce7-4aad-8878-1462364875d3,quantum-programming-101-backend-monitor,misc,Quantum Programming 101: Backend Monitor,2020-05-12T00:00:00Z,Macauley Coggins,0,0
-49e3a555-c260-4c97-9366-cea16a56edd5,concurrency-in-rust-can-it-stack-up-against-gos-goroutines,rust,Concurrency In Rust; Can It Stack Up Against Go's Goroutines?,2020-05-11T00:00:00Z,Lane Wagner,0,0
-cdb34076-e66b-411c-a825-e0344f709a79,rust-vs-go-popularity,golang,Rust vs Go - Which Is More Popular?,2020-05-06T00:00:00Z,Lane Wagner,0,0
-d92fd17a-1197-49a4-a100-c215aa5fdd21,achieving-data-integrity-using-cryptography,security,Achieving Data Integrity Using Cryptography,2020-05-04T00:00:00Z,Lane Wagner,0,0
-33115372-83a0-4862-9ec4-72cc97669af2,range-over-ticker-in-go-with-immediate-first-tick,golang,Range Over Ticker In Go With Immediate First Tick,2020-04-30T00:00:00Z,Lane Wagner,0,0
-70850577-8152-4a47-a697-c885ab4dad4b,very-basic-intro-to-white-box-cryptography,security,(Very) Basic Intro To White-Box Cryptography,2020-04-27T00:00:00Z,Lane Wagner,0,0
-bac8d2c2-a894-4b4e-a96c-a588c4bb3da5,using-go-generate-to-deploy-multi-process-apps,golang,Using 'Go Generate' To Deploy Multi-Process Apps,2020-04-22T00:00:00Z,Lane Wagner,0,0
-e06f161c-7698-443a-81b6-cc532a756511,anonymous-structs-golang,golang,What Are Golang's Anonymous Structs?,2020-04-21T00:00:00Z,Lane Wagner,0,0
-a3978766-4cb9-43bc-aac6-11c68b05e886,quantum-programming-101-superdense-coding-tutorial,misc,Quantum Programming 101: Superdense Coding Tutorial,2020-04-20T00:00:00Z,Macauley Coggins,0,0
-723124e4-9ff4-4ce4-a04c-a6ee86f6fa04,announcing-go-tinytime-go-tinydates-sister-package,golang,"Announcing Go-TinyTime, Go-TinyDate's Sister Package",2020-04-02T00:00:00Z,Lane Wagner,0,0
-f7a10b9d-55cd-4684-8446-893d3475e865,golang-conversions-ints-to-strings-and-strong-typing,golang,Golang Conversions - Ints To Strings And Strong Typing,2020-03-31T00:00:00Z,Lane Wagner,0,0
-147fa83d-d9c0-44fa-956f-4bfcf972fc0f,how-to-separate-library-packages-in-go,golang,How To Separate Library Packages in Go,2020-03-29T00:00:00Z,Lane Wagner,0,0
-97221fe1-1fbc-4314-9f54-d6b39589420d,i-wrote-go-tinydate-the-missing-golang-date-package,golang,"I Wrote Go-TinyDate, The Missing Golang Date Package",2020-03-23T00:00:00Z,Lane Wagner,0,0
-c9371d8e-d291-4d01-8d21-8d0e1ba2650f,golang-mutex,golang,Mutexes in Go,2020-03-19T00:00:00Z,Lane Wagner,1,5
-133e5e58-6cce-4613-aa5d-c5e298c08e2a,golang-interfaces,golang,Interfaces in Go,2020-03-15T00:00:00Z,Lane Wagner,1,5
-78c778c5-1677-41a4-b429-84e85cccea0d,wrapping-errors-in-go-how-to-handle-nested-errors,golang,Wrapping Errors in Go - How to Handle Nested Errors,2020-03-09T00:00:00Z,Lane Wagner,0,0
-cc92c69b-7797-43ea-80f9-d4d36f1b2e63,jwts-in-golang,golang,JWT Authentication in Golang,2020-02-20T00:00:00Z,Lane Wagner,0,0
-2d9294a6-9941-48bb-a281-9fd8dd0dfadd,how-do-brute-force-attackers-know-they-found-the-key,security,How Do Brute-Force Attackers Know They Found The Key?,2020-02-11T00:00:00Z,Lane Wagner,0,0
-3f2dd895-5d27-4319-8e44-f3a27bec4127,aes-256-cipher-python-cryptography-examples,python,AES-256 Cipher – Python Cryptography Examples,2020-02-06T00:00:00Z,Lane Wagner,0,0
-f65f4b83-b09a-485f-bc04-002553502a4a,will-banning-cryptography-keep-the-country-safe,misc,Will Banning Cryptography Keep the Country Safe?,2020-02-05T00:00:00Z,Lane Wagner,0,0
-790ab123-65ef-4fdd-aae8-fd4354ab8c15,how-to-cache-images-react-native-expo-managed,javascript,How To Cache Images - React Native Expo (Managed),2020-02-04T00:00:00Z,Lane Wagner,0,0
-8a826c65-79a5-4b2f-bc9e-1cb777b7d632,is-open-source-cryptography-really-secure,security,Is Open-Source Cryptography Really Secure?,2020-01-30T00:00:00Z,Lane Wagner,0,0
-80bfe216-63e2-4214-8096-71d9d76198ac,hashing-passwords-python-cryptography-examples,python,Hashing Passwords - Python Cryptography Examples,2020-01-29T00:00:00Z,Lane Wagner,0,0
-59d9f7eb-28ad-4a8c-88c2-e2106cd48aa2,why-xor-in-cryptography,computer-science,Why is Exclusive Or (XOR) Important in Cryptography?,2020-01-18T00:00:00Z,Lane Wagner,0,0
-b60ee515-4b3f-4002-a9e1-20b6e5081137,javascript-with-statement,javascript,JavaScript With Statement Explained – A Deep Dive,2020-01-15T00:00:00Z,Lane Wagner,0,0
-a2fe5d09-ded5-4b85-8a7b-2394c8c1d04c,javascript-map-function,javascript,JavaScript Map Function Explained - A Deep Dive,2020-01-12T00:00:00Z,Lane Wagner,0,0
-c3d2219b-5392-4bde-a093-d7a7c85b3e01,bitbanged-spi-in-go-an-explanation,golang,"BitBanged SPI in Go, An Explanation",2020-01-09T00:00:00Z,Lane Wagner,0,0
-5906b8db-8a02-4012-a65c-41807597c094,best-online-crypto-communities,misc,Top 8 Online Crypto Communities,2020-01-08T00:00:00Z,Lane Wagner,0,0
-8d89c5b5-bcd5-46e4-a7f7-02f120131324,golang-logging-best-practices,golang,Top 6 Golang Logging Best Practices,2020-01-07T00:00:00Z,Lane Wagner,0,0
-cf47b1ad-39ec-44c4-b68a-a3daee5748df,cryptography-trends-and-news-going-into-2020,news,Cryptography Trends And News Going Into 2020,2020-01-03T00:00:00Z,Lane Wagner,0,0
-7112ef9c-869a-46de-a461-ac424b007eaa,aes-256-cipher,security,Intro to The AES-256 Cipher,2020-01-02T00:00:00Z,Lane Wagner,0,0
-45031f98-59c0-4480-a88c-835461241669,very-basic-intro-to-hash-functions-sha-256-md-5-etc,computer-science,"(Very) Basic Intro to Hash Functions (SHA-256, MD5, etc)",2020-01-01T00:00:00Z,Lane Wagner,0,0
-9821e337-65b0-4c66-a968-a62762777b60,key-derivation-functions,security,Basic Intro to Key Derivation Functions,2019-12-30T00:00:00Z,Lane Wagner,0,0
-fd448136-c955-4614-b78f-8658f8f280f2,cryptology-vs-cryptography,computer-science,Cryptology vs Cryptography - Definitions and Differences,2019-12-16T00:00:00Z,Lane Wagner,0,0
-e9b7dfc1-387d-433d-bf07-d72df2810dda,qvaults-lead-engineer-interviewed-on-running-in-production,news,"Boot.dev's Lead Engineer Interviewed on ""Running in Production""",2019-12-09T00:00:00Z,Lane Wagner,0,0
-c20a2d2d-0df8-46c1-9f7c-a37a42a86d95,percolate-queries-elasticsearch,backend,Building Alerts with Percolate Queries in ElasticSearch,2019-11-14T00:00:00Z,Lane Wagner,0,0
-38cec5b0-509d-40f6-a87f-7c67878bcfd7,benchmarking-array-traversal-in-javascript,javascript,Which Method of Iteration in JavaScript is Fastest?,2019-11-08T00:00:00Z,Lane Wagner,0,0
-c8cfe294-27dd-4f78-8f33-bf6d6949ecd2,singletons-in-es6-the-good-the-bad-the-ugly,javascript,"Singletons in ES6 - The Good, The Bad, The Ugly",2019-11-04T00:00:00Z,Lane Wagner,0,0
-7a7399e6-d1d7-4770-a511-1e487574cb9a,golang-constant-maps-slices,golang,"How to Create Constant Maps, Slices, & Arrays in Golang",2019-10-21T00:00:00Z,Lane Wagner,0,0
-3283dcdd-e74b-4c12-8ff3-49a26ae2a32c,systems-and-processes-that-arent-in-code-are-terrifying,devops,Systems and Processes that Aren't in Code are Terrifying,2019-10-03T00:00:00Z,Lane Wagner,0,0
-2d780793-b978-4e47-8d26-e05cc0d66804,how-to-recursively-traverse-objects,javascript,How to Recursively Traverse JSON Objects,2019-09-22T00:00:00Z,Lane Wagner,0,0
-2944deb9-7fd5-491d-8da4-c65c637ef173,how-to-secure-bitcoin,security,How to Secure Your Bitcoin,2019-08-30T00:00:00Z,Lane Wagner,0,0
-f3e2a002-396b-4d0f-aeb3-e3c996d66a97,security-in-dependencies,security,Security in Dependencies,2019-08-21T00:00:00Z,Lane Wagner,0,0
-4855d782-6e49-482e-8095-af546464636e,encoding-vs-encryption,computer-science,Encoding vs Encryption - They Aren't the Same,2019-08-14T00:00:00Z,Lane Wagner,0,0
-dffacf46-c3ec-4f31-b123-adeb5be97006,automatic-cross-platform-deployments-with-electron-on-a-ci-server-travis,devops,Automatic Cross-Platform Deployments with Electron,2019-08-08T00:00:00Z,Lane Wagner,0,0
-8b31e931-c927-4863-b6bb-bcd170c5eb7a,creating-and-remembering-a-strong-passphrase,security,Creating and Remembering a Strong Passphrase,2019-08-03T00:00:00Z,Lane Wagner,0,0
-5475523b-0a4a-4d94-ac09-844db1fcfea8,bip-32-watch-only-wallets,security,BIP 32 Watch-Only Wallets,2019-07-25T00:00:00Z,Lane Wagner,0,0
-87fd53a5-fb64-4aef-a3bd-5678e5ed578f,trustworthy-vs-trustless-apps,security,Trustworthy vs Trustless Apps,2019-07-23T00:00:00Z,Lane Wagner,0,0
-2788f698-cb89-4727-9118-dac25fa677b7,node-js-random-number,javascript,Secure Random Numbers in Node.js,2019-07-03T00:00:00Z,Lane Wagner,0,0
+uuid,slug,category,title,date,author_name,has_toc,faq_items,body_words
+7df8a844-5c92-4456-93e7-b3fc3da3a588,best-typescript-courses,javascript,"11 Best TypeScript Courses in 2026, Tested and Ranked",2026-10-12T00:00:00Z,Maya Chen,1,5,2519
+e528e6e6-140f-4d57-946f-1e65d4e7372e,best-javascript-courses,javascript,"11 Best JavaScript Courses in 2026, Tested and Ranked",2026-10-12T00:00:00Z,Maya Chen,1,5,2601
+68d170aa-21ee-4dec-a7d1-c5db1dfce721,best-linux-courses,devops,"11 Best Linux Courses in 2026, Tested and Ranked",2026-10-12T00:00:00Z,Maya Chen,1,5,2432
+a55e1d4e-3b97-4dc4-a626-977d78865682,best-free-python-courses,python,"10 Best Free Python Courses in 2026, Ranked",2026-10-11T00:00:00Z,Maya Chen,1,6,2319
+43d2056e-f8c3-469b-a6fb-87ae5c2868ce,best-free-coding-websites,education,"13 Best Free Coding Websites in 2026, Ranked",2026-10-11T00:00:00Z,Maya Chen,1,5,2119
+e1cfef73-442f-4e20-aea9-12dc5cab7a4f,bootdev-beat-2026-10,news,The Boot.dev Beat. October 2026,2026-10-09T00:00:00Z,Lane Wagner,0,0,759
+e8466294-d94f-453e-866d-837dc75f6918,freecodecamp-vs-the-odin-project,education,freeCodeCamp vs The Odin Project: which free curriculum should you start?,2026-10-04T00:00:00Z,Maya Chen,1,3,911
+b548a17f-f212-4f27-8da6-55618382448a,udemy-vs-coursera-programming,education,Udemy vs Coursera for programming: compare the actual course,2026-10-04T00:00:00Z,Maya Chen,1,3,1122
+dc28c77a-c238-4910-af1a-90bb97c2b932,scrimba-vs-bootdev,education,Scrimba vs Boot.dev: editable screencasts or code-first lessons?,2026-10-04T00:00:00Z,Maya Chen,1,3,1147
+8cf2b8fc-3d77-4eed-8094-db59f8744174,bootdev-vs-codedex,education,Boot.dev vs Codédex: which coding path should you pick?,2026-10-04T00:00:00Z,Maya Chen,1,3,769
+ab85eae8-028b-4b93-850c-54508ebcac4e,bootdev-vs-datacamp,education,Boot.dev vs DataCamp: which data curriculum fits your goal?,2026-10-04T00:00:00Z,Maya Chen,1,3,858
+aeb1a4eb-5048-4543-be60-9802f54cd266,scrimba-vs-codecademy,education,Scrimba vs Codecademy: editable screencasts or a broader catalog?,2026-10-04T00:00:00Z,Maya Chen,1,3,781
+7c08d386-3167-4d85-97c5-936aa6e4b768,codecademy-vs-freecodecamp,education,Codecademy vs freeCodeCamp: when is the paid plan worth a look?,2026-10-04T00:00:00Z,Maya Chen,1,3,789
+40cda616-a081-4fd4-b825-ab714c317a2e,best-bootdev-alternatives,education,"7 best Boot.dev alternatives, depending on why you're leaving",2026-10-04T00:00:00Z,Maya Chen,1,3,1693
+ae76bbb4-07d1-41c3-a5f4-67356ee87a8a,bootdev-vs-freecodecamp,education,Boot.dev vs freeCodeCamp: when does paying make sense?,2026-10-04T00:00:00Z,Maya Chen,1,3,762
+540f5793-447d-4273-8847-039b861a2449,best-python-practice-sites,python,9 Best Sites to Practice Python Online in 2026,2026-09-15T00:00:00Z,Maya Chen,1,5,1879
+f08e97c9-a327-4a9c-aa86-2a73fa43fc12,best-coding-games,education,13 Best Coding Games for Adults to Learn Programming [2026],2026-09-11T00:00:00Z,Maya Chen,1,5,3579
+2e13ed12-6c23-4eb8-a2c4-6f4980231bad,bootdev-beat-2026-09,news,The Boot.dev Beat. September 2026,2026-09-11T00:00:00Z,Lane Wagner,0,0,665
+a8ea2468-d02c-4d9c-8e8d-c3555b4c9b4d,best-sql-practice-sites,backend,11 Best Sites to Practice SQL Online in 2026 (Free and Paid),2026-09-08T00:00:00Z,Maya Chen,1,5,2574
+2b48f662-2d5d-4986-befd-3df14cb88242,best-sql-courses,backend,"9 Best SQL Courses in 2026 (Free and Paid, Verified Prices)",2026-09-08T00:00:00Z,Maya Chen,1,5,2381
+c59a3b01-ac03-464e-8e69-ef79f89c1cda,python-type-hints,python,Python Type Hints: Syntax and Examples for Beginners,2026-08-25T00:00:00Z,Maya Chen,1,5,1818
+0d76518b-22ea-4374-8adb-dfbc6b8e9a9a,python-list-slicing,python,"Python List Slicing: Syntax, Examples, and a Visualizer",2026-08-25T00:00:00Z,Lane Wagner,1,5,1100
+7d3fb4ca-af43-4549-9249-4e1dd428cae6,python-f-strings,python,"Python F-Strings: Syntax, Examples, and Formatting",2026-08-24T00:00:00Z,Lane Wagner,1,4,1242
+2e837f78-5b1e-4d9c-a0c7-fd891dedd9fb,python-practice-problems,python,12 Python Practice Problems for Beginners (With Solutions),2026-08-24T00:00:00Z,Boot.dev Team,1,4,1431
+0ee6da3a-fc56-4f7f-9610-7481e19a0ed1,why-hard-drives-didnt-change,news,Why Didn't Hard Drives Change in 80 Years?,2026-08-18T00:00:00Z,Boot.dev Team,0,0,3682
+60f62598-db43-4fb7-832f-b5f7b073123b,python-projects-for-beginners,python,17 Fascinating Python Projects for Beginners,2026-08-14T00:00:00Z,Zulie Rane,1,4,2847
+675f2989-eb62-494b-aab3-160711f36049,bootdev-vs-codecademy,education,Boot.dev vs Codecademy: Which Should You Pick? [2026],2026-08-05T00:00:00Z,Maya Chen,1,4,1259
+4975ef8d-2794-4888-95fe-8c54bce92ca2,coddy-vs-bootdev,education,Coddy vs Boot.dev: Which Should You Use? [2026],2026-08-05T00:00:00Z,Maya Chen,1,4,1220
+6821552f-2e30-4a47-8409-813ea37fcd30,best-sql-certifications,backend,The Best SQL Certifications of 2026 (and Which to Skip),2026-08-04T00:00:00Z,Maya Chen,1,4,2900
+a683a9a1-3344-46c3-abc9-ad06785b475a,how-to-become-a-backend-developer,backend,How to Become a Backend Developer in 2026,2026-08-04T00:00:00Z,Maya Chen,1,4,3086
+c8d9e12b-b591-4047-a316-3d26dcbf9d5a,best-data-structures-algorithms-courses,education,8 Best Data Structures and Algorithms Courses [2026],2026-08-04T00:00:00Z,Maya Chen,1,4,2423
+1f5fe9ca-ec85-4ff7-b3cd-fe8f34433638,bootdev-beat-2026-08,news,The Boot.dev Beat. August 2026,2026-08-04T00:00:00Z,Lane Wagner,0,0,768
+b2603df7-90f3-45f2-aab3-93b542fb1017,functions-in-go,golang,Functions in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5,1910
+1e4a8ca7-da17-48b4-8af5-f3d606b13358,go-channels,golang,Channels in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5,1607
+7b86dd40-dc94-47fc-8a1e-2c46d884559e,go-if-statement,golang,If Statements in Go,2026-07-31T00:00:00Z,Lane Wagner,1,4,410
+6d4f2379-2f33-4aa8-b5eb-52d5e7f73d8c,go-package-vs-module,golang,Go Packages vs Modules,2026-07-31T00:00:00Z,Lane Wagner,1,5,779
+0ec3cba1-f0a2-46ad-9cc3-8506f645d2bf,go-run-vs-go-build,golang,Go Run vs Go Build vs Go Install,2026-07-31T00:00:00Z,Lane Wagner,1,5,562
+4ce333b6-ef4b-4d4e-8af7-4754a3e86099,go-switch-statement,golang,Switch Statements in Go,2026-07-31T00:00:00Z,Lane Wagner,1,4,232
+423df29f-62b5-4ef0-bda5-b221ad5c9a78,golang-error-handling,golang,Error Handling in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5,735
+2fda6f82-39b8-4fa8-b56e-8d92ceda2047,golang-slice,golang,Slices in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5,1890
+d9b73f26-2c84-47a1-9e65-5f0bc1384da2,runes-in-go,golang,Runes in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5,343
+a4d2c7e8-6f31-4b9a-8c52-1e7d9304fb61,string-formatting-in-go,golang,String Formatting in Go,2026-07-31T00:00:00Z,Lane Wagner,1,4,406
+59f5fddc-9471-45a9-afc0-d0abf9e74b3c,structs-in-go,golang,Structs in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5,1038
+f37162f9-fa6a-4144-bd31-5606377c3baf,variables-in-go,golang,Variables in Go,2026-07-31T00:00:00Z,Lane Wagner,1,5,1098
+b5a839c8-682f-463c-8859-fd299df9d479,git-fast-forward-merge,devops,Git Fast-Forward Merge: How It Works,2026-07-26T00:00:00Z,ThePrimeagen,1,4,406
+251ba348-4fb7-47aa-abbc-eb672808d162,git-push-u-origin-main,devops,What Does git push -u origin main Do?,2026-07-26T00:00:00Z,ThePrimeagen,1,4,333
+76b5829f-84d6-4d57-b4f9-fa78e578ce1e,git-push-vs-pull,devops,Git Push vs Pull: What's the Difference?,2026-07-26T00:00:00Z,ThePrimeagen,1,4,652
+30edcf46-605a-48e2-851d-ee8f5644629e,git-remote-v,devops,What Does git remote -v Do?,2026-07-26T00:00:00Z,ThePrimeagen,1,4,233
+459ca143-5944-45d9-b51f-b6aa4af535c0,python-bitwise-operators,python,Python Bitwise AND and OR Operators,2026-07-26T00:00:00Z,Lane Wagner,1,5,662
+de51f442-3d11-4dce-9e72-62d5c61525d9,python-break-vs-continue,python,Python Break vs Continue: What's the Difference?,2026-07-26T00:00:00Z,Lane Wagner,1,4,395
+ab9ed5e1-15fc-4764-9818-6ba9da097d18,python-default-parameters,python,Python Default Parameters: How They Work,2026-07-26T00:00:00Z,Lane Wagner,1,4,244
+8aa11a67-b466-4c45-8477-6048b4b2dd44,python-floor-division,python,Python / vs //: Floor Division Explained,2026-07-26T00:00:00Z,Lane Wagner,1,4,259
+2b5523af-605e-4775-87aa-ff70f5f7778e,python-return-multiple-values,python,How to Return Multiple Values in Python,2026-07-26T00:00:00Z,Lane Wagner,1,4,265
+3184b4b9-e41b-4c1f-9105-0461980f5f96,how-hard-is-it-to-learn-to-code,education,How Hard Is It to Learn to Code? A Realistic Guide and What to Expect in 2026,2026-07-20T00:00:00Z,Maya Chen,1,3,2157
+f11df499-a1cb-4ef9-8fca-adeb88df5729,how-to-learn-to-code,education,How to Learn to Code in 2026: A Step-by-Step Guide,2026-07-14T00:00:00Z,Lane Wagner,1,4,2141
+15b958cd-79eb-43f2-80be-03a953534253,database-normalization,backend,"Database Normalization: 1NF, 2NF, and 3NF",2026-07-12T00:00:00Z,Boot.dev Team,1,5,2115
+90e94862-f8c1-4810-9c9f-4cd8e16f5d55,sql-aggregate-functions,backend,"SQL Aggregate Functions: COUNT, SUM, AVG, MIN, and MAX",2026-07-12T00:00:00Z,Boot.dev Team,1,5,1490
+1b81b2ac-abc6-4d2c-9b7b-561640a3d9d6,sql-constraints,backend,"SQL Constraints: PRIMARY KEY, FOREIGN KEY, UNIQUE, and NOT NULL",2026-07-12T00:00:00Z,Boot.dev Team,1,5,1800
+d5f2aeb0-0737-4746-8b12-304c6fb73f06,sql-create-table,backend,SQL CREATE TABLE: How to Create and Alter Tables,2026-07-12T00:00:00Z,Boot.dev Team,1,5,1459
+f0349ef7-85e5-421f-bcb0-d683dcd71a77,sql-crud,backend,"SQL CRUD: Create, Read, Update, and Delete Data",2026-07-12T00:00:00Z,Boot.dev Team,1,5,2197
+7a973378-311c-48f0-bc67-7bdeb84d1406,sql-indexes,backend,SQL Indexes: How to Speed Up Database Queries,2026-07-12T00:00:00Z,Boot.dev Team,1,5,1632
+36e8983b-1051-44cb-a896-6c1a95f9647a,sql-joins,backend,"SQL Joins: INNER, LEFT, RIGHT, and FULL JOIN",2026-07-12T00:00:00Z,Boot.dev Team,1,5,1686
+6ec15db3-57c6-4398-ba5f-d99758ecfdb8,sql-like-operator,backend,SQL LIKE Operator,2026-07-12T00:00:00Z,Boot.dev Team,1,5,1447
+4f71ba04-4748-4760-9b87-00d64362e071,sql-order-by-limit,backend,SQL ORDER BY and LIMIT,2026-07-12T00:00:00Z,Boot.dev Team,1,5,974
+e1d3400c-70da-49fd-9150-b6221ee6db80,sql-select-statement,backend,SQL SELECT Statement,2026-07-12T00:00:00Z,Boot.dev Team,1,5,1694
+efd5a461-026a-423e-84d4-e4f02a532945,sql-subqueries,backend,SQL Subqueries With Examples,2026-07-12T00:00:00Z,Boot.dev Team,1,5,1444
+b65a7d92-ef8c-47bd-8326-605f5c81eb42,sql-where-clause,backend,SQL WHERE Clause,2026-07-12T00:00:00Z,Boot.dev Team,1,5,1765
+54d575ff-b64d-4c98-b508-7e19b0cdcac4,what-is-sql,backend,What Is SQL?,2026-07-12T00:00:00Z,Boot.dev Team,1,5,1383
+bc743d2d-f201-478d-93d2-2441a20d0f9d,bootdev-beat-2026-07,news,The Boot.dev Beat. July 2026,2026-07-10T00:00:00Z,Lane Wagner,0,0,686
+7f6be707-a3d1-4752-9a30-e208bdac21f2,kill-process-linux,devops,"How to Kill a Process in Linux: top, kill, and Signals",2026-07-06T00:00:00Z,Boot.dev Team,1,5,850
+c37ee70c-c917-4e52-831f-e51e063ccb7a,linux-file-permissions,devops,"Linux File Permissions Explained: chmod, chown, and sudo",2026-07-06T00:00:00Z,Boot.dev Team,1,5,1828
+d30cdc0d-ec0e-4d0a-acf8-a85dd2461ea6,linux-filesystem-commands,devops,Linux Filesystem Commands Every Beginner Should Know,2026-07-06T00:00:00Z,Boot.dev Team,1,5,2714
+58b41d81-5efd-43da-98df-8a12871e06d8,linux-man-pages,devops,Man Pages in Linux: How to Actually Read Them,2026-07-06T00:00:00Z,Boot.dev Team,1,4,507
+fdede1af-a026-432e-9e99-ad0aa1409a0f,linux-package-managers,devops,"Linux Package Managers: apt, brew, and How They Work",2026-07-06T00:00:00Z,Boot.dev Team,1,4,1470
+69317339-6d5d-46f1-91d0-85b6f4768f98,linux-path-variable,devops,"The PATH Environment Variable in Linux, Explained",2026-07-06T00:00:00Z,Boot.dev Team,1,5,1846
+fb98de8c-ab55-451c-a797-1ed86ba32724,linux-shell-configuration,devops,.bashrc vs .zshrc: Shell Configuration Files,2026-07-06T00:00:00Z,Boot.dev Team,1,5,673
+f225e72c-e373-4482-9d45-54a52079560c,linux-symlinks,devops,Symlinks in Linux: How to Create and Use Them,2026-07-06T00:00:00Z,Boot.dev Team,1,5,613
+8a2b2028-fbec-43dc-b02f-76173b977e52,shell-vs-terminal,devops,Shell vs Terminal: What's Actually the Difference?,2026-07-06T00:00:00Z,Boot.dev Team,1,5,1565
+5b07f064-411f-447f-9141-1f394fa38695,stdin-stdout-stderr,devops,"Stdin, Stdout, and Stderr: Linux I/O Streams Explained",2026-07-06T00:00:00Z,Boot.dev Team,1,5,1923
+e9f21d69-1dad-462b-90f0-15180277d612,git-cherry-pick,devops,Git Cherry-Pick: Copy One Commit to Another Branch,2026-07-02T00:00:00Z,ThePrimeagen,1,5,801
+b262adce-d67e-4428-83e0-31ebfdbcc1f6,git-fork,devops,Git Fork: How to Fork a Repo and Open Your First PR,2026-07-02T00:00:00Z,ThePrimeagen,1,5,968
+1e523aef-d148-4a33-aeaf-0ac3cea67b6b,git-merge-conflicts,devops,Git Merge Conflicts: What They Are and How to Fix Them,2026-07-02T00:00:00Z,ThePrimeagen,1,5,1365
+18809137-a94e-4fbc-bb53-a82c0e82745a,git-rebase-conflicts,devops,Git Rebase Conflicts: How to Resolve Them Without Fear,2026-07-02T00:00:00Z,ThePrimeagen,1,5,1591
+dd25e491-d538-4d74-abd1-195feee0e509,git-reflog,devops,Git Reflog: Recover Deleted Branches and Lost Commits,2026-07-02T00:00:00Z,ThePrimeagen,1,5,1112
+4a337e60-9ab3-4b7d-91f1-fd59f57c3cfc,git-revert,devops,Git Revert: Undo Commits Without Rewriting History,2026-07-02T00:00:00Z,ThePrimeagen,1,5,913
+aea357df-15a0-4cdb-b84b-73ed32e7c497,git-squash-commits,devops,Git Squash Commits: How to Combine Commits Into One,2026-07-02T00:00:00Z,ThePrimeagen,1,5,1235
+a4acbfe7-6686-4d18-81f8-f0eb0f14b485,git-stash,devops,Git Stash: Save Uncommitted Changes and Get Them Back,2026-07-02T00:00:00Z,ThePrimeagen,1,5,1150
+ab4225fa-bd91-40aa-add1-3cacc61a6bb4,git-tags,devops,Git Tags: How to Version and Release Your Code Properly,2026-07-02T00:00:00Z,ThePrimeagen,1,5,1025
+545ab13c-7298-4a6b-a003-16c782f06aca,git-worktree,devops,Git Worktrees: Work on Multiple Branches at Once,2026-07-02T00:00:00Z,ThePrimeagen,1,5,1226
+ce074696-8905-45e3-908c-6f56dcc3fac4,closures-in-python,python,Closures in Python: How They Capture State,2026-06-25T00:00:00Z,Boot.dev Team,1,5,777
+6aac68be-4512-42f1-91b2-e615e340194e,currying-in-python,python,Currying in Python: Transform Multi-Arg Functions,2026-06-25T00:00:00Z,Boot.dev Team,1,4,594
+4b4d3bcd-40e8-4c0a-8d66-9247c55fb0e6,functional-programming-in-python,python,What Is Functional Programming in Python? A Complete Guide,2026-06-25T00:00:00Z,Boot.dev Team,1,4,1936
+afa6b3bc-24b9-4d2d-9b2d-3f781e006a1b,higher-order-functions-in-python,python,Higher-Order Functions in Python,2026-06-25T00:00:00Z,Boot.dev Team,1,5,1578
+88623c81-184e-40c0-8537-21daafc48dd3,pure-functions-in-python,python,Pure Functions in Python: A Complete Beginner Guide,2026-06-25T00:00:00Z,Boot.dev Team,1,5,1561
+a1303669-2198-42bc-acca-1d7d0e31fcf3,python-decorators,python,Python Decorators: A Complete Guide With Code Examples,2026-06-25T00:00:00Z,Boot.dev Team,1,4,1221
+42c4f8a5-7967-49fb-94da-a88ce05a9e24,recursion-in-python,python,Recursion in Python: A Beginner's Guide,2026-06-25T00:00:00Z,Boot.dev Team,1,4,1112
+0862ab57-6e45-4b65-82e0-d13bbcc18d05,sum-types-in-python,python,"Sum Types in Python: Using Enums, Unions, and Match",2026-06-25T00:00:00Z,Boot.dev Team,1,5,1393
+85e5ec04-d77a-4ad6-80c3-8a5ffc7e1847,deep-blue-was-not-chatgpt,news,Deep Blue Was Not ChatGPT,2026-06-24T00:00:00Z,Boot.dev Team,0,0,6346
+29524721-47fb-4a94-9e5b-6d8f591e7d01,sha-1-was-shattered,news,SHA-1 Was Shattered,2026-06-16T00:00:00Z,Boot.dev Team,0,0,3843
+fae810b9-f0f1-4bb7-83a9-7e26aed12094,bootdev-beat-2026-06,news,The Boot.dev Beat. June 2026,2026-06-09T00:00:00Z,Lane Wagner,0,0,514
+9fcd2434-9c6d-4cf0-aa05-72b06d35a1bf,wannacry-ransomware-attack,news,WannaCry: The Ransomware Attack That Shut Down Hospitals,2026-06-02T00:00:00Z,Boot.dev Team,0,0,3679
+c658cacb-3f05-437a-aa84-e1606eff04c2,best-web-dev-courses,education,13 Best Web Development Courses,2026-05-28T00:00:00Z,Maya Chen,0,3,4088
+c795fa64-008d-477a-b67c-94260d38a810,best-ways-to-learn-javascript,javascript,12 Best Ways to Learn JavaScript,2026-05-28T00:00:00Z,Maya Chen,0,3,2562
+d1bb9a94-65fb-4f79-8978-991e44f5c9e5,open-source-maintainer-crashouts,news,Open Source Maintainers Are Crashing Out,2026-05-26T00:00:00Z,Boot.dev Team,0,0,3838
+81dfa6bf-0d58-4f63-9db3-cafde3c3df43,github-keeps-going-down,news,GitHub Keeps Going Down,2026-05-16T00:00:00Z,Boot.dev Team,0,0,3243
+08aca4a0-4be0-4962-b56f-c4690a4df84f,ai-land-grab-looks-familiar,news,The AI Land Grab Looks Familiar,2026-05-11T00:00:00Z,Boot.dev Team,0,0,4145
+66cd753e-8f61-4f20-ae02-079e736dd878,bootdev-beat-2026-05,news,The Boot.dev Beat. May 2026,2026-05-11T00:00:00Z,Lane Wagner,0,0,391
+c1369829-4f80-46ad-9f20-d050d65fc063,nvidia-ceo,news,Nvidia CEO: AI Doomers Could Cause a Software Engineer Shortage,2026-04-23T00:00:00Z,Lane Wagner,0,0,458
+2e4aaede-549d-4034-ad64-3691f8a92fb9,bootdev-beat-2026-04,news,The Boot.dev Beat. April 2026,2026-04-08T00:00:00Z,Lane Wagner,0,0,477
+34c27ea5-d857-461e-bfcf-f5556c5b003d,git-github,devops,Git and GitHub: A Practical Pull Request Workflow,2026-04-01T00:00:00Z,ThePrimeagen,1,4,626
+76dfe17d-025d-4218-93a2-1ce297a01994,git-rebase,devops,Git Rebase: Keep History Linear Without Merge Commits,2026-04-01T00:00:00Z,ThePrimeagen,1,5,819
+8541a0ce-a7b1-43c6-bb17-47dfbb25383e,git-remote,devops,Git Remote: Add Origin and Fetch Remote Branches,2026-04-01T00:00:00Z,ThePrimeagen,1,5,584
+ba489d59-e6f9-4ce9-8290-05bf3be45c1e,git-reset,devops,Git Reset: Undo Commits With --soft and --hard,2026-04-01T00:00:00Z,ThePrimeagen,1,5,618
+102047dc-200f-4e99-971d-adc63f432624,gitignore-patterns,devops,Gitignore Patterns: What to Ignore and Why,2026-04-01T00:00:00Z,ThePrimeagen,1,5,549
+c63147d5-2f39-4449-9de7-27e65f2d4d6e,git-branching,devops,"Git Branching: Create, Switch, and Manage Branches",2026-03-31T00:00:00Z,ThePrimeagen,1,5,846
+09eb5785-1402-4301-81d3-5990ce204f30,git-config,devops,"Git Config: Set Your Name, Email, and Branch Defaults",2026-03-31T00:00:00Z,ThePrimeagen,1,5,722
+25fa5133-8eb7-4e83-9966-9df7e10cd5a8,git-internals,devops,Git Internals: How Git Stores Data and History on Disk,2026-03-31T00:00:00Z,ThePrimeagen,1,5,933
+bb84b0bd-35a2-4aad-975b-8d327c959f80,git-merge,devops,Git Merge: Combine Branches and Read Merge History,2026-03-31T00:00:00Z,ThePrimeagen,1,4,695
+478b4c91-6afe-4fed-ade6-1539a7ad7e0e,python-classes-and-objects,python,Python Classes and Objects: A Practical Beginner Guide,2026-03-20T00:00:00Z,Lane Wagner,1,5,974
+0b275f76-a0d9-4478-8aec-804e042888bd,python-clean-code,python,"Clean Code in Python: Write Readable, Maintainable Code",2026-03-20T00:00:00Z,Lane Wagner,1,5,1035
+0ebd2d75-43ec-4ae6-b170-45144e40ad4e,python-encapsulation-vs-abstraction,python,Python Encapsulation vs Abstraction: What Matters,2026-03-20T00:00:00Z,Lane Wagner,1,5,897
+004afb62-326f-47fa-bb67-26e3f4675529,python-inheritance,python,Python Inheritance: When to Use It and Skip It,2026-03-20T00:00:00Z,Lane Wagner,1,5,886
+a46047da-a72b-41d2-b020-3b25ca4afd2f,python-polymorphism,python,"Python Polymorphism: One Interface, Many Behaviors",2026-03-20T00:00:00Z,Lane Wagner,1,5,952
+06dcce69-9a17-409e-a3b4-a799a94989e2,new-bootdev-logos,news,Boot.dev's New Logo Unveiled,2026-03-19T00:00:00Z,Lane Wagner,0,0,181
+d32b85a5-0bd4-45f2-977d-c323bf8e6561,backend-developer-roadmap,backend,Backend Developer Roadmap,2026-03-14T00:00:00Z,Maya Chen,1,9,3133
+7133a51a-1a4a-4aa1-913d-669273a5931b,best-online-coding-bootcamps-2026,education,12+ Best online coding bootcamps [2026],2026-03-14T00:00:00Z,Maya Chen,0,3,4565
+e82c91d5-7897-41cd-9a0d-306d9b264431,best-online-coding-courses-2026,education,16+ Best online coding courses [2026],2026-03-14T00:00:00Z,Maya Chen,0,3,3979
+e1287624-8ffb-4ffa-a5b0-3b3c36076a42,bootdev-beat-2026-03,news,The Boot.dev Beat. March 2026,2026-03-12T00:00:00Z,Lane Wagner,0,0,355
+53bf0dbf-beb0-446e-b14f-a5fe489f131f,python-exceptions,python,"Python Exceptions: Try, Except, and Raise",2026-03-08T00:00:00Z,Lane Wagner,1,5,1029
+4e9d2bed-f1ac-4a2f-8ad9-28baee88df00,python-sets,python,Python Sets: What They Are and How to Use Them,2026-03-07T00:00:00Z,Lane Wagner,1,4,910
+96f2a20a-dd49-4752-9078-2f2dbeba3cf1,python-dictionaries,python,Python Dictionaries: How to Create and Use Them,2026-03-06T00:00:00Z,Lane Wagner,1,4,854
+4aceca96-88cf-4cdd-ba87-affda6875a73,python-lists,python,Python Lists: A Complete Beginner Guide,2026-03-05T00:00:00Z,Lane Wagner,1,4,921
+a89ea37e-54a6-4d7b-b250-07b208932311,python-loops,python,"Python Loops: For, While, and Range Explained",2026-03-04T00:00:00Z,Lane Wagner,1,4,638
+d80dd7ba-6dbe-413c-b0bf-7c3d2020a76c,python-if-else,python,"Python If, Elif, and Else Statements: What's the Difference?",2026-03-03T00:00:00Z,Lane Wagner,1,5,1535
+5ab7a8cf-9402-44c5-b323-4119baabee3f,python-functions,python,Python Functions: How to Define and Call Them,2026-03-01T00:00:00Z,Lane Wagner,1,4,1144
+20ebed5f-e2a5-410e-8e20-6019e830dbb6,variables-in-python,python,Python Variables: A Complete Beginner Guide,2026-02-28T00:00:00Z,Lane Wagner,1,4,1269
+75792056-5e29-47f8-b92e-a208a4fb543d,bootdev-beat-2026-02,news,The Boot.dev Beat. February 2026,2026-02-11T00:00:00Z,Lane Wagner,0,0,798
+618674cc-7e4b-41ae-b903-225ceba4f849,bootdev-beat-2026-01,news,The Boot.dev Beat. January 2026,2026-01-13T00:00:00Z,Lane Wagner,0,0,669
+c9e8d936-6ca3-43b3-94e8-c37849581d89,bootdev-beat-2025-12,news,The Boot.dev Beat. December 2025,2025-12-07T00:00:00Z,Lane Wagner,0,0,547
+0f22b902-f517-43de-b153-3e39d7e0614e,supply-demand-broken-programming-education,jobs,Supply and Demand Are Broken in Programming Education,2025-11-24T00:00:00Z,Lane Wagner,0,0,2676
+c750afca-ac43-48bf-b282-32ffa2ba4a43,bootdev-beat-2025-11,news,The Boot.dev Beat. November 2025,2025-10-30T00:00:00Z,Lane Wagner,0,0,777
+ea43e781-ed23-4b93-8704-c5a89842ac6a,vibe-coding-hell,education,I'm in Vibe Coding Hell,2025-10-10T00:00:00Z,Lane Wagner,0,0,2256
+021d6557-274a-4463-a918-a0189ca74fba,bootdev-beat-2025-10,news,The Boot.dev Beat. October 2025,2025-10-01T00:00:00Z,Lane Wagner,0,0,613
+741ae390-7916-4ceb-ae97-534231dfcdca,bootdev-beat-2025-09,news,The Boot.dev Beat. September 2025,2025-09-08T00:00:00Z,Lane Wagner,0,0,508
+3c2bece5-c031-4290-b6b5-7a8daabc3006,training-grounds-launch,news,Boot.dev Launches the Training Grounds,2025-08-27T00:00:00Z,Lane Wagner,0,0,953
+4c7841fd-c7a2-429e-b855-482e2bfde06d,bootdev-beat-2025-08,news,The Boot.dev Beat. August 2025,2025-08-04T00:00:00Z,Lane Wagner,0,0,344
+a0dde97e-c53c-42d9-b35e-557b3bb238ed,hackathon-2025,news,2025 Hackathon,2025-07-25T00:00:00Z,Lane Wagner,0,0,1085
+26452cc0-8c16-4a7c-83fd-23ad42fe20cd,bootdev-beat-2025-07,news,The Boot.dev Beat. July 2025,2025-07-09T00:00:00Z,Lane Wagner,0,0,403
+a065ee67-81c5-451d-8ffb-4c35903eadb3,bootdev-beat-2025-06,news,The Boot.dev Beat. June 2025,2025-06-10T00:00:00Z,Lane Wagner,0,0,621
+efbc52f6-5727-4b66-a418-d4c582fc570c,is-boot-dev-free,education,Are Boot.dev Courses Free?,2025-05-23T00:00:00Z,Lane Wagner,0,0,453
+332483bf-96fe-461a-8b48-5a0b0645bf75,bootdev-beat-2025-05,news,The Boot.dev Beat. May 2025,2025-05-11T00:00:00Z,Lane Wagner,0,0,912
+f166f535-f0a0-4c00-93a9-f816b0161c9d,bootdev-beat-2025-04,news,The Boot.dev Beat. April 2025,2025-04-27T00:00:00Z,Lane Wagner,0,0,477
+97b60ac9-ab40-47ec-8474-5f21a824f2a9,bootdev-beat-2025-03,news,The Boot.dev Beat. March 2025,2025-03-07T00:00:00Z,Lane Wagner,0,0,582
+51e29983-3469-4a16-bc6b-010f73c3c2fd,bootdev-beat-2025-02,news,The Boot.dev Beat. February 2025,2025-02-04T00:00:00Z,Lane Wagner,0,0,458
+c8d1a0ec-dc70-4603-b2db-d6aa7eed75f7,18-months-with-gpt-4,computer-science,18 Months with GPT-4: Now Can I Fire my Developers?,2025-01-17T00:00:00Z,Lane Wagner,0,0,1822
+0ecdf55a-d532-436a-b08d-b4e9ada26be2,bootdev-beat-2025-01,news,The Boot.dev Beat. January 2025,2025-01-02T00:00:00Z,Lane Wagner,0,0,654
+10256a21-3859-4ff3-9309-398d8709c37f,bootdev-beat-2024-12,news,The Boot.dev Beat. December 2024,2024-12-06T00:00:00Z,Lane Wagner,0,0,526
+37e3db2f-5520-4794-8ea2-adda37f9cf96,bootdev-beat-2024-11,news,The Boot.dev Beat. November 2024,2024-11-05T00:00:00Z,Lane Wagner,0,0,697
+e91e8f32-1aa4-4057-ad48-c8a17f13ace2,state-of-learning-to-code-2024,education,The State of Learning to Code - 2024 Report,2024-10-21T00:00:00Z,Lane Wagner,0,0,4361
+8fe24969-6d86-48fd-9252-49860f1c349e,bootdev-beat-2024-10,news,The Boot.dev Beat. October 2024,2024-10-07T00:00:00Z,Lane Wagner,0,0,653
+0b66fcb0-e964-4716-bf65-b084dae10a47,learn-http-servers-golang-deprecated,golang,Build a Web Server in Go,2024-09-23T00:00:00Z,Lane Wagner,1,0,13395
+368078ab-3cee-4d35-9f58-9d7b1bc75ee1,build-blog-aggregator-golang-deprecated,golang,Build a Blog Aggregator in Go,2024-09-17T00:00:00Z,Lane Wagner,1,0,4833
+2a10fbb8-5dda-4c9a-a763-7bf4d7fedf94,bootdev-beat-2024-09,news,The Boot.dev Beat. September 2024,2024-09-04T00:00:00Z,Lane Wagner,0,0,866
+d0636cc4-5255-4638-82f0-373e6d567b2f,is-there-a-course-on,education,Is there a course on <insert technology>?,2024-07-26T00:00:00Z,Casper Andersson,0,0,497
+de0884d3-fb60-48e3-bfaf-3f30483713e9,bootdev-beat-2024-08,news,The Boot.dev Beat. August 2024,2024-07-26T00:00:00Z,Lane Wagner,0,0,496
+5d2b36e0-76a9-4c30-acc4-a2de46de59ed,pointers-faster-than-values,golang,When to Use Pointers in Go,2024-07-19T00:00:00Z,Lane Wagner,1,5,1624
+74afc111-9945-4533-a2ce-bca3b6f2f34a,bootdev-beat-2024-07,news,The Boot.dev Beat. July 2024,2024-07-10T00:00:00Z,Lane Wagner,0,0,512
+fd021025-d412-4df3-9ecc-41602c424c7d,bootdev-beat-2024-06,news,The Boot.dev Beat. June 2024,2024-06-05T00:00:00Z,Lane Wagner,0,0,559
+1c42cfce-048d-4b9c-95eb-1810bc7fb270,bootdev-beat-2024-05,news,The Boot.dev Beat. May 2024,2024-05-01T00:00:00Z,Lane Wagner,0,0,574
+57aa580a-01a4-437a-bf2c-cdfacb121634,bootdev-beat-2024-04,news,The Boot.dev Beat. April 2024,2024-04-03T00:00:00Z,Lane Wagner,0,0,554
+e53030e8-5443-40fd-9dfd-b9197da52c2b,maybe-you-do-need-kubernetes,education,Maybe You Do Need Kubernetes,2024-03-08T00:00:00Z,Lane Wagner,0,0,689
+05ffb95d-ed94-4053-96f2-8ebd7668fb34,bootdev-beat-2024-03,news,The Boot.dev Beat. March 2024,2024-02-28T00:00:00Z,Lane Wagner,0,0,618
+50480627-1afe-486d-9c2f-12505369453c,bootdev-beat-2024-02,news,The Boot.dev Beat. February 2024,2024-01-31T00:00:00Z,Lane Wagner,0,0,598
+75e30209-b704-4f20-92f7-84f718bb752e,give-up-sooner,misc,Give Up Sooner,2024-01-28T00:00:00Z,Lane Wagner,0,0,1007
+23fe1df6-497d-441b-98a5-064b10e3c05c,bootdev-beat-2024-01,news,The Boot.dev Beat. January 2024,2024-01-03T00:00:00Z,Lane Wagner,0,0,642
+8b06ed43-36d7-47cd-aab4-2e11ebe1b563,troubleshoot-code-editor-issues,wiki,Troubleshooting the Boot.dev Code Editor: Common Snags,2023-12-07T00:00:00Z,Hunter Beckmann,0,0,395
+09d5ada7-d156-47a9-886e-5047e762c2bb,ai-taking-programming-jobs,computer-science,9 Months with GPT-4: Can I Fire my Developers Yet?,2023-12-03T00:00:00Z,Lane Wagner,0,0,2064
+db48f5e6-ecb9-42bd-9cb9-68a33b244d6b,bootdev-beat-2023-12,news,The Boot.dev Beat. December 2023,2023-12-01T00:00:00Z,Lane Wagner,0,0,726
+a5d6aa8e-a46b-461a-8a01-d749b2486a38,youre-not-qualified-for-tech-opinions,misc,You're Not Qualified to Have an Opinion on TDD,2023-11-07T00:00:00Z,Lane Wagner,0,0,797
+75017704-b484-4d17-8e3e-1cdb405d704f,put-that-framework-down,backend,Put that Framework Down Before Someone Gets Hurt,2023-11-06T00:00:00Z,Lane Wagner,0,0,825
+a501a81f-89b6-4c00-8877-3516c3157e74,bootdev-beat-2023-11,news,The Boot.dev Beat. November 2023,2023-10-30T00:00:00Z,Lane Wagner,0,0,752
+dece7c23-b0be-4ba1-a6aa-4b8fead081c5,queue-data-structure-python,python,Queue Data Structure in Python: Ordering at Its Best,2023-10-22T00:00:00Z,Lane Wagner,0,0,696
+d640785e-b762-4ca6-9404-d2ef2a3860b5,can-go-used-web-development,golang,Can Go Be Used in Web Development?,2023-10-06T00:00:00Z,Natalie Schooner,0,0,2230
+2da7363f-a9dc-41da-b0b5-f8698ae760b3,stack-data-structure-python,python,Understanding Stacks: Python Implementation of a Core Data Structure,2023-10-06T00:00:00Z,Lane Wagner,0,0,636
+2f1a3fb4-06e4-4d4a-981f-c61c4a551bbc,bootdev-beat-2023-10,news,The Boot.dev Beat. October 2023,2023-10-01T00:00:00Z,Lane Wagner,0,0,715
+46aab265-3f8d-42f2-a8ea-3f9f399d1127,what-does-webdev-earn,jobs,What Does a Web Developer Earn?,2023-09-13T00:00:00Z,Natalie Schooner,0,0,1918
+1db8b813-c2b5-4ef9-81d6-c69d8c309e7a,learn-to-code-the-slow-way,education,Learn to Code the Slow Way,2023-09-10T00:00:00Z,Lane Wagner,0,0,1083
+77e3c548-2335-409d-98bc-4e16855a6593,best-web-dev-books,education,Top 10 Books on Web Development in 2026,2023-09-05T00:00:00Z,Natalie Schooner,0,0,2342
+6ad65dc4-bb79-41ec-bf62-33f220809ccf,bootdev-beat-2023-09,news,The Boot.dev Beat. September 2023,2023-08-31T00:00:00Z,Lane Wagner,0,0,684
+9632d7fc-5a0e-49ad-948c-4600bab8e413,python-for-web-development,python,Python Web Development: How It Works and What to Learn,2023-08-14T00:00:00Z,Natalie Schooner,1,5,2195
+4b4c27c6-de3b-47fc-87dc-274b1075214c,one-thing-id-change-about-go,golang,The One Thing I'd Change About Go,2023-08-12T00:00:00Z,Lane Wagner,0,0,955
+bf19b93b-e1b2-41c2-a30d-817ea1e590eb,what-is-backend-web-development,backend,What is Backend Web Development?,2023-08-07T00:00:00Z,Natalie Schooner,0,0,2253
+a8832bac-9322-4505-ad3e-162008f0ee3c,bootdev-beat-2023-08,news,The Boot.dev Beat. August 2023,2023-07-28T00:00:00Z,Lane Wagner,0,0,695
+f2d14e95-6f60-4b35-96ee-0868961c460a,django-for-backend,backend,The Pros and Cons of Django for Backend Development,2023-07-17T00:00:00Z,Natalie Schooner,0,0,2233
+96d8bccc-6ef9-4326-9b19-688f544fd52c,writing-good-unit-tests-dont-mock-database-connections,backend,I Mock Your Mocks,2023-07-13T00:00:00Z,Lane Wagner,0,0,1278
+bbb8511a-f12a-40c6-ab3c-af36cb437aea,best-backends-for-vue,backend,The Best Backend for Vue: 6 Options,2023-07-11T00:00:00Z,Natalie Schooner,0,0,2828
+cb043820-ad90-4f67-a296-00a6c31a404a,why-i-prefer-backend,backend,Frontend? Gross. This is Why I've Always Preferred the Backend,2023-07-09T00:00:00Z,Lane Wagner,0,0,929
+dc8e2080-c126-4277-9889-0bbc407de3d3,building-your-first-coding-project,education,Build Your First Coding Project and Avoid Tutorial Hell,2023-07-04T00:00:00Z,Lane Wagner,0,0,1171
+8be798bc-5198-4512-a67b-33fc34ec73ab,backend-for-react,backend,What’s the Best Backend For React? 5 Options to Choose From,2023-06-26T00:00:00Z,Natalie Schooner,0,0,2490
+f3e4bbde-6062-4aa2-b882-a70212c72022,bootdev-beat-2023-07,news,The Boot.dev Beat. July 2023,2023-06-26T00:00:00Z,Lane Wagner,0,0,521
+62c40c17-2f28-40d5-afa5-ad1f40d8d099,do-i-really-need-to-learn-x,education,"Awww, do I Really Need to Learn X to Get a Job as a Developer?",2023-06-24T00:00:00Z,Lane Wagner,0,0,810
+be99677f-a277-474a-9bfb-b0900b909aea,team-handbook,wiki,Boot.dev Team Handbook,2023-06-12T00:00:00Z,Lane Wagner,0,0,1452
+ba907196-e34b-4519-9f3e-81f5f00d6cd9,boots,wiki,"Boots, a Wizard Bear that Codes",2023-06-08T00:00:00Z,Lane Wagner,0,0,1183
+4097d78a-b3f1-4a97-b0f2-a4fa1744cb82,bootdev-beat-2023-06,news,The Boot.dev Beat. June 2023,2023-05-31T00:00:00Z,Lane Wagner,0,0,548
+d25cd3ff-8266-4685-a244-ea994846d1f9,format-on-save-vs-code-golang,golang,Format on Save in Go with VS Code [2026],2023-05-26T00:00:00Z,Lane Wagner,0,0,403
+24eaed30-447d-4c6f-ae9c-a5ef92881fce,reacting-to-programming-types-and-mindsets,misc,Programming types and (incorrect) mindsets,2023-05-08T00:00:00Z,Lane Wagner,0,0,1113
+c1061d62-04d7-4f20-a3b4-b43a1aac31c0,code-academy-alternatives,education,13 Best Codecademy Alternatives in 2026 (Tried and Compared),2023-05-04T00:00:00Z,Maya Chen,1,4,3986
+ed95a9e8-725f-41a7-8a2d-f19cf4fba6a8,bootdev-beat-2023-05,news,The Boot.dev Beat. May 2023,2023-05-03T00:00:00Z,Lane Wagner,0,0,637
+68f81f68-7623-4f9c-ad84-ffc2d0428c11,best-places-to-learn-python-online,python,Best Python Courses and Places to Learn Python Online in 2026,2023-04-28T00:00:00Z,Natalie Schooner,1,4,5381
+455ef0c5-6c9f-4a67-8e36-10b94b7971be,c-sharp-vs-python,python,C Sharp vs Python: Which Is the Best Programming Language?,2023-04-27T00:00:00Z,Natalie Schooner,0,0,2241
+caa4195f-677a-49e2-a1bc-b47f095f8e25,which-tech-stack-to-learn,education,JavaScript? Python? Go? Which Tech Stack Should You Learn?,2023-04-24T00:00:00Z,Lane Wagner,0,0,1112
+e0e59c52-e516-4bbd-a637-165f6306f1ed,hard-vs-soft-skills-for-programmers,jobs,Which is More Important: Hard or Soft Skills for Programmers?,2023-04-22T00:00:00Z,Lane Wagner,0,0,1090
+0612a1da-866d-45f7-9ea1-8297b48e6547,hardware-for-coding,misc,"As a Developer, What Hardware Do You Truly Need?",2023-04-21T00:00:00Z,Lane Wagner,0,0,1454
+d679c076-13b3-4bb9-b74e-e3689768fa76,do-you-need-to-blog,jobs,Do You Need to Blog to Get a Coding Job?,2023-04-17T00:00:00Z,Lane Wagner,0,0,982
+8c0e46f5-a701-405e-8bda-926feb57d7b4,matlab-vs-python,python,Matlab vs Python: 6 Key Differences [Updated 2026],2023-04-16T00:00:00Z,Natalie Schooner,0,0,2365
+b3aa2fef-4078-4702-bed4-a807c7fd4457,bootdev-beat-2023-04,news,The Boot.dev Beat. April 2023,2023-04-06T00:00:00Z,Lane Wagner,0,0,543
+062d8780-035a-4e78-a694-e412a2f03273,is-computer-science-hard,computer-science,Is Computer Science Really that Hard?,2023-04-05T00:00:00Z,Natalie Schooner,0,0,2308
+82d486cb-70aa-4b0a-8da3-e7653d2c2d9a,not-about-job-openings,jobs,It's Not About the Job Openings,2023-03-30T00:00:00Z,Lane Wagner,0,0,883
+500deab8-9e2c-4999-9376-c8d782338b42,how-to-get-python-job,jobs,How can I Get a Job as a Python Programmer?,2023-03-27T00:00:00Z,Natalie Schooner,0,0,4057
+8449e290-7137-4aca-b41d-ea1dae74caaa,how-to-get-golang-job,jobs,How to Get a Job as a Golang Developer,2023-03-20T00:00:00Z,Natalie Schooner,0,0,3233
+dd600af3-33db-441f-b90f-36926b4f930b,asynchronous-flows-and-webhooks,backend,Introduction to Asynchronous Flows and Webhooks,2023-03-09T00:00:00Z,Nick Abbene,0,0,2581
+5b268149-3901-4385-9d90-d5f6b44000e6,introducing-boots-ai-code-explainer,news,"Introducing Boots, the Artificially Intelligent Bear that Explains Code",2023-03-06T00:00:00Z,Lane Wagner,0,0,
+c1988d38-1daf-4399-b4ae-a08b85153f8b,do-backend-devs-need-sql,backend,Do Backend Developers Need to Know SQL?,2023-03-02T00:00:00Z,Natalie Schooner,0,0,2328
+c9cc0bbb-3da7-4a76-8e45-5e67ec356e96,bootdev-beat-2023-02,news,Boot.dev Beat. February 2023,2023-03-01T00:00:00Z,Lane Wagner,0,0,670
+03b230c8-1600-4725-a2b3-721853c7b5a5,become-golang-backend-dev,golang,How to Become a Golang Engineer (on the Back-End),2023-02-23T00:00:00Z,Natalie Schooner,0,0,3511
+a7c3522a-5612-40c6-8317-ba8750082b8d,learn-python-backend,python,Want to Become a Python Back-end Developer? Start Here.,2023-02-17T00:00:00Z,Natalie Schooner,0,0,3028
+e344161d-7183-489c-b650-b69379a4a3a0,backend-job-description,backend,What is in a Back-End Developer's Job Description?,2023-02-10T00:00:00Z,Natalie Schooner,0,0,3067
+0bf109ef-db39-4b90-b97f-36f605f3e804,make-architecture-easy-to-change,backend,"Your Architecture is Bad, So Make It Easy to Change",2023-02-10T00:00:00Z,Lane Wagner,0,0,670
+93051648-4edd-4a5f-802a-29346c30bff5,bootdev-beat-jan-2023,news,Boot.dev Beat. January 2023,2023-02-01T00:00:00Z,Lane Wagner,0,0,574
+3bf172a3-c16e-424d-82f6-6b924a50107e,devops-vs-sre,devops,5 Critical Differences Between DevOps and SRE Jobs,2023-01-30T00:00:00Z,Natalie Schooner,0,0,2834
+407d12cf-31e3-47bf-b4d8-5a36f8a7e797,how-does-https-work,backend,How does HTTPS encryption work?,2023-01-26T00:00:00Z,Lane Wagner,0,0,617
+f674f4e5-2a8a-4ece-b336-ba4cc355a42a,learn-cryptography-course-released,news,Cryptography Course Released on Boot.dev,2023-01-24T00:00:00Z,Lane Wagner,0,0,445
+110c5ec6-9f40-4f37-a2c6-2e03c9eae164,devops-vs-devsecops,devops,4 Key Differences Between DevOps and DevSecOps,2023-01-23T00:00:00Z,Natalie Schooner,0,0,2597
+a7ce8f63-5bd7-48eb-b915-34d14168cf64,devops-vs-cloud-engineers,devops,6 Differences Between DevOps and Cloud Engineers,2023-01-18T00:00:00Z,Natalie Schooner,0,0,2569
+fd2db30e-d047-4096-a645-114286400b46,wrong-about-abstractions,backend,"I Didn't Explain Clearly, but Still Don't Learn Frameworks First",2023-01-17T00:00:00Z,Lane Wagner,0,0,827
+a7ed84f5-3377-4ac0-9a32-7f8585ad5f96,dont-start-with-frameworks,backend,"If You're Learning Back-end, Don't Start with Frameworks",2023-01-16T00:00:00Z,Lane Wagner,0,0,1134
+bbe36d40-9ffe-4cb0-b6d9-fdc9bd9f42ac,bootdev-beat-dec-2022,news,Boot.dev Beat. December 2022,2023-01-06T00:00:00Z,Lane Wagner,0,0,737
+6d81f75c-3e86-447e-ab91-44ba2a8582c2,golang-frontend-or-backend,golang,Is Golang Best For Backend or Frontend Development?,2022-12-19T00:00:00Z,Natalie Schooner,0,0,1453
+901cf545-10a1-482f-9d35-efd8a378ca28,frontend-vs-backend-meaning,backend,What do Frontend and Backend Development Mean?,2022-12-13T00:00:00Z,Natalie Schooner,0,0,2349
+0f0c642e-2a75-4459-8531-4cea48ad07d3,casings-in-coding,computer-science,Snake Case or Camel Case? A Guide to Programming Naming Conventions,2022-12-09T00:00:00Z,Lane Wagner,0,0,615
+5c9186a8-b857-42a7-ae02-84e00a8c8d11,backend-as-a-service,backend,What is Backend-as-a-Service?,2022-12-05T00:00:00Z,Natalie Schooner,0,0,1672
+160f1952-40bb-4ea0-8341-e53d2e00e2c2,bootdev-beat-november-2022,news,Boot.dev Beat. November 2022,2022-11-30T00:00:00Z,Lane Wagner,0,0,561
+2f49331d-3463-40e1-b4e2-b50247772af5,top-backend-technologies,backend,The Top 22 Backend Technologies to Learn in 2026,2022-11-16T00:00:00Z,Natalie Schooner,1,0,3928
+435bef1f-71e1-45a2-a99d-972ed5c4765b,round-float-golang,golang,How to Round a Float in Go,2022-11-13T00:00:00Z,Lane Wagner,0,0,185
+221de3b8-7de6-41b6-ad70-ab124c55ca02,libraries-and-packages-in-coding-portfolio,jobs,Add Libraries and Packages to Your Coding Portfolio,2022-11-13T00:00:00Z,Lane Wagner,0,0,1128
+ab17274a-3b68-484e-b953-9977238cf148,tech-layoffs-for-new-devs,news,What do Tech Layoffs Mean for Budding Developers?,2022-11-11T00:00:00Z,Lane Wagner,0,0,1528
+8e0a604b-7194-4fc9-86f0-a5a0d6a4ecdf,best-backend-programming-languages,backend,The 8 Top Back-end Programming Languages for 2026,2022-11-10T00:00:00Z,Natalie Schooner,0,0,2298
+3f710db4-4181-499f-a7c2-4d839e1bdae0,devops-salary,devops,What is a DevOps Engineer's Salary?,2022-11-01T00:00:00Z,Natalie Schooner,0,0,2303
+4e7abc76-8a53-4b5d-868c-0df640c75166,bootdev-beat-october-2022,news,Boot.dev Beat: October 2022 Edition,2022-10-31T00:00:00Z,Lane Wagner,0,0,777
+5906a353-bb80-4a47-a328-e05a65291a4f,how-much-do-backend-devs-make,backend,How Much Do Backend Developers Make?,2022-10-25T00:00:00Z,Natalie Schooner,0,0,1960
+9d42d95b-a2c7-49a0-a685-0d6d1e70cdaf,trends-in-developer-jobs-stackoverflow,jobs,Trends in Developer Jobs: A Meta Analysis of Stack Overflow Surveys,2022-10-24T00:00:00Z,Lane Wagner,0,0,3028
+b8a49d2f-5863-41e6-8a53-34791e3540d8,best-backend-projects,backend,The 6 Best Backend Project Ideas for Beginners,2022-10-19T00:00:00Z,Natalie Schooner,0,0,2134
+b26d51a4-9968-458f-b990-f638c530db0a,makefiles-to-improve-your-life,misc,Makefiles to improve your life,2022-10-19T00:00:00Z,Casper Andersson,0,0,1156
+b926c1ab-1aa0-41f0-bd91-48b8d66a5999,learn-frontend-or-backend-first,backend,Should You Learn Front-end or Back-end Development First?,2022-10-13T00:00:00Z,Lane Wagner,0,0,978
+48247ced-05fb-4550-a13a-75074e28405e,a-guide-to-all-the-types-of-functions-in-python,python,Types of Functions in Python: A Concise Guide,2022-10-13T00:00:00Z,Eteims,1,5,692
+ef17f179-7836-4f19-8807-3f9aa16a5cf3,best-backend-bootcamps,backend,The 7 Best Backend Bootcamps of 2026,2022-10-11T00:00:00Z,Natalie Schooner,0,0,3064
+4cd82c0a-e899-48cf-a1d4-7f5f7e57785d,backend-devops-roles-merging,devops,Full-Stack Ops: Back-end and DevOps Roles are Merging,2022-10-10T00:00:00Z,Lane Wagner,0,0,1254
+edc454f5-fc85-4250-b348-b29399321821,cicd-is-devx,devops,CI/CD Isn't Just About Efficiency,2022-09-26T00:00:00Z,Lane Wagner,0,0,727
+e4b2afca-470b-4bb5-a172-a10b680efb97,backend-engineer-vs-data-engineer,backend,Backend Engineer vs Data Engineer: What's the Difference?,2022-09-21T00:00:00Z,Natalie Schooner,0,0,2149
+25f11265-fe6f-4c86-abb4-cfa54691b7bf,confidence-in-job-interviews,jobs,Do Better in Coding Interviews by Being Confident and Humble,2022-09-20T00:00:00Z,Lane Wagner,0,0,1117
+f2f4656d-74b5-4e47-bbc2-e0a80baf0e18,learn-sql-course-released,news,New 'Learn SQL' Course Launched on Boot.dev,2022-09-19T00:00:00Z,Lane Wagner,0,0,235
+6923edfa-959b-4500-8e5b-6bd5594346f4,learn-from-multiple-people,news,"The More Mentors, The Better (When Learning to Code)",2022-09-13T00:00:00Z,Lane Wagner,0,0,623
+8bf3d691-22d9-43d7-adc3-04d1d88956cf,devops-engineers-should-code,devops,Are You a DevOps Engineer If You Aren't Writing Code?,2022-09-12T00:00:00Z,Lane Wagner,0,0,1174
+751255c9-c110-4bf2-ba1c-0df3e33385a6,what-do-computer-scientists-do,jobs,"What is a Computer Scientist, and What Do They Do?",2022-09-12T00:00:00Z,Lane Wagner,0,0,1968
+773d2da8-1a36-4980-8559-bbabb4836707,how-long-to-become-backend-dev,backend,How Long Does It Take to Become a Back End Developer?,2022-09-05T00:00:00Z,Lane Wagner,0,0,870
+4d52f2c0-3693-48dd-b37c-98d45fb03dfc,vue-key-events,vue,Keyup and Keydown Event Handlers in Vue 3,2022-09-04T00:00:00Z,Lane Wagner,0,0,628
+6fca458b-ce5b-41cc-9514-65542825bd9b,hackathon-sept-2022,news,"Boot.dev Hackathon September 1st, 2022",2022-09-03T00:00:00Z,Lane Wagner,0,0,430
+88ad9df9-1c33-477c-b08f-78e1468bab60,writing-on-bootdev,misc,Write on the Boot.dev Blog,2022-09-02T00:00:00Z,Lane Wagner,0,0,342
+fcac80af-fb64-4ba6-b09b-51558b15019b,computer-science-books,computer-science,The Top 11 Computer Science Books for Self Study [2026],2022-08-24T00:00:00Z,Natalie Schooner,0,0,3273
+08ff36ef-d132-46a5-a612-e16176bb5bf4,computer-science-for-beginners,computer-science,A Complete Overview of Computer Science for Beginners,2022-08-21T00:00:00Z,Winston Wagner,0,0,6378
+c8d7a2b9-ad69-4661-80f2-cdadacb6f5a3,future-of-computer-science,computer-science,What is the Future of Computer Science?,2022-08-16T00:00:00Z,Natalie Schooner,0,0,1374
+1171b079-9fb4-4405-9515-bec03073e5f0,best-job-boards-software-engineers,jobs,How to Use the Best Software Engineering Job Boards,2022-08-05T00:00:00Z,Lane Wagner,0,0,1231
+d0defaa3-a79d-48b1-a5a1-fca293e31135,whats-the-job-outlook-for-computer-science-students,jobs,What Are the Career Options in Computer Science?,2022-08-01T00:00:00Z,Winston Wagner,0,0,1776
+1a235a6b-f24d-4ac4-b794-3e8a3966ef41,github-issues-for-customers,misc,Using GitHub Issues to Hack Together A Feedback System,2022-07-31T00:00:00Z,Lane Wagner,0,0,740
+51276cdc-f62b-44bc-a05c-2bf1f7519fb7,pros-and-cons-of-online-coding-bootcamp,jobs,6 Pros and Cons of Online Coding Bootcamps,2022-07-18T00:00:00Z,Natalie Schooner,0,0,1868
+282d4576-de17-4db9-90bc-b1373b5141de,part-time-coding-bootcamp,education,How to Do a Coding Bootcamp Part-Time,2022-07-12T00:00:00Z,Natalie Schooner,0,0,1982
+eebcdc3d-42a0-4335-85c3-f58483d82fd7,learn-multiple-programming-languages,education,Why We Force You to Learn Multiple Programming Languages,2022-06-13T00:00:00Z,Lane Wagner,0,0,1245
+6b42f1cc-94f4-4da0-ae44-854cc6e619d0,what-would-a-recession-do-to-developers,news,What Would a Recession Mean For Developers?,2022-05-26T00:00:00Z,Lane Wagner,0,0,1309
+cc6bcb90-4a64-4a99-98b8-08c1dfcee23c,cost-of-coding-bootcamp,education,How much do coding bootcamps cost?,2022-05-24T00:00:00Z,Zulie Rane,0,0,1365
+237d3fb1-87fc-4f52-9f9a-759fae232b44,top-online-bootcamps,education,The Top 8 Online Coding Bootcamps for 2026,2022-05-21T00:00:00Z,Zulie Rane,0,0,2797
+6d7e2a7a-02ff-4791-982d-352f7d9e34e4,getting-help-online,misc,How Not to Ask for Help Online,2022-05-20T00:00:00Z,Lane Wagner,0,0,1012
+5cb83d28-15d6-4c90-97a4-7fff3208a06c,why-learn-computer-science,computer-science,6 Undeniable Reasons to Learn Computer Science,2022-05-10T00:00:00Z,Zulie Rane,0,0,1526
+ccbe551a-18c4-4c96-87e2-b83a56fc14cb,problem-of-incentives-in-education,education,The Problem with Education is a Problem of Incentives,2022-05-10T00:00:00Z,Lane Wagner,0,0,1951
+ae179693-1077-4551-92ab-55960ceabfa3,insights-launch,news,We Just Launched Community Insights,2022-04-27T00:00:00Z,Lane Wagner,0,0,502
+6134a941-c59c-404b-8891-8a3bd2322ffd,best-coding-communities,misc,Top 10 Communities For Learning to Code,2022-04-20T00:00:00Z,Zulie Rane,0,0,2203
+f86c69a3-15bb-44b3-856c-90ac76c1075c,qvault-moves-to-bootdev,news,Qvault is moving to Boot.dev,2022-04-07T00:00:00Z,Lane Wagner,0,0,197
+0ea88483-8ff8-45f3-afe7-01fbd41bcdff,build-github-profile,jobs,How to Build the Best GitHub Profile for Your Job Search,2022-03-04T00:00:00Z,Lane Wagner,0,0,1052
+bfb8c683-2546-41ff-a608-9dd8a6ebef35,best-ways-to-learn-golang,golang,The 7 Best Ways to Learn Golang and Find Your Inner Gopher,2022-02-05T00:00:00Z,Natalie Schooner,0,0,1900
+487ff76e-b4fa-423d-8904-67b950b41274,how-to-learn-javascript-fast,javascript,How Long Does It Take To Learn JavaScript? (& How To Learn Fast),2022-02-05T00:00:00Z,Zulie Rane,0,0,2692
+bf829dfa-e496-4392-8bd5-3530bfc0ca09,python-vs-julia,python,Julia vs Python: Which is Best to Learn First?,2022-02-05T00:00:00Z,Zulie Rane,0,0,2648
+0aa3ca79-14b1-4d5c-a1b8-8ba63b5684fb,what-is-javascript-used-for,javascript,Top 4 Practical Uses of JavaScript,2022-01-30T00:00:00Z,Zulie Rane,0,0,2359
+3f36c61e-a089-49a9-b5b7-19e298820c45,how-hard-is-python-to-learn,python,How Hard Is Python to Learn?,2022-01-24T00:00:00Z,Zulie Rane,1,0,3068
+56327ae8-9198-4b66-b0c7-9beeab7e551c,javascript-vs-c-plus-plus,javascript,JavaScript vs C++: 3 Factors To Choose Which Is Best For You,2022-01-22T00:00:00Z,Zulie Rane,0,0,1572
+1ecb657b-b90f-4b91-bd00-1879718895d2,qvault-hackathon-kickoff-jan-17th-2022,news,"Qvault Hackathon Kickoff Jan 17th, 2022",2022-01-16T00:00:00Z,Lane Wagner,0,0,617
+cfea6bae-5238-4f18-bce7-428682954749,qvault-full-stack-architecture-example,misc,An Overview of Boot.dev's Full-Stack Architecture,2022-01-10T00:00:00Z,Lane Wagner,0,0,938
+2f5046a0-c6c9-4b14-a2f9-070924890224,python-assert,python,"Python Assert Statement, How to Test a Condition",2021-12-13T00:00:00Z,Lane Wagner,0,0,334
+115716f8-a1d2-45da-b17d-2a9ea79090ac,remove-duplicates-from-list-python,python,Removing Duplicates From a List in Python,2021-12-09T00:00:00Z,Lane Wagner,0,0,330
+bd05f76a-692d-4f1b-acac-0599bf8d4ee8,remove-element-from-python-list,python,Complete Guide to Removing Elements From Lists in Python,2021-12-09T00:00:00Z,Lane Wagner,0,0,382
+700e15c8-12e0-47e7-9676-41b39c1f3973,ternary-operator-python,python,How to Use the Ternary Operator in Python,2021-12-09T00:00:00Z,Lane Wagner,0,0,349
+de3236ac-42ca-4bea-9584-07fd985f904f,file-exists-python,python,Check If a File Exists in Python: pathlib and os.path,2021-12-08T00:00:00Z,Lane Wagner,1,5,954
+0d813d00-c8bb-40d6-84db-60b4e54fbef7,how-to-use-golangs-generics,golang,Generics in Go,2021-12-06T00:00:00Z,Lane Wagner,1,5,1413
+2acd0069-f722-4306-a631-120411fba32f,your-code-isnt-correct,computer-science,Your Code isn't Correct,2021-11-29T00:00:00Z,Lane Wagner,0,0,505
+9790ce11-2c00-4459-9307-3bece9d09f91,coding-interviews-why-you-shouldnt-give-homework,jobs,Coding Interviews - Why you shouldn't give homework,2021-11-18T00:00:00Z,Lane Wagner,0,0,956
+7230dc7d-ee0b-47b5-8aaf-9edfb9cc2107,python-vs-c-plus-plus,python,Python vs C++: Which Should You Learn First?,2021-11-17T00:00:00Z,Meghan Reichenbach,1,5,1850
+17e5045e-b588-47d7-a046-9420c0314eca,php-vs-javascript,javascript,PHP vs JavaScript: Which is Best for Web Development?,2021-11-10T00:00:00Z,Meghan Reichenbach,0,0,1996
+6a2c46fe-444c-47b6-b1eb-b443584a4638,nodejs-vs-javascript,javascript,Node.js vs JavaScript: The Low-Down,2021-11-09T00:00:00Z,Zulie Rane,0,0,2156
+10e11873-bbd4-4f6c-830a-6910c6d68436,ruby-vs-javascript-which-language-should-you-learn-first,javascript,Ruby vs JavaScript: Which Language Should You Learn First?,2021-11-05T00:00:00Z,Meghan Reichenbach,0,0,1901
+baf78196-91ba-4067-ba7d-cf45dec44433,python-versus-php,python,Python vs PHP: 9 Critical Differences Examined,2021-11-05T00:00:00Z,Zulie Rane,0,0,2022
+fb95d0f8-1db7-4983-89b1-a778dd06ee0e,the-best-product-managers-have-terrible-ideas,misc,The Best Product Managers Have The Worst Ideas,2021-11-02T00:00:00Z,Lane Wagner,0,0,613
+4e6e15bf-60d5-4b92-b563-f92d8efc5c60,ruby-vs-python,python,Ruby vs Python: 10 Questions to Ask Before You Choose,2021-10-25T00:00:00Z,Zulie Rane,0,0,2202
+71f9ac30-7c07-4aa1-bdaf-0a12592bcb87,best-ways-to-learn-python,python,How to Learn Python: A 5-Step Roadmap With Timelines,2021-10-12T00:00:00Z,Zulie Rane,1,5,2026
+4780e7a7-a69d-41e2-8db1-268189cecd2d,javascript-projects-for-beginners,javascript,19 Simple JavaScript Projects for Beginners [Updated for 2026],2021-10-08T00:00:00Z,Zulie Rane,0,0,3623
+bc6667a8-1408-4cf2-b222-386abc1ca857,c-sharp-vs-javascript,javascript,C# vs JavaScript: Choosing the Best Language for You,2021-10-07T00:00:00Z,Meghan Reichenbach,0,0,1722
+524d8d01-7c4f-4d41-ad1f-88f9cc089047,python-track-announcement,news,Four-Course Python Data Structures and Algorithms Track Released,2021-10-04T00:00:00Z,Lane Wagner,0,0,699
+133b1bfa-1fbb-449f-b573-c4be5fda89ae,html-css-javascript,javascript,HTML vs CSS vs JavaScript Explained,2021-09-27T00:00:00Z,Jamie Dunmore,0,0,1966
+8744641b-0cfa-4819-8c0d-b71073a9b4c9,well-we-might-have-a-video-call-for-that,misc,"Well, We Might Have a Video Call for That!",2021-09-27T00:00:00Z,Lane Wagner,0,0,1071
+96ad4be4-dcdf-4c70-b367-51fc0233a964,node-js-vs-go,golang,Node.js vs Golang: Compared Over 6 Key Areas,2021-09-23T00:00:00Z,Meghan Reichenbach,0,0,2074
+5d3f2774-f7c2-435a-affc-89c6f4f5588d,go-vs-c-sharp,golang,Go vs C#: Compared Over 5 Key Areas,2021-09-22T00:00:00Z,Meghan Reichenbach,0,0,1668
+9947f1ce-ba29-4c56-8347-15b8b0fe7ca2,rust-vs-python,python,"Rust vs Python in Data Science, Systems Development & More",2021-09-15T00:00:00Z,Meghan Reichenbach,0,0,2152
+3b8f7ad1-2e3f-4db4-a9de-648839238c12,learn-python-for-finance,python,9 Outstanding Reasons to Learn Python for Finance,2021-09-14T00:00:00Z,Zulie Rane,0,0,1522
+0c6bd4cd-b678-4bc5-89a8-3a52014a723f,python-vs-java,python,"Python vs Java: Performance, Salary & More Compared",2021-09-10T00:00:00Z,Meghan Reichenbach,0,0,2105
+bb382f05-56b6-4ef1-b97f-a13db3fecb07,why-learn-python,python,Why Learn Python? 9 Key Reasons,2021-09-09T00:00:00Z,Zulie Rane,0,0,1887
+c67a13bb-ae43-4913-9f74-fec82931e6b3,what-is-cryptography,security,What is Cryptography? A Complete Overview,2021-09-08T00:00:00Z,Lane Wagner,0,0,3223
+095d2aca-95eb-416b-a9fd-43ce9d2330cb,javascript-vs-typescript,javascript,JavaScript vs TypeScript: What's the Difference?,2021-09-06T00:00:00Z,Meghan Reichenbach,0,0,1780
+8dc2f47d-b13e-4812-b88e-b6f10f1678c6,r-vs-python,python,R vs Python: Which Is Best for Data?,2021-08-25T00:00:00Z,Meghan Reichenbach,0,0,2037
+d63a9a5a-d871-45c6-9373-9adb9cf45285,python-vs-javascript,python,Python vs JavaScript: Which Should You Learn First?,2021-08-24T00:00:00Z,Meghan Reichenbach,1,5,2138
+c80afe7b-3bfc-4bb0-9d3a-74ecdb45f579,python-for-data-science,python,10 Compelling Reasons to Learn Python for Data Science,2021-08-19T00:00:00Z,Zulie Rane,0,0,2093
+f8b16462-0a4f-498d-85ee-f1913b064adc,scala-vs-go,golang,Scala vs Go: Comparing Everything You Need to Know,2021-08-18T00:00:00Z,Meghan Reichenbach,0,0,1701
+e7e8276a-e523-443c-a14a-405d6121758d,death-taxes-and-database-migrations,backend,"Death, Taxes, and Database Migrations",2021-08-17T00:00:00Z,Lane Wagner,0,0,976
+ba1f5294-7c16-4d4e-953c-f32a4bd50dbe,golang-vs-java-go,golang,Golang vs Java: 6 Key Comparisons,2021-08-04T00:00:00Z,Meghan Reichenbach,0,0,1815
+d09c8957-4364-44b6-b3e4-12b7452cf8bc,javascript-interview-questions-entry-level,javascript,Top 20 Entry-Level JavaScript Interview Questions,2021-07-29T00:00:00Z,Jamie Dunmore,0,0,1777
+d24a1b49-88f3-4054-945d-3f65ba6baa15,python-fundamentals-course-announcement,news,Our Learn Python Course Has Released,2021-07-27T00:00:00Z,Lane Wagner,0,0,380
+09185104-657e-4ff8-a891-72e675ec8899,what-are-uuids-and-should-you-use-them,backend,"What are UUIDs, and are they better than regular IDs?",2021-07-23T00:00:00Z,Lane Wagner,0,0,1272
+10992e09-2b98-4b58-9944-a88169cec39d,what-is-go-good-for-golang,golang,What is Go Good For? (And What Is Golang Used For?),2021-07-16T00:00:00Z,Jamie Dunmore,0,0,2014
+4e7355bf-fdd8-4638-b8bc-f1ad3e33f5f6,go-vs-c-plus-plus-golang,golang,Golang vs C++: Which is Best For Your Next Project,2021-07-12T00:00:00Z,Meghan Reichenbach,0,0,2278
+bd304444-dfd7-4b9c-a966-8a3ca26d9fb8,beautiful-language-and-beautiful-code,computer-science,Beautiful Language and Beautiful Code,2021-06-30T00:00:00Z,,0,0,690
+c124b70f-c294-45a8-b8ad-14a64aadf218,one-time-pad-cipher,computer-science,Intro to the One-Time Pad Cipher,2021-06-28T00:00:00Z,Lane Wagner,0,0,802
+4e6b1f2b-d09c-44a1-8db3-e011dce9d5b9,best-coding-challenges,misc,16 Great Coding Challenges You Can Try Out,2021-06-24T00:00:00Z,Zulie Rane,0,0,1737
+f14d604e-bc68-48b6-b52c-683ee701d9cf,red-black-tree-python,python,Building a Red-Black Binary Tree in Python,2021-06-21T00:00:00Z,Lane Wagner,0,0,1447
+9505eb11-5498-4e99-8757-f668fc7112d1,quick-sort-golang,golang,Quick Sort in Golang,2021-06-17T00:00:00Z,Lane Wagner,0,0,809
+1445c76f-2c17-4137-82cc-eafbb09df610,insertion-sort-golang,golang,How to Write Insertion Sort in Go,2021-06-14T00:00:00Z,Lane Wagner,0,0,456
+4aec1124-90da-4193-aa50-b1e8e2b8f6b0,merge-sort-golang,golang,Merge Sort in Golang with Examples,2021-06-10T00:00:00Z,Lane Wagner,0,0,548
+f342ef75-6e9e-423b-9bfe-ae86c2a36f30,bubble-sort-golang,golang,Writing Bubble Sort in Go from Scratch,2021-06-08T00:00:00Z,Lane Wagner,0,0,260
+9f4d0594-21ae-438d-aad5-f9d8dc57568a,use-existing-standards,computer-science,Check for Standards Before Creating a New One,2021-06-07T00:00:00Z,Lane Wagner,0,0,352
+98a02ba8-e43f-4a55-92f6-f45c80eb309c,defer-golang,golang,Defer in Go,2021-06-01T00:00:00Z,Lane Wagner,1,5,1056
+4829b5bf-da6b-4eac-81a5-9e05e82d80c5,why-learn-javascript,javascript,7 Critical Reasons Beginner Programmers Should Learn JavaScript in 2026,2021-05-25T00:00:00Z,Zulie Rane,0,0,2052
+7ef05653-b1f1-4c5f-b106-bd10a5705426,golang-date-time,golang,Comprehensive Guide to Dates and Times in Go,2021-05-17T00:00:00Z,Lane Wagner,0,0,1450
+07a1176e-2d4b-4e03-a204-ddab72fa7438,too-many-meetings,misc,The 10x Meeting - Solving for Too Many Meetings,2021-05-10T00:00:00Z,Lane Wagner,0,0,713
+6d42b54b-19b6-4a72-a9ca-7e86699e65cb,strings-builder-concatenation-golang,golang,Concatenating with strings.Builder Quickly in Golang,2021-05-04T00:00:00Z,Lane Wagner,0,0,481
+c9acc060-8812-4073-80f9-e393118db0e4,golang-vs-python,golang,Golang vs Python: Which Language is Best For You?,2021-04-29T00:00:00Z,Zulie Rane,0,0,2362
+56bc97a5-a033-4be0-afbd-5e376a8012d2,json-golang,golang,The Ultimate Guide to JSON in Go,2021-04-28T00:00:00Z,Lane Wagner,0,0,1928
+842ea23c-a9db-4ced-a717-bc7b6dbaffc4,migrating-vue-webpack-to-vitejs,vue,Migrating From Vue-CLI & Webpack to Vitejs,2021-04-26T00:00:00Z,Lane Wagner,0,0,1046
+36d5e373-5432-4f26-9d69-7207e80cc8db,replace-strings-golang,golang,How Replace a String in Go - Top 5 Examples,2021-04-20T00:00:00Z,Lane Wagner,0,0,676
+6a178829-51ec-467a-8ff5-6a587041ad21,golang-enum,golang,String Enums in Go,2021-04-19T00:00:00Z,Lane Wagner,1,4,880
+467d2fab-3dea-4025-bfb1-6f6a345b77d5,split-strings-golang,golang,Splitting a String into a Slice in Golang,2021-04-15T00:00:00Z,Lane Wagner,0,0,567
+823d2c27-ed6b-4177-82e1-43361ab94274,backend-ux-design,backend,Backend Developers are UX Designers Too,2021-04-12T00:00:00Z,Lane Wagner,0,0,899
+9ecf51bd-5a80-426f-ab25-6c83e925b610,golang-for-loop,golang,For Loops in Go,2021-04-10T00:00:00Z,Lane Wagner,1,5,762
+02c4354a-b5c0-4ce0-a250-e309991e293d,advanced-algorithms-course-released,computer-science,Advanced Algorithms Course Released on Boot.dev,2021-04-05T00:00:00Z,Lane Wagner,0,0,530
+b69e0e6d-3356-4aed-b2bd-2d2b42f0e579,is-coding-bootcamp-worth-it,jobs,Are Coding Bootcamps Worth It in 2026? What the Data Says,2021-03-29T00:00:00Z,Maya Chen,1,4,2511
+bfee970a-c1be-404c-81b1-66b9e418659d,programming-job-with-associates-degree,jobs,Can You Get a Programming Job with Just an Associate's Degree?,2021-03-22T00:00:00Z,Lane Wagner,0,0,852
+0251ead8-7aba-44bb-b321-48e4e5e3b58e,how-i-organize-my-local-development-environment,misc,How I Organize My Local Development Environment,2021-03-17T00:00:00Z,Lane Wagner,0,0,1290
+3dc7a17d-2c9c-4423-891c-962d164f1a8a,free-coding-courses-audit,news,All Coding Courses on boot.dev Are Now Free to Audit,2021-03-15T00:00:00Z,Lane Wagner,0,0,652
+15b7edae-4e63-41a9-af52-cdbea28d6efd,where-to-get-a-programming-certificate,jobs,Where Can You Get a Programming Certificate Online?,2021-03-14T00:00:00Z,Zulie Rane,0,0,1893
+68d9089a-c9a9-47bb-8c7c-2a2f9474ac6f,connecting-to-rabbitmq-in-golang-easy,golang,Using a High-Level RabbitMQ Client in Golang,2021-03-10T00:00:00Z,Lane Wagner,0,0,940
+af3537c6-8092-4ea7-bee1-f25ab8f3951b,the-two-classes-of-software-engineer,jobs,The Two Classes of Software Engineer,2021-03-05T00:00:00Z,Lane Wagner,0,0,1036
+e6b9d275-8050-4699-aad5-13348345ba38,benefits-of-functional-programming,computer-science,Top 8 Benefits of Functional Programming,2021-02-25T00:00:00Z,Lane Wagner,0,0,1284
+c9dc5a79-4ff9-4689-876c-6d5c84483652,learn-coding-fast,jobs,Top 8 Tricks to Learn Coding Fast,2021-02-22T00:00:00Z,Lane Wagner,0,0,1246
+a79d7a64-bb1c-4947-bdff-a1d9b9eb9d7a,is-there-a-case-for-programmers-to-unionize,jobs,Is There a Case for Programmers to Unionize?,2021-02-15T00:00:00Z,Lane Wagner,0,0,2474
+1fdd5f17-e7f8-4525-8bc9-0012551593d1,view-git-tags-with-semver-ordering,misc,View Git Tags with Semver Ordering,2021-02-09T00:00:00Z,Lane Wagner,0,0,293
+b8479b62-ce53-4134-b344-4f5ad8172f0d,why-learn-golang,golang,Why should you learn Golang? [2026],2021-02-08T00:00:00Z,Meghan Reichenbach,0,0,2028
+ec733ced-dfe2-445c-bc0d-efef349f1f47,dry-code,computer-science,"What Is Dry Code, and Is It Always A Good Thing?",2021-01-25T00:00:00Z,Lane Wagner,0,0,1375
+dff88caa-6188-49d3-ab31-1e26f51f30a0,the-benefits-of-gamified-learning,misc,The Benefits of Gamified Learning,2021-01-20T00:00:00Z,Lane Wagner,0,0,1012
+f7710e9b-320c-4f37-a0bb-6a92e4336ec9,building-an-nlp-engine-is-hard-but-not-as-hard-as-defining-terms,misc,NLP is Hard Because Even Humans Don't Agree,2021-01-19T00:00:00Z,Lane Wagner,0,0,1153
+9d363a6d-2b58-4403-bda4-e3abae7f4def,reasons-you-cant-get-a-programming-job,jobs,The 8 Crucial Mistakes Holding You Back From a Programming Job,2021-01-18T00:00:00Z,Zulie Rane,0,0,4136
+2062f2f0-be07-497a-889e-71d631f627fc,binary-search-tree-in-python,computer-science,Writing a Binary Search Tree in Python with Examples,2021-01-12T00:00:00Z,Lane Wagner,0,0,1807
+b18e0980-0d3b-4e23-819e-045d83b9f1ac,building-a-linked-list-in-python-with-examples,computer-science,Building a Linked List in Python with Examples,2021-01-11T00:00:00Z,Lane Wagner,0,0,820
+257d8f65-51d5-4f73-9ee9-4cd88f179ec6,get-a-programming-job-with-no-experience,jobs,The Best Ways To Get a Programming Job with No Experience,2021-01-06T00:00:00Z,Winston Wagner,0,0,2351
+e61fb070-c65e-4620-b0c0-ba7e17eb3f62,popular-coding-languages-2021,misc,The 8 Most Popular Coding Languages of 2026,2021-01-04T00:00:00Z,Zulie Rane,0,0,4008
+c7bf1fc6-7afd-4585-8d82-4a07a379ee5a,refer-a-friend,news,Boot.dev's Refer a Friend Program,2020-12-29T00:00:00Z,Lane Wagner,0,0,191
+ac68ef78-8093-4f1d-895f-8ee78f40da86,converting-an-array-to-json-object-in-javascript,javascript,Converting an Array to a JSON Object in JavaScript,2020-12-21T00:00:00Z,Lane Wagner,0,0,654
+76a587e4-a9ca-4645-a157-00c8eb23b9c2,computer-science-vs-software-engineering,computer-science,Should you Learn Computer Science or Software Engineering?,2020-12-17T00:00:00Z,Winston Wagner,0,0,1415
+0ce19ab4-4911-4aaf-a46d-494e877e9ef7,guide-to-certificate-in-computer-science,computer-science,Guide to Getting a Certificate in Computer Science,2020-12-15T00:00:00Z,Zulie Rane,0,0,2081
+9d6d3092-84e9-41ba-95ff-bf8bf5722836,computer-science-resumes,computer-science,6 Computer Science Resume Examples,2020-12-14T00:00:00Z,Lane Wagner,0,0,934
+3d203f82-4b96-4f0b-8232-a639e5e4297e,highest-paying-computer-science-jobs,computer-science,The Highest-Paying Computer Science Jobs,2020-12-09T00:00:00Z,Lane Wagner,0,0,3500
+5351ed95-32d9-43a7-9d9f-d284cb04cb40,should-you-learn-computer-information-systems-or-computer-science,computer-science,Computer Information Systems vs Computer Science,2020-12-03T00:00:00Z,Winston Wagner,0,0,544
+4a5f23ef-5448-45ea-93c8-23a6d8dfcf33,the-history-of-computer-science,computer-science,The History of Computer Science - A Timeline,2020-12-03T00:00:00Z,Winston Wagner,0,0,887
+e1ec1112-a42f-4492-9cb2-b1ba0cfdd668,compsci-certificate-vs-degree,computer-science,Certificates vs Diplomas in Computer Science,2020-12-02T00:00:00Z,Zulie Rane,0,0,1916
+0324a845-e940-41c1-98bf-9dffb47a7079,examples-of-heuristics-in-computer-science,computer-science,Examples of Heuristics in Computer Science,2020-11-30T00:00:00Z,Winston Wagner,0,0,828
+0214683a-3ef2-44ac-883e-c2c5810ed528,how-to-create-a-custom-checkbox-form-in-vue,vue,How to Create a Custom Checkbox Form in Vue,2020-11-25T00:00:00Z,Lane Wagner,0,0,620
+bf00d623-3b9e-4990-a9c6-b175a1071f42,custom-slider-component-vue,vue,How to Make a Custom Slider Component in Vue,2020-11-24T00:00:00Z,Lane Wagner,0,0,544
+79d401ca-fae1-42fc-b222-efee1d936ff8,getting-a-job-after-coding-bootcamp-is-hard,jobs,Why Students Struggle Getting a Job After Coding Bootcamp,2020-11-19T00:00:00Z,Zulie Rane,0,0,1667
+97e82fe6-4a14-4cbc-a3b4-f0ced006c106,comprehensive-guide-to-learn-computer-science-online,computer-science,Comprehensive Guide to Learn Computer Science Online,2020-11-18T00:00:00Z,Lane Wagner,0,0,4182
+b300ef15-7bb8-444d-b554-c9d11a2f784f,should-you-commit-the-vendor-folder-in-go,golang,Should You Commit the Vendor Folder in Go?,2020-11-16T00:00:00Z,Lane Wagner,0,0,573
+80d1e547-abeb-4408-977c-5bc25ef104d0,how-long-does-it-take-to-learn-to-code,jobs,How Long Does It Take To Learn To Code?,2020-11-10T00:00:00Z,Zulie Rane,0,0,1321
+e4995f04-fe46-4aac-8b9b-6530dfdcd968,how-much-do-software-engineers-make,jobs,How Much Do Software Engineers Make?,2020-11-09T00:00:00Z,Lane Wagner,0,0,1219
+7a2e9399-2d57-40be-a0ac-b259389bb907,javascript-vs-java,javascript,"JavaScript vs Java - Differences, Similarities, and History",2020-11-06T00:00:00Z,Lane Wagner,0,0,1145
+b3efc79c-a36b-4243-a746-d25c23b4050c,top-web-development-languages,misc,Top Web Development Programming Languages; A Comparison,2020-11-04T00:00:00Z,Lane Wagner,0,0,1915
+b4a7aa12-6a8a-4139-8670-b5e1f3efe551,base64-vs-base58-encoding,computer-science,Base64 vs Base58 Encoding,2020-11-03T00:00:00Z,Lane Wagner,0,0,549
+a935d67f-5581-4748-81e6-ce3770322b9d,learn-go-fast,golang,Learn Go Fast - Top Courses and Resources,2020-11-02T00:00:00Z,Lane Wagner,0,0,783
+4fd2df9a-e463-4200-987c-3fad5c02cb5a,code-comments,computer-science,Best Practices for Commenting Code,2020-10-29T00:00:00Z,Lane Wagner,0,0,935
+3871f2b0-6aa4-4552-ae23-23cc421c2157,how-to-restart-all-pods-in-a-kubernetes-namespace,devops,How to Restart All Pods in a Kubernetes Namespace,2020-10-26T00:00:00Z,Lane Wagner,0,0,431
+5bbf1cac-8993-453e-aed6-a7265a9bfe4d,constants-in-go-vs-javascript-and-when-to-use-them,golang,Constants in Go,2020-10-22T00:00:00Z,Lane Wagner,1,5,1029
+76f9a510-53d2-4628-b9f6-2d975c058db7,contributing-to-open-source,misc,6 Things to Avoid When Contributing to Open-Source Projects,2020-10-21T00:00:00Z,Lane Wagner,0,0,543
+9fda7980-5fab-4351-919a-d3f177b4e7a9,free-functional-programming-course-released-javascript-and-purescript,news,Functional Programming Course Released,2020-10-19T00:00:00Z,Lane Wagner,0,0,474
+801e7661-84d9-4f60-8b71-85bead35d2ca,how-to-validate-passwords,security,How To Correctly Validate Passwords - Most Websites Do It Wrong,2020-10-15T00:00:00Z,Lane Wagner,0,0,452
+47f556ce-c5fb-4a29-848d-c0e8d1e7b9c6,how-to-hire-developers,jobs,6 Tips for Hiring Developers,2020-10-13T00:00:00Z,Lane Wagner,0,0,839
+24dfd148-7e29-4ace-adfb-3e667eba7733,rust-in-the-browser,rust,Running Rust in the Browser with Web Assembly,2020-10-12T00:00:00Z,Lane Wagner,0,0,1622
+fd53de27-3902-4fd4-9164-5623905ca98e,top-coding-languages-for-beginners,misc,Top 4 Coding Languages To Learn For Beginners in 2026,2020-10-07T00:00:00Z,Lane Wagner,0,0,1188
+68643b4b-cab9-4279-8b5a-0def3243633d,educations-shameful-state-of-the-art,misc,Education's Shameful State of the Art,2020-10-05T00:00:00Z,Lane Wagner,0,0,1377
+d3a6fa0b-9fff-49bf-a118-34266dff20a0,golang-project-structure,golang,How to Structure a Golang Project,2020-10-01T00:00:00Z,Lane Wagner,0,0,1353
+8a26d87f-829d-4fba-ab2e-fbdbed6fe02e,what-is-entropy-in-cryptography,computer-science,What Is Entropy In Cryptography?,2020-09-28T00:00:00Z,Lane Wagner,0,0,643
+35d32ddc-e3a6-4758-adb6-07cd9a251ebc,custom-select-component-in-vue,vue,How to Make a Simple Vue Custom Select Component,2020-09-25T00:00:00Z,Lane Wagner,0,0,570
+854e8e7c-ef77-4316-8728-573543eabafd,python-in-the-browser,python,Running Python in the Browser with Web Assembly,2020-09-24T00:00:00Z,Lane Wagner,0,0,538
+eb9e8b3d-f54d-49c5-bded-aa874e5c1105,running-go-in-the-browser-wasm-web-workers,golang,Running Go in the Browser with WASM and Web Workers,2020-09-23T00:00:00Z,Lane Wagner,0,0,796
+b55ecf5f-5ca7-4d47-bc30-e592148b9761,practical-patterns-for-technical-writing,misc,Practical Patterns for Technical Writing,2020-09-22T00:00:00Z,Ben Barten,0,0,1185
+a761a2ee-4084-4489-8990-7a216b4dad93,elliptic-curve-cryptography,security,Elliptic Curve Cryptography: A Basic Introduction,2020-09-17T00:00:00Z,Lane Wagner,0,0,1532
+f2974acf-8ea6-4a10-be56-5c8763f4152c,big-o-algorithms-course-released,news,"""Learn Algorithms"" Course Released",2020-09-14T00:00:00Z,Lane Wagner,0,0,260
+8fe0d7ce-e9ef-4fad-938c-bef80a9618cc,is-aes-256-quantum-resistant,security,Is AES-256 Quantum Resistant?,2020-09-10T00:00:00Z,Lane Wagner,0,0,411
+7b519c51-8c6b-495f-8750-1c04b309b1ac,pure-functions-in-golang,golang,How to Make Pure Functions in Golang,2020-09-07T00:00:00Z,Lane Wagner,0,0,526
+4a54c5f9-28a7-48c6-8163-31481fa2dcbb,guard-clauses,computer-science,Guard Clauses - How to Clean up Conditionals,2020-09-06T00:00:00Z,Lane Wagner,0,0,322
+c8b74163-a41f-4183-9131-be6ec96d9b00,golang-video-stream-server,golang,Create a Golang Video Streaming Server Using HLS,2020-09-04T00:00:00Z,Lane Wagner,0,0,573
+b532ff42-55d5-40c7-a658-cfe6838699cd,empty-vs-nil-slices-golang,golang,Should You Return Empty or Nil Slices in Go?,2020-09-03T00:00:00Z,Lane Wagner,0,0,383
+b1c4819a-9d40-453e-8ed2-38868ca7a128,spend-time-refactoring,computer-science,"Slow Is Smooth, Smooth Is Fast - 25% of Our Time Refactoring",2020-09-01T00:00:00Z,Lane Wagner,0,0,616
+66491353-092b-4423-a79f-8f1cb664db94,top-golang-interview-questions,golang,Top 15 Golang Interview Questions [Updated 2026],2020-08-31T00:00:00Z,Lane Wagner,0,0,1137
+9504b107-08ea-473c-8206-c95a4c934fdb,custom-tooltip-component-in-vue,vue,Creating a Custom Tooltip Component in Vue,2020-08-28T00:00:00Z,Lane Wagner,0,0,519
+4298cd1f-e6c2-4af1-8efd-c37bf7a6bdfb,bcrypt-step-by-step,security,Bcrypt Step by Step,2020-08-24T00:00:00Z,Lane Wagner,0,0,1015
+b1bbd58c-6dfe-4b5c-8395-9d13575ee4fe,very-basic-intro-to-lattices-in-cryptography,computer-science,(Very) Basic Intro to Lattices in Cryptography,2020-08-21T00:00:00Z,Lane Wagner,0,0,645
+77a9ac66-f9df-4508-a9ac-2805a99de2a0,shamirs-secret-sharing,security,Shamir's Secret Sharing Step-By-Step,2020-08-18T00:00:00Z,Lane Wagner,0,0,925
+478991a5-b19d-4c9e-ae64-d521e2cc5af9,they-who-control-encryption,security,They Who Control Encryption,2020-08-12T00:00:00Z,Lane Wagner,0,0,700
+59b26404-3b10-424e-bb77-2a3c7d46a265,unexpected-printf-behavior-in-go-wasm,golang,Unexpected Printf Behavior in Go WASM - Nothing Prints,2020-08-10T00:00:00Z,Lane Wagner,0,0,415
+710a9590-41c6-47f0-9a0a-9c25316c9248,hmac-and-macs-in-jwts,backend,HMAC and MACs - The Inner Workings of JWTs,2020-08-05T00:00:00Z,Lane Wagner,0,0,677
+8dde3310-d468-47e9-aa94-9aed3e0798bc,online-misinformation-and-censorship,misc,Your Parent's Internet - How to Mitigate Misinformation,2020-07-31T00:00:00Z,Lane Wagner,0,0,845
+1a2f5d0d-461d-4a2d-a47c-0e3787354ce0,hls-video-streaming-node,javascript,HLS Video Streaming with Node.JS - A Tutorial,2020-07-28T00:00:00Z,Lane Wagner,0,0,542
+cec3beae-04e0-4e5c-830c-1f15f7bc12b8,very-basic-intro-to-pgp-gpg,security,(Very) Basic Intro to PGP (GPG),2020-07-27T00:00:00Z,Lane Wagner,0,0,727
+8eb56c68-7a09-4cc6-8301-8e0a0f00b51b,very-basic-intro-to-the-scrypt-hash,security,(Very) Basic Intro to the Scrypt Hash,2020-07-25T00:00:00Z,Lane Wagner,0,0,1027
+8778278d-d495-47cd-be38-fef7a30232e1,how-to-implement-sign-in-with-google-in-golang,golang,"Authenticate Users with ""Sign In With Google"" in Golang",2020-07-22T00:00:00Z,Lane Wagner,0,0,952
+73aa4849-7b34-4a10-a8fd-7b70cf4637f7,how-to-create-a-custom-toggle-switch-component-in-vue-js,vue,How to Create a Custom Toggle Switch Component in Vue.js,2020-07-21T00:00:00Z,Lane Wagner,0,0,376
+891915c9-2b79-469d-97ea-5184718e882c,rust-vs-go-in-backend-web-development,golang,Rust Backend vs Go Backend in Web Development,2020-07-17T00:00:00Z,Lane Wagner,0,0,1233
+58b9ceb0-7c72-4d7f-acd7-87cc9b418f7f,vue-history-mode-support-legacy-hash-urls,vue,Vue History Mode - Support Legacy Hash URLs,2020-07-15T00:00:00Z,Lane Wagner,0,0,573
+8a862a2e-aa3b-4277-8e2d-8a906a46c44a,how-sha-2-works-step-by-step-sha-256,computer-science,What is SHA-256?,2020-07-08T00:00:00Z,Lane Wagner,0,0,2954
+0a2b7ecd-a1dc-4c20-8b37-4e40412fe93f,how-to-rerender-a-vue-route-when-path-parameters-change,vue,How to Rerender a Vue Route When Path Parameters Change,2020-07-07T00:00:00Z,Lane Wagner,0,0,539
+9e402a43-8b28-4f17-b5c7-9c5e84b2f1ba,announcing-a-very-basic-intro-to-coding,news,"Announcing a ""Basic Intro to Coding"" Course in JavaScript",2020-07-06T00:00:00Z,Lane Wagner,0,0,263
+3e9d5286-dac7-49e2-ac2b-3ec87fb8d0fa,qvault-classroom-launches-golang-crash-course,news,Boot.dev Launches Golang Crash Course - Learn Go,2020-07-02T00:00:00Z,Lane Wagner,0,0,501
+5ed48790-7e8f-4e2f-93a5-a729a9327ceb,running-go-in-the-browser-with-web-assembly-wasm,golang,Running Go in the Browser With Web Assembly (WASM),2020-07-01T00:00:00Z,Lane Wagner,0,0,678
+6ad8ae1b-c489-4719-9c30-fab29d6015b3,maps-in-go,golang,How to Make Maps in Go,2020-06-29T00:00:00Z,Lane Wagner,1,5,1357
+b7a6a339-bc07-4e81-8139-f6dbc23f7e82,line-breaks-vs-code-lf-vs-crlf,misc,How to Get Consistent Line Breaks in VS Code (LF vs CRLF),2020-06-18T00:00:00Z,Lane Wagner,0,0,517
+6e9685ae-7ff6-4291-be86-26b2b214aac1,simple-setup-vue-linting-in-vs-code,vue,Simple Setup - Vue Linting in VS Code,2020-06-17T00:00:00Z,Lane Wagner,0,0,480
+7864b02f-65d7-4058-a201-9b45551b6b08,go-conllu-some-much-needed-machine-learning-support-in-go,golang,Go-CoNLLU - Some Much Needed Machine Learning Support in Go,2020-06-08T00:00:00Z,Lane Wagner,0,0,358
+25ae6964-4981-484b-af1c-9b38a30b4af7,gos-waitgroup-javascripts-promiseall,golang,Go's WaitGroup vs JavaScript's PromiseAll,2020-06-04T00:00:00Z,Lane Wagner,0,0,704
+36389bb9-7e7a-4900-991f-72ab2d23b646,sorting-in-go,golang,How to Sort a Slice in Go,2020-05-27T00:00:00Z,Lane Wagner,0,0,701
+f6e4ee2a-0ce2-4486-9b48-31050f06214e,using-concurrent-subscribers-rabbitmq-in-python-pika,python,Using Concurrent Subscribers With RabbitMQ in Python (pika),2020-05-26T00:00:00Z,Lane Wagner,0,0,674
+c7071a2c-d942-4162-9eec-963642252654,default-native-types-golang,golang,Don't Go To Casting Hell - Use Default Native Types in Go,2020-05-21T00:00:00Z,Lane Wagner,0,0,635
+684e356e-785f-4da9-9cbb-be891ed31a0d,loops-in-rust-breaking-from-nested-loops,rust,How to Break From Nested Loops in Rust,2020-05-14T00:00:00Z,Lane Wagner,0,0,414
+ea07fb75-82c5-43f4-948d-2203ec9a639f,variable-shadowing-in-rust,rust,"Variable Shadowing In Rust - ""Let"" Is Immutable But Not Constant",2020-05-13T00:00:00Z,Lane Wagner,0,0,550
+e122f97e-9ce7-4aad-8878-1462364875d3,quantum-programming-101-backend-monitor,misc,Quantum Programming 101: Backend Monitor,2020-05-12T00:00:00Z,Macauley Coggins,0,0,283
+49e3a555-c260-4c97-9366-cea16a56edd5,concurrency-in-rust-can-it-stack-up-against-gos-goroutines,rust,Concurrency In Rust; Can It Stack Up Against Go's Goroutines?,2020-05-11T00:00:00Z,Lane Wagner,0,0,1060
+cdb34076-e66b-411c-a825-e0344f709a79,rust-vs-go-popularity,golang,Rust vs Go - Which Is More Popular?,2020-05-06T00:00:00Z,Lane Wagner,0,0,635
+d92fd17a-1197-49a4-a100-c215aa5fdd21,achieving-data-integrity-using-cryptography,security,Achieving Data Integrity Using Cryptography,2020-05-04T00:00:00Z,Lane Wagner,0,0,656
+33115372-83a0-4862-9ec4-72cc97669af2,range-over-ticker-in-go-with-immediate-first-tick,golang,Range Over Ticker In Go With Immediate First Tick,2020-04-30T00:00:00Z,Lane Wagner,0,0,270
+70850577-8152-4a47-a697-c885ab4dad4b,very-basic-intro-to-white-box-cryptography,security,(Very) Basic Intro To White-Box Cryptography,2020-04-27T00:00:00Z,Lane Wagner,0,0,579
+bac8d2c2-a894-4b4e-a96c-a588c4bb3da5,using-go-generate-to-deploy-multi-process-apps,golang,Using 'Go Generate' To Deploy Multi-Process Apps,2020-04-22T00:00:00Z,Lane Wagner,0,0,503
+e06f161c-7698-443a-81b6-cc532a756511,anonymous-structs-golang,golang,What Are Golang's Anonymous Structs?,2020-04-21T00:00:00Z,Lane Wagner,0,0,623
+a3978766-4cb9-43bc-aac6-11c68b05e886,quantum-programming-101-superdense-coding-tutorial,misc,Quantum Programming 101: Superdense Coding Tutorial,2020-04-20T00:00:00Z,Macauley Coggins,0,0,612
+723124e4-9ff4-4ce4-a04c-a6ee86f6fa04,announcing-go-tinytime-go-tinydates-sister-package,golang,"Announcing Go-TinyTime, Go-TinyDate's Sister Package",2020-04-02T00:00:00Z,Lane Wagner,0,0,414
+f7a10b9d-55cd-4684-8446-893d3475e865,golang-conversions-ints-to-strings-and-strong-typing,golang,Golang Conversions - Ints To Strings And Strong Typing,2020-03-31T00:00:00Z,Lane Wagner,0,0,517
+147fa83d-d9c0-44fa-956f-4bfcf972fc0f,how-to-separate-library-packages-in-go,golang,How To Separate Library Packages in Go,2020-03-29T00:00:00Z,Lane Wagner,0,0,638
+97221fe1-1fbc-4314-9f54-d6b39589420d,i-wrote-go-tinydate-the-missing-golang-date-package,golang,"I Wrote Go-TinyDate, The Missing Golang Date Package",2020-03-23T00:00:00Z,Lane Wagner,0,0,600
+c9371d8e-d291-4d01-8d21-8d0e1ba2650f,golang-mutex,golang,Mutexes in Go,2020-03-19T00:00:00Z,Lane Wagner,1,5,1043
+133e5e58-6cce-4613-aa5d-c5e298c08e2a,golang-interfaces,golang,Interfaces in Go,2020-03-15T00:00:00Z,Lane Wagner,1,5,1663
+78c778c5-1677-41a4-b429-84e85cccea0d,wrapping-errors-in-go-how-to-handle-nested-errors,golang,Wrapping Errors in Go - How to Handle Nested Errors,2020-03-09T00:00:00Z,Lane Wagner,0,0,1058
+cc92c69b-7797-43ea-80f9-d4d36f1b2e63,jwts-in-golang,golang,JWT Authentication in Golang,2020-02-20T00:00:00Z,Lane Wagner,0,0,621
+2d9294a6-9941-48bb-a281-9fd8dd0dfadd,how-do-brute-force-attackers-know-they-found-the-key,security,How Do Brute-Force Attackers Know They Found The Key?,2020-02-11T00:00:00Z,Lane Wagner,0,0,792
+3f2dd895-5d27-4319-8e44-f3a27bec4127,aes-256-cipher-python-cryptography-examples,python,AES-256 Cipher – Python Cryptography Examples,2020-02-06T00:00:00Z,Lane Wagner,0,0,886
+f65f4b83-b09a-485f-bc04-002553502a4a,will-banning-cryptography-keep-the-country-safe,misc,Will Banning Cryptography Keep the Country Safe?,2020-02-05T00:00:00Z,Lane Wagner,0,0,480
+790ab123-65ef-4fdd-aae8-fd4354ab8c15,how-to-cache-images-react-native-expo-managed,javascript,How To Cache Images - React Native Expo (Managed),2020-02-04T00:00:00Z,Lane Wagner,0,0,498
+8a826c65-79a5-4b2f-bc9e-1cb777b7d632,is-open-source-cryptography-really-secure,security,Is Open-Source Cryptography Really Secure?,2020-01-30T00:00:00Z,Lane Wagner,0,0,449
+80bfe216-63e2-4214-8096-71d9d76198ac,hashing-passwords-python-cryptography-examples,python,Hashing Passwords - Python Cryptography Examples,2020-01-29T00:00:00Z,Lane Wagner,0,0,549
+59d9f7eb-28ad-4a8c-88c2-e2106cd48aa2,why-xor-in-cryptography,computer-science,Why is Exclusive Or (XOR) Important in Cryptography?,2020-01-18T00:00:00Z,Lane Wagner,0,0,428
+b60ee515-4b3f-4002-a9e1-20b6e5081137,javascript-with-statement,javascript,JavaScript With Statement Explained – A Deep Dive,2020-01-15T00:00:00Z,Lane Wagner,0,0,340
+a2fe5d09-ded5-4b85-8a7b-2394c8c1d04c,javascript-map-function,javascript,JavaScript Map Function Explained - A Deep Dive,2020-01-12T00:00:00Z,Lane Wagner,0,0,680
+c3d2219b-5392-4bde-a093-d7a7c85b3e01,bitbanged-spi-in-go-an-explanation,golang,"BitBanged SPI in Go, An Explanation",2020-01-09T00:00:00Z,Lane Wagner,0,0,1026
+5906b8db-8a02-4012-a65c-41807597c094,best-online-crypto-communities,misc,Top 8 Online Crypto Communities,2020-01-08T00:00:00Z,Lane Wagner,0,0,592
+8d89c5b5-bcd5-46e4-a7f7-02f120131324,golang-logging-best-practices,golang,Top 6 Golang Logging Best Practices,2020-01-07T00:00:00Z,Lane Wagner,0,0,941
+cf47b1ad-39ec-44c4-b68a-a3daee5748df,cryptography-trends-and-news-going-into-2020,news,Cryptography Trends And News Going Into 2020,2020-01-03T00:00:00Z,Lane Wagner,0,0,385
+7112ef9c-869a-46de-a461-ac424b007eaa,aes-256-cipher,security,Intro to The AES-256 Cipher,2020-01-02T00:00:00Z,Lane Wagner,0,0,781
+45031f98-59c0-4480-a88c-835461241669,very-basic-intro-to-hash-functions-sha-256-md-5-etc,computer-science,"(Very) Basic Intro to Hash Functions (SHA-256, MD5, etc)",2020-01-01T00:00:00Z,Lane Wagner,0,0,1046
+9821e337-65b0-4c66-a968-a62762777b60,key-derivation-functions,security,Basic Intro to Key Derivation Functions,2019-12-30T00:00:00Z,Lane Wagner,0,0,546
+fd448136-c955-4614-b78f-8658f8f280f2,cryptology-vs-cryptography,computer-science,Cryptology vs Cryptography - Definitions and Differences,2019-12-16T00:00:00Z,Lane Wagner,0,0,399
+e9b7dfc1-387d-433d-bf07-d72df2810dda,qvaults-lead-engineer-interviewed-on-running-in-production,news,"Boot.dev's Lead Engineer Interviewed on ""Running in Production""",2019-12-09T00:00:00Z,Lane Wagner,0,0,124
+c20a2d2d-0df8-46c1-9f7c-a37a42a86d95,percolate-queries-elasticsearch,backend,Building Alerts with Percolate Queries in ElasticSearch,2019-11-14T00:00:00Z,Lane Wagner,0,0,604
+38cec5b0-509d-40f6-a87f-7c67878bcfd7,benchmarking-array-traversal-in-javascript,javascript,Which Method of Iteration in JavaScript is Fastest?,2019-11-08T00:00:00Z,Lane Wagner,0,0,281
+c8cfe294-27dd-4f78-8f33-bf6d6949ecd2,singletons-in-es6-the-good-the-bad-the-ugly,javascript,"Singletons in ES6 - The Good, The Bad, The Ugly",2019-11-04T00:00:00Z,Lane Wagner,0,0,430
+7a7399e6-d1d7-4770-a511-1e487574cb9a,golang-constant-maps-slices,golang,"How to Create Constant Maps, Slices, & Arrays in Golang",2019-10-21T00:00:00Z,Lane Wagner,0,0,1008
+3283dcdd-e74b-4c12-8ff3-49a26ae2a32c,systems-and-processes-that-arent-in-code-are-terrifying,devops,Systems and Processes that Aren't in Code are Terrifying,2019-10-03T00:00:00Z,Lane Wagner,0,0,405
+2d780793-b978-4e47-8d26-e05cc0d66804,how-to-recursively-traverse-objects,javascript,How to Recursively Traverse JSON Objects,2019-09-22T00:00:00Z,Lane Wagner,0,0,664
+2944deb9-7fd5-491d-8da4-c65c637ef173,how-to-secure-bitcoin,security,How to Secure Your Bitcoin,2019-08-30T00:00:00Z,Lane Wagner,0,0,774
+f3e2a002-396b-4d0f-aeb3-e3c996d66a97,security-in-dependencies,security,Security in Dependencies,2019-08-21T00:00:00Z,Lane Wagner,0,0,536
+4855d782-6e49-482e-8095-af546464636e,encoding-vs-encryption,computer-science,Encoding vs Encryption - They Aren't the Same,2019-08-14T00:00:00Z,Lane Wagner,0,0,445
+dffacf46-c3ec-4f31-b123-adeb5be97006,automatic-cross-platform-deployments-with-electron-on-a-ci-server-travis,devops,Automatic Cross-Platform Deployments with Electron,2019-08-08T00:00:00Z,Lane Wagner,0,0,1044
+8b31e931-c927-4863-b6bb-bcd170c5eb7a,creating-and-remembering-a-strong-passphrase,security,Creating and Remembering a Strong Passphrase,2019-08-03T00:00:00Z,Lane Wagner,0,0,546
+5475523b-0a4a-4d94-ac09-844db1fcfea8,bip-32-watch-only-wallets,security,BIP 32 Watch-Only Wallets,2019-07-25T00:00:00Z,Lane Wagner,0,0,511
+87fd53a5-fb64-4aef-a3bd-5678e5ed578f,trustworthy-vs-trustless-apps,security,Trustworthy vs Trustless Apps,2019-07-23T00:00:00Z,Lane Wagner,0,0,321
+2788f698-cb89-4727-9118-dac25fa677b7,node-js-random-number,javascript,Secure Random Numbers in Node.js,2019-07-03T00:00:00Z,Lane Wagner,0,0,574

@@ -4,7 +4,7 @@
 > **52 courses · 2,925 lessons · 1.90M enrollments · 1.51M registered students**
 > Every public course, chapter and lesson on boot.dev, with career paths, pricing, live platform activity, learner reviews and all 503 blog posts, crawled into one SQLite database. Fully reproducible — see [How to run](#how-to-run).
 >
-> **Private repository.** `data/bootdev.db` contains complete course content (lesson text, starter code, tests, quiz answers) and learner reviews. Keep it private.
+> **Private repository.** `data/bootdev.db` contains complete course content (lesson text, starter code, tests, quiz answers) and learner reviews, and `data/raw/crawl.db` every page exactly as served, including reviewers' names as boot.dev displays them. Keep it private.
 
 ---
 
@@ -17,6 +17,7 @@
 | **62.5%** of all enrollments are in Python courses | **5,032** AI-tutor chats the same day |
 | **68%** of lessons are automatically checked exercises | **99,394** members in the Discord community |
 | **First 3 chapters** of every course are free; the rest needs a membership | **76%** regional discount from Azerbaijan: 24 AZN instead of 99 AZN a month |
+| **25,024** learner reviews, 81% of them five-star | **$59** per seat per month for teams, in USD with no regional discount |
 
 ---
 
@@ -24,7 +25,7 @@
 
 ![Dataset overview](charts/01_dataset_overview.png)
 
-3,037 pages crawled, none failed. Each of the 2,925 lessons comes with its full content: 1,415 quiz questions with their correct answers, 2,239 code files including tests, 2,648 command-line, HTTP, shell and GitHub check steps, 66 AI-interview prompts and 68 SQL schemas. Around them sit 52 courses, 437 chapters, 4 career paths, 25 teachers, the 1,687 most recent reviews and 503 blog posts. Lesson and chapter counts match what boot.dev publishes for every course, and the blog matches the sitemap.
+4,257 pages crawled, none failed. Each of the 2,925 lessons comes with its full content: 1,415 quiz questions with their correct answers, 2,239 code files including tests, 2,648 command-line, HTTP, shell and GitHub check steps, 66 AI-interview prompts and 68 SQL schemas. Around them sit 52 courses, 437 chapters, 4 career paths, 25 teachers, all 25,024 learner reviews, and 503 blog posts with their full article text. Every count matches what boot.dev publishes: lessons and chapters per course, reviews per course, and blog posts against the sitemap.
 
 ---
 
@@ -125,7 +126,7 @@ The most-tagged skills are backend plumbing and data: RabbitMQ (59 lessons), JSO
 
 ![Learner geography](charts/12_learner_geography.png)
 
-The 1,687 most recent reviews (the latest of every course) give a geographic sample of engaged learners. United States 24.5%, India 7.3%, Germany 4.3%, United Kingdom 4.1%, Canada 3.1%, France 2.5%, Indonesia 2.1%, followed by a long tail across Europe, Asia and Latin America.
+All 25,024 reviews show where engaged learners are. United States 31.9%, India 5.8%, United Kingdom 4.7%, Germany 3.7%, Canada 3.3%, Brazil 2.5%, Australia 2.2%, Poland 2.0%, France 1.7%, Mexico 1.6% and the Netherlands 1.6%, followed by a long tail. Engagement is growing: 14,051 reviews were written in the first ten months of 2026, against 10,973 in all of 2025.
 
 ---
 
@@ -141,7 +142,7 @@ After two quiet years, the blog surged in 2026: DevOps 34 posts, Python 33, Educ
 
 ![Pricing](charts/14_pricing.png)
 
-Viewed from Azerbaijan, the monthly membership costs **24 AZN (≈ $14) instead of 99 AZN (≈ $58)**. The annual plan costs 179 AZN (≈ $105) instead of 669 AZN. Those are regional discounts of 76% and 73%. Prices are those offered to the crawling location; other regions see other tiers.
+Viewed from Azerbaijan, the individual monthly membership costs **24 AZN (≈ $14) instead of 99 AZN (≈ $58)**. The annual plan costs 179 AZN (≈ $105) instead of 669 AZN. Those are regional discounts of 76% and 73%. Gift codes follow the same regional prices: 24 AZN a month, 49 a quarter and 179 a year. Team memberships are priced separately, in US dollars with no regional discount: **$59 per seat per month or $399 per year**. Prices are those offered to the crawling location; other regions see other tiers.
 
 ---
 
@@ -157,7 +158,7 @@ Viewed from Azerbaijan, the monthly membership costs **24 AZN (≈ $14) instead 
 
 ![Ratings](charts/16_rating_vs_enrollment.png)
 
-The 47 rated courses average **4.68 out of 5**, and even the lowest-rated one (*Build an AI Agent in Python*) averages 4.41. About 3.6% of enrollments leave a rating. Five courses launched recently have no ratings yet.
+The 47 rated courses average **4.68 out of 5**, and even the lowest-rated one (*Build an AI Agent in Python*) averages 4.41. Across all 25,024 written reviews the average is 4.74: 81% give five stars and fewer than 1.5% give one or two. About 3.6% of enrollments leave a rating. Five courses launched recently have no ratings yet.
 
 ---
 
@@ -176,7 +177,7 @@ A typical coding exercise hands the learner 7–14 lines of starter code and 31�
 - **Backend is still the core career story, with Go as the specialisation.** Go has the second-largest catalogue (13 courses, 714 lessons). Most courses pitched to companies are infrastructure: Docker, Kubernetes, Linux, Git, CI/CD, SQL and Go.
 - **AI is where demand moves fastest.** New AI courses (AI coding, AI agents, RAG) gather learners faster than almost anything else, despite being among the hardest.
 - **Data and cloud are the expansion frontier.** The 2026 additions (Pandas, Power BI, AWS, observability) and the 8-month Data Analyst path show the catalogue following the job market beyond backend.
-- **Price is set by region.** A 73–76% discount for Azerbaijan points to purchasing-power pricing aimed at a global audience; a quarter of reviewers are in the US.
+- **Price is set by region for individuals, not for companies.** A 73–76% individual discount for Azerbaijan points to purchasing-power pricing for a global audience, where a third of reviewers are in the US. Team seats cost a flat $59 a month everywhere.
 
 To follow these signals over time, re-run `scripts/scrape_bootdev.py --refresh snapshots`. Each run adds enrollments, ratings, review counts, pricing and daily activity to the snapshot tables.
 
@@ -192,7 +193,7 @@ To follow these signals over time, re-run `scripts/scrape_bootdev.py --refresh s
 
 See [`data/README.md`](data/README.md) for every table and column, and `data/exports/` for CSV extracts. [`docs/REPORT.md`](docs/REPORT.md) has the full generated report, and [`docs/INGESTION.md`](docs/INGESTION.md) describes how the crawler works.
 
-Reviews are stored without names, handles, photos or exact locations; only rating, date, text and country are kept. Videos and images were not downloaded; only their URLs are recorded.
+Reviews in `bootdev.db` are stored without names, handles, photos or exact locations; only rating, date, text and country are kept. All 25,024 reviews are included: the latest from each course page, the rest from the endpoint the course pages use to load more. Videos and images were not downloaded; only their URLs are recorded. Every blog post has its full article text, except one old post whose URL now redirects to its replacement, which is stored.
 
 ---
 
@@ -208,7 +209,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 The crawler uses asyncio and aiohttp at about 2 requests per second and honours robots.txt. It keeps its queue in SQLite, so it can be stopped at any point and resumed. `--status` shows progress, and `--refresh snapshots|catalog|lessons|blog|all` re-fetches pages for a new snapshot.
 
 ```
-data/      bootdev.db, exports/*.csv, README.md (raw/ is the crawl store, not committed)
+data/      bootdev.db, exports/*.csv, README.md, raw/crawl.db (every raw page and the crawl queue)
 docs/      REPORT.md, INGESTION.md
 prompts/   scraper.md, analyse.md
 scripts/   scrape_bootdev.py, build_database.py, generate_charts.py, nuxt.py

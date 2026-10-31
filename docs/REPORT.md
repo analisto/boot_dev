@@ -14,7 +14,7 @@
 
 ## Method
 
-Every public catalogue page of boot.dev was crawled between 2026-10-31T15:35:45Z and 2026-10-31T16:05:33Z (3,037 of 3,037 pages stored): the course catalogue, each course page, every lesson, the four career paths, teacher pages, pricing, platform activity counters, the most recent reviews of every course and all blog listings. Enrollment counts are all-time totals as published by the site. Reviews keep rating, date, text and country only.
+Every public catalogue page of boot.dev was crawled between 2026-10-31T15:35:45Z and 2026-10-31T16:27:08Z (4,257 of 4,257 pages stored): the course catalogue, each course page, every lesson, the four career paths, teacher pages, pricing, platform activity counters, the most recent reviews of every course and all blog listings. Enrollment counts are all-time totals as published by the site. Reviews keep rating, date, text and country only.
 
 ## 1. What was collected
 
@@ -32,7 +32,7 @@ Every public catalogue page of boot.dev was crawled between 2026-10-31T15:35:45Z
 | lesson_media | 847 |
 | paths | 4 |
 | teachers | 25 |
-| reviews | 1,687 |
+| reviews | 25,024 |
 | blog_posts | 503 |
 | course_faqs | 81 |
 | sitemap_urls | 637 |
@@ -191,22 +191,22 @@ Hardest courses by median lesson difficulty: Learn Data Structures and Algorithm
 
 ![Learner geography](../charts/12_learner_geography.png)
 
-Based on the latest reviews of every course (1,687 reviews, 131 without a recognisable country). This is a sample of engaged learners, not of all students.
+Based on all 25,024 course reviews (1,790 without a recognisable country). Reviewers are engaged learners, not a random sample of all students.
 
 | Country | Reviews | Share |
 |---|---|---|
-| United States | 414 | 24.5% |
-| India | 123 | 7.3% |
-| Germany | 73 | 4.3% |
-| United Kingdom | 69 | 4.1% |
-| Canada | 52 | 3.1% |
-| France | 42 | 2.5% |
-| Indonesia | 35 | 2.1% |
-| Poland | 33 | 2.0% |
-| Brazil | 30 | 1.8% |
-| Philippines | 29 | 1.7% |
-| Australia | 28 | 1.7% |
-| Italy | 25 | 1.5% |
+| United States | 7975 | 31.9% |
+| India | 1445 | 5.8% |
+| United Kingdom | 1183 | 4.7% |
+| Germany | 931 | 3.7% |
+| Canada | 837 | 3.3% |
+| Brazil | 630 | 2.5% |
+| Australia | 555 | 2.2% |
+| Poland | 499 | 2.0% |
+| France | 417 | 1.7% |
+| Mexico | 396 | 1.6% |
+| Netherlands | 389 | 1.6% |
+| Indonesia | 314 | 1.3% |
 
 ## 13. Content marketing focus
 
@@ -219,6 +219,8 @@ Posts in 2026 by category: devops (34), python (33), education (19), news (19), 
 ![Pricing](../charts/14_pricing.png)
 
 Prices are shown as the site offered them to a visitor in Azerbaijan; the site adjusts prices by region.
+
+Team plans (Boot.dev Org Membership): monthly 59.00 USD (offered); yearly 399.00 USD (offered); monthly 59.00 USD (full); yearly 399.00 USD (full)
 
 ## 15. Content freshness
 
@@ -258,7 +260,7 @@ Prices are shown as the site offered them to a visitor in Azerbaijan; the site a
 | Median enrollments per course | 7,018 |
 | Median lessons per course | 52 |
 | Median lesson difficulty | 23 |
-| Reviews sampled | 1,687 |
+| Reviews sampled | 25,024 |
 | Blog posts | 503 |
 
 ---

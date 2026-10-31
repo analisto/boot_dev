@@ -1,97 +1,145 @@
 country,reviews
-United States,414
-Other/unknown,131
-India,123
-Germany,73
-United Kingdom,69
-Canada,52
-France,42
-Indonesia,35
-Poland,33
-Brazil,30
-Philippines,29
-Australia,28
-Italy,25
-Vietnam,24
-Nigeria,23
-Mexico,23
-Sweden,20
-Romania,20
-Bangladesh,18
-Serbia,17
-Egypt,17
-Chile,17
-Spain,16
-Belgium,16
-Thailand,15
-Ukraine,14
-Switzerland,13
-Finland,13
-Nepal,12
-Morocco,12
-Lithuania,12
-Czechia,12
-Colombia,12
-South Africa,11
-Portugal,11
-Pakistan,11
-Netherlands,11
-Singapore,10
-Ethiopia,10
-Palestine,9
-Costa Rica,9
-Argentina,9
-Kenya,8
-Japan,8
-Hungary,8
-Turkey,7
-South Korea,7
-Denmark,7
-Austria,7
-Venezuela,6
-Taiwan,6
-Norway,6
-Latvia,6
-Guatemala,6
-Bulgaria,6
-Paraguay,5
-Greece,5
-Georgia,5
-Benin,5
-Uzbekistan,4
-Ireland,4
-Ghana,4
-Andorra,4
-Tunisia,3
-Slovakia,3
-Russia,3
-New Zealand,3
-Malaysia,3
-Israel,3
-Ecuador,3
-Dominican Republic,3
-Cyprus,3
-Croatia,3
-Algeria,3
-Sri Lanka,2
-Saudi Arabia,2
-Rwanda,2
-Kazakhstan,2
-China,2
-Cambodia,2
-Angola,2
-Uruguay,1
-United Arab Emirates,1
-Uganda,1
-Trinidad and Tobago,1
-Suriname,1
-Qatar,1
-Puerto Rico,1
-Peru,1
-Lebanon,1
-Kyrgyzstan,1
-Iran,1
-Iceland,1
-Honduras,1
-Azerbaijan,1
-Afghanistan,1
+United States,7975
+Other/unknown,1790
+India,1445
+United Kingdom,1183
+Germany,931
+Canada,837
+Brazil,630
+Australia,555
+Poland,499
+France,417
+Mexico,396
+Netherlands,389
+Indonesia,314
+Philippines,286
+Romania,276
+Spain,267
+Argentina,267
+South Africa,240
+Turkey,209
+Sweden,198
+Nigeria,197
+Czechia,194
+Vietnam,193
+Ukraine,178
+Colombia,175
+Pakistan,172
+Italy,168
+Thailand,167
+Portugal,161
+Finland,159
+Bangladesh,158
+Japan,152
+Norway,145
+Chile,137
+Switzerland,132
+Lithuania,130
+Belgium,129
+Denmark,128
+Serbia,126
+Egypt,120
+Austria,118
+Hungary,116
+Morocco,109
+Greece,106
+Singapore,105
+Bulgaria,101
+South Korea,99
+Israel,89
+Ireland,89
+Kenya,88
+Malaysia,84
+Ethiopia,69
+Slovakia,66
+Venezuela,65
+Taiwan,63
+Russia,61
+Georgia,60
+Latvia,58
+Dominican Republic,57
+New Zealand,55
+Saudi Arabia,54
+Kazakhstan,53
+Croatia,49
+Sri Lanka,45
+Nepal,45
+Slovenia,40
+Costa Rica,40
+Bosnia,38
+United Arab Emirates,36
+Uzbekistan,34
+China,33
+Angola,31
+Palestine,30
+Peru,28
+Hong Kong,28
+Cyprus,28
+Algeria,28
+Paraguay,27
+Puerto Rico,25
+Luxembourg,24
+Estonia,23
+Lebanon,21
+Rwanda,19
+Jordan,19
+Ghana,19
+Guatemala,18
+Iraq,17
+Tunisia,15
+Cambodia,15
+Uganda,14
+Iran,14
+Andorra,14
+Benin,13
+Armenia,12
+Mongolia,10
+El Salvador,10
+Bahamas,10
+Uruguay,9
+Malta,8
+Ecuador,8
+Azerbaijan,8
+Zambia,7
+Panama,7
+Iceland,7
+Honduras,7
+Trinidad and Tobago,6
+Qatar,6
+Mauritius,6
+Kyrgyzstan,5
+Tanzania,4
+Niger,4
+Moldova,4
+Kosovo,4
+Cameroon,4
+Botswana,4
+Albania,4
+Togo,3
+Madagascar,3
+Jamaica,3
+Burkina Faso,3
+Bolivia,3
+Belarus,3
+Tajikistan,2
+Syria,2
+Suriname,2
+Somalia,2
+Malawi,2
+Libya,2
+Kuwait,2
+Gambia,2
+Burundi,2
+Afghanistan,2
+Zimbabwe,1
+Nicaragua,1
+Namibia,1
+Myanmar,1
+Mozambique,1
+Montenegro,1
+Monaco,1
+Maldives,1
+Laos,1
+Congo,1
+Chad,1
+Bahrain,1

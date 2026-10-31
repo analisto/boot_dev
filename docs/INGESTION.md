@@ -22,32 +22,41 @@ it currently disallows only `/lesson-difficulty/`, `/try/`, `/onboarding/` and
 | `/robots.txt`, `/sitemap.xml` | seeds | crawl rules; every public URL with `lastmod` |
 | `/courses` | seed | all courses: enrollments, ratings, hours, level, topics, SEO keywords, FAQs, prerequisites, teacher IDs, release/update dates, chapters |
 | `/courses/<slug>` | `/courses` | course detail, teachers, latest 36 reviews and the total review count |
+| `api.boot.dev/v1/static/courses/reviews/<slug>?limit=36&offset=N` | each course's review total | every review, 36 per request: the endpoint the course page uses to load more |
 | `/lessons/<uuid>` | each course's first lesson, then that page's course outline | lesson content and metadata, and the full outline of its course |
 | `/paths/<slug>?tech=…` | sitemap | career paths and their ordered courses |
 | `/teachers/<slug>` | sitemap | instructor profiles |
-| `/pricing` | seed | subscription plans as offered to the visitor's region |
+| `/pricing` | seed | individual subscription plans as offered to the visitor's region |
+| `/organizations` | seed | team (organization) membership plans |
+| `/gifts` | seed | gift membership codes and their prices |
 | `/community` | seed | platform counters: lessons completed, XP, AI-tutor chats, solutions peeked and karma *today*; registered students all-time; Discord members |
 | `/for-it-teams` | seed | courses promoted to companies |
 | `/blog`, `/blog?page=N` | seed, then the total on page 1 | blog post metadata and categories |
-| `/blog/<category>/<slug>` | sitemap reconciliation | posts the listings skipped |
+| `/blog/<category>/<slug>` | sitemap | every post page, for the full article text |
 
 Paged blog listings are not stable: several posts share a date, so a post can
-appear on two pages while another falls between them. After the listings, the
-crawler compares them with the sitemap and fetches any missing post directly.
+appear on two pages while another falls between them. The crawler therefore also
+fetches the page of every post the sitemap lists, which brings the article text
+and guarantees no post is missed.
 
-Not collected on purpose: leaderboards and review walls (they list individual
-users), and videos and images. Lesson media are recorded as URLs in
+A course page embeds only its latest 36 reviews and loads the rest on demand
+from a public, unauthenticated endpoint. The crawler pages through that endpoint
+for every course, so all reviews are collected (the stored count matches each
+course's published total). The API host has no robots.txt.
+
+Not collected on purpose: leaderboards (they rank individual users), and videos
+and images. Lesson media are recorded as URLs in
 `lesson_media` only.
 
 ## Storage
 
 Two SQLite files:
 
-- **`data/raw/crawl.db`** (not committed): the work queue and the raw source.
+- **`data/raw/crawl.db`**: the work queue and the raw source.
   `pages` has one row per URL with its kind, status (`pending`, `done`,
   `failed`, `gone`, `blocked`), attempts, last error, HTTP status and the
   zlib-compressed raw payload. `snapshots` keeps every fetch of pages whose
-  numbers change (`/courses`, course pages, `/pricing`, `/community`). `runs`
+  numbers change (`/courses`, course pages, `/pricing`, `/organizations`, `/gifts`, `/community`). `runs`
   logs each run and how it ended.
 - **`data/bootdev.db`**: clean tables built from the raw store by
   `scripts/build_database.py`. It can be rebuilt offline at any time and never

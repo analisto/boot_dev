@@ -386,7 +386,7 @@ total_reviews = int(geo.sum())
 for b in bars:
     ax.text(b.get_width() + 2, b.get_y() + b.get_height() / 2, f"{b.get_width():.0f}  ({b.get_width() / total_reviews * 100:.1f}%)", va="center", fontsize=9.5)
 ax.set_xlim(0, top_geo.max() * 1.2)
-style_ax(ax, f"Where reviewers are from (latest reviews of every course, n = {total_reviews:,})", "Reviews", "")
+style_ax(ax, f"Where reviewers are from (all course reviews, n = {total_reviews:,})", "Reviews", "")
 facts["geo"] = (geo_known, total_reviews, int(geo.get("Other/unknown", 0) + geo.get("Not given", 0)))
 charts["geo"] = save(fig, "12_learner_geography.png")
 
@@ -412,7 +412,10 @@ charts["blog"] = save(fig, "13_blog_focus.png")
 # ---------------------------------------------------------------------------
 # 14 Pricing
 # ---------------------------------------------------------------------------
-latest = pricing[pricing["observed_at"] == pricing["observed_at"].max()] if len(pricing) else pricing
+individual = pricing[pricing["audience"] == "individual"]
+latest = individual[individual["observed_at"] == individual["observed_at"].max()] if len(individual) else individual
+team = pricing[pricing["audience"] == "team"]
+team = team[team["observed_at"] == team["observed_at"].max()] if len(team) else team
 fig, ax = figure()
 if len(latest):
     p = latest.pivot_table(index="interval", columns="price_kind", values="amount_per_month", aggfunc="first").reindex(["month", "year"])
@@ -609,8 +612,8 @@ lines += [
     *[f"| {t} | {n} |" for t, n in facts["topics"].head(15).items()],
     "",
     f"## 12. Learner geography\n\n![Learner geography](../charts/{charts['geo']})\n",
-    f"Based on the latest reviews of every course ({total_reviews:,} reviews, {unknown} without a recognisable country). "
-    "This is a sample of engaged learners, not of all students.",
+    f"Based on all {total_reviews:,} course reviews ({unknown:,} without a recognisable country). "
+    "Reviewers are engaged learners, not a random sample of all students.",
     "",
     "| Country | Reviews | Share |", "|---|---|---|",
     *[f"| {c} | {n} | {pct(n, total_reviews)} |" for c, n in geo_known.head(12).items()],
@@ -620,6 +623,9 @@ lines += [
     "",
     f"## 14. Pricing\n\n![Pricing](../charts/{charts['pricing']})\n",
     "Prices are shown as the site offered them to a visitor in Azerbaijan; the site adjusts prices by region.",
+    "",
+    *([f"Team plans ({team['product_name'].iloc[0]}): " + "; ".join(
+        f"{r.interval}ly {r.amount:,.2f} {r.currency} ({r.price_kind})" for _, r in team.iterrows())] if len(team) else []),
     "",
     f"## 15. Content freshness\n\n![Freshness](../charts/{charts['fresh']})\n",
     f"{int((facts['fresh']['months_since_major'] <= 12).sum())} of {len(facts['fresh'])} courses had a major update in the last 12 months; "

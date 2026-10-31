@@ -13,11 +13,11 @@ is collected.
 |------|-----------|-------------|
 | `bootdev.db` | yes | SQLite database with every table below |
 | `exports/*.csv` | yes | Metadata extracts for quick browsing (no lesson content, no review text) |
-| `raw/crawl.db` | no | Work queue and compressed raw page payloads; rebuild with `python scripts/scrape_bootdev.py` |
+| `raw/crawl.db` | yes | Work queue and every page exactly as served (compressed), including reviewers' names as boot.dev displays them; `bootdev.db` can be rebuilt from it offline with `python scripts/build_database.py` |
 
 ## Row counts
 
-Snapshot crawled on 2026-10-31 (database built 2026-10-31T16:08:06Z).
+Crawled 2026-10-31T15:35:45Z – 2026-10-31T16:27:08Z; database built 2026-10-31T16:27:10Z.
 
 | Table | Rows |
 |---|---|
@@ -34,7 +34,7 @@ Snapshot crawled on 2026-10-31 (database built 2026-10-31T16:08:06Z).
 | `course_technologies` | 53 |
 | `course_topics` | 371 |
 | `courses` | 52 |
-| `crawl_pages` | 3,037 |
+| `crawl_pages` | 4,257 |
 | `interview_prompts` | 66 |
 | `lesson_content` | 2,925 |
 | `lesson_files` | 2,239 |
@@ -45,10 +45,10 @@ Snapshot crawled on 2026-10-31 (database built 2026-10-31T16:08:06Z).
 | `path_courses` | 88 |
 | `paths` | 4 |
 | `platform_stats` | 1 |
-| `pricing_plans` | 4 |
+| `pricing_plans` | 14 |
 | `quiz_questions` | 1,415 |
 | `review_totals` | 52 |
-| `reviews` | 1,687 |
+| `reviews` | 25,024 |
 | `shell_environments` | 33 |
 | `sitemap_urls` | 637 |
 | `sql_schemas` | 68 |
@@ -104,15 +104,15 @@ Free-text lessons (`text_input`) are graded on the server, so their answer rules
 |---|---|---|
 | `course_snapshots` | `observed_at`, `course_uuid` | Enrollments, ratings, lessons and hours at every crawl of `/courses` |
 | `review_totals` | `observed_at`, `course_uuid` | Total reviews per course at every crawl |
-| `reviews` | `review_id` | Latest reviews of every course: `rating`, `created_at`, `country`, `review`. Names, handles, photos and exact locations are not stored; `review_id` is a hash |
-| `pricing_plans` | – | `observed_at`, `price_kind` (`offered` to the visitor's region / `full` list price), `interval`, `currency`, `amount`, `amount_per_month`, `tier`, `tier_discount` |
+| `reviews` | `review_id` | Every course review (25,024, matching `courses.reviews_total`): `rating`, `created_at`, `country`, `review`. Names, handles, photos and exact locations are not stored; `review_id` is a hash |
+| `pricing_plans` | – | `observed_at`, `audience` (`individual` from /pricing, `team` from /organizations, `gift` codes from /gifts), `price_kind` (`offered` to the visitor's region / `full` list price), `interval`, `currency`, `amount`, `amount_per_month`, `tier`, `tier_discount` |
 | `platform_stats` | `observed_at` | `registered_students_alltime`, `discord_members`, and counters for the site's current day: `lessons_completed_today`, `xp_earned_today`, `ai_tutor_chats_today`, `solutions_peeked_today`, `karma_earned_today` |
 
 ### Content marketing and crawl metadata
 
 | Table | Primary key | Contents |
 |---|---|---|
-| `blog_posts` | `uuid` | `category`, `title`, `date`, `author_name`, `description`, `has_toc`, `faq_items`, `faq_json` |
+| `blog_posts` | `uuid` | `category`, `title`, `date`, `author_name`, `description`, `has_toc`, `faq_items`, `faq_json`, full article `body_markdown`, `body_words`, `related_posts_json`. One old post (`news/introducing-boots-ai-code-explainer`) has no body: its URL now redirects to `wiki/boots`, which is stored |
 | `blog_categories` | `slug` | Category titles and descriptions |
 | `sitemap_urls` | `url` | Every URL in the sitemap with `section` and `lastmod` |
 | `crawl_pages` | `url` | Crawl status of every page (`status`, `http_status`, `fetched_at`, `bytes`, `attempts`, `last_error`) |

@@ -52,6 +52,8 @@ RAW_DB = DATA / "raw" / "crawl.db"
 LOG_FILE = DATA / "raw" / "scrape.log"
 
 SITE = "https://www.boot.dev"
+API = "https://api.boot.dev"  # serves the course pages' "load more reviews"
+REVIEWS_PAGE = 36  # the most reviews the API returns per request
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 "
     "(KHTML, like Gecko) Version/18.0 Safari/605.1.15"
@@ -59,25 +61,28 @@ USER_AGENT = (
 
 # Catalogue pages first, so lessons are discovered as early as possible.
 PRIORITY = {
-    "robots": 0, "sitemap": 1, "courses": 2, "pricing": 3, "community": 3, "it_teams": 3,
-    "blog": 4, "blog_post": 4, "course": 5, "path": 5, "teacher": 6, "lesson": 7,
+    "robots": 0, "sitemap": 1, "courses": 2, "pricing": 3, "org_pricing": 3, "gift_pricing": 3, "community": 3, "it_teams": 3,
+    "blog": 4, "blog_post": 4, "course": 5, "path": 5, "teacher": 6, "lesson": 7, "reviews": 8,
 }
 # Pages whose numbers change over time; every fetch is kept as a snapshot.
-SNAPSHOT_KINDS = {"courses", "course", "pricing", "community"}
+SNAPSHOT_KINDS = {"courses", "course", "pricing", "org_pricing", "gift_pricing", "community"}
 SEEDS = [
     ("/robots.txt", "robots"),
     ("/sitemap.xml", "sitemap"),
     ("/courses", "courses"),
     ("/pricing", "pricing"),
+    ("/organizations", "org_pricing"),
+    ("/gifts", "gift_pricing"),
     ("/community", "community"),
     ("/for-it-teams", "it_teams"),
     ("/blog", "blog"),
 ]
 REFRESH_GROUPS = {
-    "snapshots": {"courses", "course", "pricing", "community"},
-    "catalog": {"sitemap", "courses", "course", "path", "teacher", "it_teams", "pricing", "community"},
+    "snapshots": {"courses", "course", "pricing", "org_pricing", "gift_pricing", "community"},
+    "catalog": {"sitemap", "courses", "course", "path", "teacher", "it_teams", "pricing", "org_pricing", "gift_pricing", "community"},
     "lessons": {"lesson"},
     "blog": {"blog", "blog_post"},
+    "reviews": {"reviews"},
     "all": set(PRIORITY),
 }
 
@@ -215,6 +220,14 @@ def inspect_page(url: str, kind: str, body: bytes) -> tuple[bytes, list]:
     text = body.decode("utf-8", "replace")
     if kind == "robots":
         return body, []
+    if kind == "reviews":
+        try:
+            page = json.loads(text)
+        except json.JSONDecodeError as e:
+            raise PageError(f"reviews response is not JSON: {e}") from e
+        if not isinstance(page, dict) or not isinstance(page.get("reviews"), list):
+            raise PageError("no reviews in response")
+        return body, []
     if kind == "sitemap":
         if "<urlset" not in text:
             raise PageError("sitemap has no <urlset>")
@@ -269,6 +282,12 @@ def inspect_page(url: str, kind: str, body: bytes) -> tuple[bytes, list]:
     elif kind == "pricing":
         if not any(k.startswith("subscriptionPlans") for k in data):
             raise PageError("no subscription plans on page")
+    elif kind == "org_pricing":
+        if not isinstance(data.get("team-plans"), dict):
+            raise PageError("no team plans on page")
+    elif kind == "gift_pricing":
+        if not isinstance(data.get("giftCodePlans"), dict):
+            raise PageError("no gift plans on page")
     elif kind == "community":
         if not isinstance(data.get("leaderboardStats"), dict):
             raise PageError("no platform statistics on page")
@@ -308,7 +327,7 @@ class Crawler:
         self.network_down_since: float | None = None
         self.net_errors = 0
         self.forbidden_streak = 0
-        self.robots: robotparser.RobotFileParser | None = None
+        self.robots: dict[str, robotparser.RobotFileParser | None] = {}
         self.fetched = 0
         self.failed = 0
         self.started = time.monotonic()
@@ -350,8 +369,14 @@ class Crawler:
         if outcome == "interrupted":
             log.warning("finishing the requests in flight (press Ctrl-C again to quit at once)")
 
+    @staticmethod
+    def absolute(url: str) -> str:
+        return url if url.startswith("http") else SITE + url
+
     def allowed(self, url: str) -> bool:
-        return self.robots is None or self.robots.can_fetch(USER_AGENT, SITE + url)
+        full = self.absolute(url)
+        rules = self.robots.get(full.split("/", 3)[2])
+        return rules is None or rules.can_fetch(USER_AGENT, full)
 
     # -- fetching -------------------------------------------------------------
     async def fetch(self, session: aiohttp.ClientSession, url: str):
@@ -359,7 +384,7 @@ class Crawler:
         if self.stop.is_set():
             return None
         async with self.sem:
-            async with session.get(SITE + url, allow_redirects=True) as resp:
+            async with session.get(self.absolute(url), allow_redirects=True) as resp:
                 body = await resp.read()
                 return resp.status, body, resp.headers.get("Retry-After")
 
@@ -471,40 +496,49 @@ class Crawler:
                  done, total, pending, self.failed, rate, eta)
 
     def reconcile(self) -> int:
-        """Queue blog posts that the sitemap lists but no listing page showed.
+        """Queue the page of every blog post the sitemap lists.
 
-        Posts sharing a date have no stable order, so paging through the blog
-        can show one post twice and skip another.
+        Listings only carry metadata, so each post page is fetched for the
+        article text. This also covers posts the listings skip: posts sharing
+        a date have no stable order, so paging can show one twice and miss another.
         """
-        listed = set()
-        for (payload,) in self.store.db.execute("SELECT payload FROM pages WHERE kind = 'blog' AND status = 'done'"):
-            data = (decode(zlib.decompress(payload).decode()) or {}).get("data") or {}
-            for key, listing in data.items():
-                if key.startswith("blog-posts:") and isinstance(listing, dict):
-                    listed.update(f"/blog/{p.get('CategorySlug')}/{p.get('Slug')}" for p in listing.get("Posts") or [])
+        added = 0
         row = self.store.db.execute("SELECT payload FROM pages WHERE kind = 'sitemap' AND status = 'done'").fetchone()
-        if not row or not listed:
-            return 0
-        in_sitemap = {u for u in (loc.replace(SITE, "") for loc in re.findall(r"<loc>\s*([^<\s]+)", zlib.decompress(row[0]).decode()))
-                      if re.fullmatch(r"/blog/[\w-]+/[\w-]+", u)}
-        added = self.store.enqueue((u, "blog_post") for u in sorted(in_sitemap - listed))
-        if added:
-            log.info("the sitemap lists %d blog posts the listings skipped; fetching them directly", added)
-        return added
+        if row:
+            in_sitemap = {u for u in (loc.replace(SITE, "") for loc in re.findall(r"<loc>\s*([^<\s]+)", zlib.decompress(row[0]).decode()))
+                          if re.fullmatch(r"/blog/[\w-]+/[\w-]+", u)}
+            n = self.store.enqueue((u, "blog_post") for u in sorted(in_sitemap))
+            if n:
+                log.info("queued %d blog post pages from the sitemap", n)
+            added += n
+        # A course page shows its latest reviews; queue every page of the rest.
+        pages = []
+        for url, payload in self.store.db.execute("SELECT url, payload FROM pages WHERE kind = 'course' AND status = 'done'"):
+            slug = url.rsplit("/", 1)[-1]
+            data = (decode(zlib.decompress(payload).decode()) or {}).get("data") or {}
+            total = max((v.get("total") or 0 for k, v in data.items() if k.startswith("course-reviews:") and isinstance(v, dict)), default=0)
+            pages += [(f"{API}/v1/static/courses/reviews/{slug}?limit={REVIEWS_PAGE}&offset={o}", "reviews")
+                      for o in range(0, total, REVIEWS_PAGE)]
+        n = self.store.enqueue(pages)
+        if n:
+            log.info("queued %d review pages", n)
+        return added + n
 
     async def load_robots(self, session: aiohttp.ClientSession):
-        for _ in range(3):
-            try:
-                async with session.get(SITE + "/robots.txt") as resp:
-                    if resp.status == 200:
+        for base in (SITE, API):
+            host = base.split("/", 3)[2]
+            for _ in range(3):
+                try:
+                    async with session.get(base + "/robots.txt") as resp:
                         rp = robotparser.RobotFileParser()
-                        rp.parse((await resp.text()).splitlines())
-                        self.robots = rp
-                        return
-            except (aiohttp.ClientError, asyncio.TimeoutError, OSError) as e:
-                log.warning("could not read robots.txt yet: %s", e)
-                await self.sleep(5)
-        log.warning("robots.txt unavailable; using built-in exclusions only")
+                        rp.parse((await resp.text()).splitlines() if resp.status == 200 else [])
+                        self.robots[host] = rp
+                        break
+                except (aiohttp.ClientError, asyncio.TimeoutError, OSError) as e:
+                    log.warning("could not read %s/robots.txt yet: %s", base, e)
+                    await self.sleep(5)
+            else:
+                log.warning("%s/robots.txt unavailable", base)
 
     async def run(self):
         timeout = aiohttp.ClientTimeout(total=self.timeout, connect=20, sock_read=self.timeout)

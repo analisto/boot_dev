@@ -1,5 +1,15 @@
-observed_at,product_name,price_kind,interval,currency,amount,amount_per_month,tier,tier_discount
-2026-10-31T15:35:50Z,Boot.dev Individual Membership,offered,month,AZN,24.0,24.0,5,0.76
-2026-10-31T15:35:50Z,Boot.dev Individual Membership,offered,year,AZN,179.0,14.92,5,0.73
-2026-10-31T15:35:50Z,Boot.dev Individual Membership,full,month,AZN,99.0,99.0,0,0.0
-2026-10-31T15:35:50Z,Boot.dev Individual Membership,full,year,AZN,669.0,55.75,0,0.0
+observed_at,audience,product_name,price_kind,interval,currency,amount,amount_per_month,tier,tier_discount
+2026-10-31T15:35:50Z,individual,Boot.dev Individual Membership,offered,month,AZN,24.0,24.0,5,0.76
+2026-10-31T15:35:50Z,individual,Boot.dev Individual Membership,offered,year,AZN,179.0,14.92,5,0.73
+2026-10-31T15:35:50Z,individual,Boot.dev Individual Membership,full,month,AZN,99.0,99.0,0,0.0
+2026-10-31T15:35:50Z,individual,Boot.dev Individual Membership,full,year,AZN,669.0,55.75,0,0.0
+2026-10-31T16:15:31Z,team,Boot.dev Org Membership,offered,month,USD,59.0,59.0,0,0.0
+2026-10-31T16:15:31Z,team,Boot.dev Org Membership,offered,year,USD,399.0,33.25,0,0.0
+2026-10-31T16:15:31Z,team,Boot.dev Org Membership,full,month,USD,59.0,59.0,0,0.0
+2026-10-31T16:15:31Z,team,Boot.dev Org Membership,full,year,USD,399.0,33.25,0,0.0
+2026-10-31T16:20:20Z,gift,Boot.dev Membership Code - Month,offered,,AZN,24.0,,5,0.76
+2026-10-31T16:20:20Z,gift,Boot.dev Membership Code - Month,full,,AZN,99.0,,0,0.0
+2026-10-31T16:20:20Z,gift,Boot.dev Membership Code - Quarter,offered,,AZN,49.0,,5,0.75
+2026-10-31T16:20:20Z,gift,Boot.dev Membership Code - Quarter,full,,AZN,199.0,,0,0.0
+2026-10-31T16:20:20Z,gift,Boot.dev Membership Code - Year,offered,,AZN,179.0,,5,0.73
+2026-10-31T16:20:20Z,gift,Boot.dev Membership Code - Year,full,,AZN,669.0,,0,0.0
